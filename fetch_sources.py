@@ -217,6 +217,17 @@ CATALOGUE = [
          bears_on="8:1-37",
          about="Every Scripture verse the chapter 8 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-9", versions=TANAKH,
+         title="Verses cited in the notes to chapter 9",
+         refs=["Joshua 9:17", "I Samuel 13:8", "I Samuel 13:11", "Numbers 22:6", "Numbers 13:31", "Joshua 7:8",
+               "Psalms 4:3", "Numbers 20:29", "II Samuel 1:19", "II Samuel 1:25", "II Samuel 1:27",
+               "I Kings 11:41", "Psalms 40:6", "Joshua 1:1", "Judges 1:1", "Jeremiah 5:30", "Numbers 27:17",
+               "I Samuel 8:20", "II Chronicles 20:20", "Amos 1:1", "Numbers 21:30", "Amos 8:10", "Genesis 31:2",
+               "Deuteronomy 3:5", "Ezra 6:14", "Psalms 38:14", "II Kings 20:1", "Psalms 2:2", "Leviticus 26:20",
+               "I Samuel 7:13", "I Samuel 14:31", "Psalms 101:8"],
+         bears_on="9:1-75",
+         about="Every Scripture verse the chapter 9 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
                "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
@@ -841,6 +852,26 @@ in 8:14-15 Fränkel's Hebrew has the two halves the other way round (14 is 12, 1
 | 11 | 10a | | 24 | 20b | | 36 | 31b |
 | 12 | 10b | | 25-27 | 21-23 | | 37 | 32 |
 | 13 | 11a | | 28 | 24-25 | | | |
+
+## Verse map, I Maccabees 9
+
+Sefaria numbers 75 verses; Rahlfs and most English Bibles number 73. Sefaria's 9:68 has Brenton's verse
+number "66" left inside the English.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-8 | 1-8 | | 31 | 31-32 | | 59 | 58a |
+| 9 | 9a | | 32-35 | 33-36 | | 60 | 58b |
+| 10 | 9b | | 36 | 37a | | 61 | 59 |
+| 11 | 10 | | 37 | 37b | | 62 | 60a |
+| 12 | 11a | | 38-43 | 38-43 | | 63 | 60b |
+| 13 | 11b | | 44 | 44a | | 64-67 | 61-64 |
+| 14 | 11c-12a | | 45 | 44b | | 68 | 65-66a |
+| 15 | 12b-13 | | 46-54 | 45-53 | | 69 | 66b |
+| 16 | 14-15 | | 55 | 54a | | 70 | 67-68a |
+| 17 | 16 | | 56 | 54b-55a | | 71 | 68b-69 |
+| 18 | 17-18 | | 57 | 55b-56 | | 72-75 | 70-73 |
+| 19-30 | 19-30 | | 58 | 57 | | | |
 
 ## Not here yet
 
