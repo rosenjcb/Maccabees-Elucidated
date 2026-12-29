@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Yoma 5:2",
+ "refs": [
+  "Mishnah Yoma 5:2"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Yoma_5%3A2",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Yoma 5:2",
+   "he": "משניטל הארון. אבן היתה שם מימות נביאים ראשונים. ושתיה היתה נקראת. גבוהה מן הארץ שלש אצבעות ועליה היה נותן:",
+   "en": "After the Ark had been taken away, there was a stone from the days of the earlier prophets, called “shtiyah”, three fingers above the ground, on which he would place [the pan of burning coals]."
+  }
+ ]
+}

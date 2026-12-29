@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Bava Metzia 1:8",
+ "refs": [
+  "Mishnah Bava Metzia 1:8"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Bava_Metzia_1%3A8",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Bava Metzia 1:8",
+   "he": "מצא אגרות שום. ואגרות מזון. שטרי חליצה. ומיאונין. ושטרי בירורין. וכל מעשה בית דין. הרי זה יחזיר. מצא בחפיסה. או בדלוסקמא. תכריך של שטרות. או אגודה של שטרות. הרי זה יחזיר. וכמה אגודה של שטרות. שלשה קשורין זה בזה. רבן שמעון בן גמליאל אומר אחד הלוה משלשה יחזיר ללוה. שלשה הלוין מאחד יחזיר למלוה. מצא שטר בין שטרותיו ואינו יודע מה טיבו. יהא מונח עד שיבא אליהו. אם יש עמהן סמפונות יעשה מה שבסמפונות:",
+   "en": "If a man found letters of evaluation, or letters of sustenance, or documents of halitzah or refusal, or documents of arbitration or any document drawn out by the court he should return them. If he found documents in a satchel or bag, or a bundle of documents he should return them. How many count as a bundle of documents? Three tied up together. Rabban Shimon ben Gamaliel says: [If one found three documents in which] one borrowed from three others, they should be returned to the borrower. But if [one found three documents in which] one loaned to three, they should be returned to the lender. If a man found a document among his documents and he does not know what is its nature, it must be left until Elijah comes. If there were postscripts amongst them, he should do what is stated in the postscript."
+  }
+ ]
+}

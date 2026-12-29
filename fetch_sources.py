@@ -162,6 +162,19 @@ CATALOGUE = [
          bears_on="3:1-60",
          about="Every Scripture verse the chapter 3 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-4", versions=TANAKH,
+         title="Verses cited in the notes to chapter 4",
+         refs=["Numbers 10:31", "I Samuel 13:22", "I Samuel 17:4-5", "Exodus 14:17-18", "I Kings 8:60",
+               "Psalms 25:22", "Deuteronomy 25:17-18", "Joshua 8:20", "Psalms 136:1", "II Chronicles 20:21-22",
+               "Ezra 3:10-11", "I Chronicles 29:10", "I Samuel 14:6-15", "Leviticus 26:36", "Exodus 15:16",
+               "II Samuel 17:8", "Numbers 13:30", "II Chronicles 29:15-19", "Lamentations 5:18",
+               "Ezekiel 44:15", "Leviticus 14:40-45", "Deuteronomy 27:5-6", "Exodus 20:22", "Exodus 40:21",
+               "Numbers 7:84-88", "Nehemiah 12:27", "Joshua 5:9", "II Chronicles 7:8-10", "II Chronicles 11:5-7",
+               "II Chronicles 28:24", "II Chronicles 29:3",
+               "I Samuel 21:3", "Zechariah 6:14"],
+         bears_on="4:1-59",
+         about="Every Scripture verse the chapter 4 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11"],
          versions={"he": ("hebrew", [])},
@@ -179,6 +192,20 @@ CATALOGUE = [
          bears_on="1:22-24, 37-39",
          about="The thirteen breaches that the kings of Greece made in the soreg, the lattice around the "
                "Temple; when they were repaired, thirteen prostrations were instituted opposite them."),
+    dict(path="mishnah/middot-3", refs=["Mishnah Middot 3"], versions=MISHNAH, title="Mishnah Middos 3",
+         bears_on="4:44-47, 55",
+         about="The Altar and the court. 3:4: the Altar's stones were whole stones from the valley of Beis "
+               "Kerem, dug from below virgin soil, on which no iron had been raised, for iron was created to "
+               "shorten man's days and the Altar to lengthen them. 3:8: the crowns (עטרות) seen in the "
+               "windows of the Heichal."),
+    dict(path="mishnah/yoma-5-2", refs=["Mishnah Yoma 5:2"], versions=MISHNAH, title="Mishnah Yoma 5:2",
+         bears_on="4:50",
+         about="After the Ark was taken away, a stone stood in its place in the Holy of Holies, from the days "
+               "of the early prophets, called the Shesiyah: the Second Temple had no Ark."),
+    dict(path="mishnah/bava-metzia-1-8", refs=["Mishnah Bava Metzia 1:8"], versions=MISHNAH,
+         title="Mishnah Bava Metzia 1:8", bears_on="4:45",
+         about="A found document whose purpose is unknown: “let it lie until Eliyahu comes” (יהא מונח עד "
+               "שיבא אליהו), the Mishnah's way of leaving a question open for a prophet."),
     dict(path="mishnah/sukkah-5-8", refs=["Mishnah Sukkah 5:8"], versions=MISHNAH, title="Mishnah Sukkah 5:8",
          bears_on="1:14-17",
          about="The priestly watch of Bilgah always took its share in the south, with its ring fixed and "
@@ -680,6 +707,21 @@ Sefaria and Rahlfs both number 60 verses, but divide them differently in places.
 | 16 | 16b | | 30 | 31b | | 56 | 57 |
 | 17-24 | 17-24 | | 31-43 | 32-44 | | 57-58 | 58 |
 | 25 | 25-26 | | 44-45 | 45 | | 59-60 | 59-60 |
+
+## Verse map, I Maccabees 4
+
+Sefaria numbers 59 verses; Rahlfs and most English Bibles number 61.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1-2 | | 16-18 | 18-20 | | 35 | 36a |
+| 3 | 3-4 | | 19 | 21-22 | | 36 | 36b |
+| 4-10 | 5-11 | | 20-25 | 23-28 | | 37-41 | 37-41 |
+| 11 | 12-13 | | 26 | 29a | | 42 | 42-43 |
+| 12-13 | 14-15 | | 27 | 29b | | 43-50 | 44-51 |
+| 14 | 16-17a | | 28 | 30a | | 51 | 52-53 |
+| 15 | 17b | | 29 | 30b | | 52-59 | 54-61 |
+| | | | 30-34 | 31-35 | | | |
 
 ## Not here yet
 

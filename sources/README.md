@@ -48,9 +48,13 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-1.json](scripture/verses-cited-in-chapter-1.json) | Verses cited in the notes to chapter 1 | 1:1-62 | Every Scripture verse the chapter 1 notes quote or cite, outside Daniel, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-2.json](scripture/verses-cited-in-chapter-2.json) | Verses cited in the notes to chapter 2 | 2:1-73 | Every Scripture verse the chapter 2 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-3.json](scripture/verses-cited-in-chapter-3.json) | Verses cited in the notes to chapter 3 | 3:1-60 | Every Scripture verse the chapter 3 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/verses-cited-in-chapter-4.json](scripture/verses-cited-in-chapter-4.json) | Verses cited in the notes to chapter 4 | 4:1-59 | Every Scripture verse the chapter 4 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
+| [mishnah/middot-3.json](mishnah/middot-3.json) | Mishnah Middos 3 | 4:44-47, 55 | The Altar and the court. 3:4: the Altar's stones were whole stones from the valley of Beis Kerem, dug from below virgin soil, on which no iron had been raised, for iron was created to shorten man's days and the Altar to lengthen them. 3:8: the crowns (עטרות) seen in the windows of the Heichal. | he: Public Domain; en: CC-BY |
+| [mishnah/yoma-5-2.json](mishnah/yoma-5-2.json) | Mishnah Yoma 5:2 | 4:50 | After the Ark was taken away, a stone stood in its place in the Holy of Holies, from the days of the early prophets, called the Shesiyah: the Second Temple had no Ark. | he: Public Domain; en: CC-BY |
+| [mishnah/bava-metzia-1-8.json](mishnah/bava-metzia-1-8.json) | Mishnah Bava Metzia 1:8 | 4:45 | A found document whose purpose is unknown: “let it lie until Eliyahu comes” (יהא מונח עד שיבא אליהו), the Mishnah's way of leaving a question open for a prophet. | he: Public Domain; en: CC-BY |
 | [mishnah/sukkah-5-8.json](mishnah/sukkah-5-8.json) | Mishnah Sukkah 5:8 | 1:14-17 | The priestly watch of Bilgah always took its share in the south, with its ring fixed and its window closed. The Gemara (Sukkah 56b) and Tosefta explain why: Miriam bas Bilgah. | he: Public Domain; en: CC-BY |
 | [mishnah/avot-1.json](mishnah/avot-1.json) | Mishnah Avos 1:2-5 | background to the period | Shimon HaTzaddik, Antigonus of Socho, and Yose ben Yoezer and Yose ben Yochanan, the first pair, who lived in the generation of the persecution. | he: Public Domain; en: CC-BY |
 | [mishnah/rosh-hashanah-1-3.json](mishnah/rosh-hashanah-1-3.json) | Mishnah Rosh Hashanah 1:3 | 1:57; 4:51-57 | Messengers go out in Kislev to announce the new month, because of Chanukah. | he: Public Domain; en: CC-BY |
@@ -172,6 +176,21 @@ Sefaria and Rahlfs both number 60 verses, but divide them differently in places.
 | 16 | 16b | | 30 | 31b | | 56 | 57 |
 | 17-24 | 17-24 | | 31-43 | 32-44 | | 57-58 | 58 |
 | 25 | 25-26 | | 44-45 | 45 | | 59-60 | 59-60 |
+
+## Verse map, I Maccabees 4
+
+Sefaria numbers 59 verses; Rahlfs and most English Bibles number 61.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1-2 | | 16-18 | 18-20 | | 35 | 36a |
+| 3 | 3-4 | | 19 | 21-22 | | 36 | 36b |
+| 4-10 | 5-11 | | 20-25 | 23-28 | | 37-41 | 37-41 |
+| 11 | 12-13 | | 26 | 29a | | 42 | 42-43 |
+| 12-13 | 14-15 | | 27 | 29b | | 43-50 | 44-51 |
+| 14 | 16-17a | | 28 | 30a | | 51 | 52-53 |
+| 15 | 17b | | 29 | 30b | | 52-59 | 54-61 |
+| | | | 30-34 | 31-35 | | | |
 
 ## Not here yet
 
