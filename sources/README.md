@@ -57,6 +57,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-10.json](scripture/verses-cited-in-chapter-10.json) | Verses cited in the notes to chapter 10 | 10:1-96 | Every Scripture verse the chapter 10 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-11.json](scripture/verses-cited-in-chapter-11.json) | Verses cited in the notes to chapter 11 | 11:1-82 | Every Scripture verse the chapter 11 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-12.json](scripture/verses-cited-in-chapter-12.json) | Verses cited in the notes to chapter 12 | 12:1-55 | Every Scripture verse the chapter 12 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/verses-cited-in-chapter-13.json](scripture/verses-cited-in-chapter-13.json) | Verses cited in the notes to chapter 13 | 13:1-56 | Every Scripture verse the chapter 13 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
@@ -351,6 +352,25 @@ stop after "our's are your's" at 12:24.
 | 5-22 | 4-21 | | 45 | 45a | | 54 | 53a |
 | 23 | 22-23a | | 46 | 45b | | 55 | 53b |
 | 24 | 23b | |  |  | |  |  |
+
+## Verse map, I Maccabees 13
+
+Sefaria numbers 56 verses; Rahlfs and most English Bibles number 53. Brenton's text has a stray "8" inside 13:7 (Sefaria); "the scarlet robe" at 13:36, where Rahlfs has τὴν βαίνην, a palm branch; and Gaza at 13:43,
+where Rahlfs has Γαζαρα (Gezer), as Fränkel does.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 |  | 22 | 22a |  | 38-46 | 38-46 |
+| 2 | 2-3a |  | 23 | 22b |  | 47 | 47a |
+| 3 | 3b |  | 24 | 23-24 |  | 48 | 47b-48a |
+| 4-6 | 4-6 |  | 25-26 | 25-26 |  | 49 | 48b |
+| 7 | 7-8 |  | 27 | 27-28 |  | 50 | 49a |
+| 8-15 | 9-16 |  | 28-29 | 29-30 |  | 51 | 49b |
+| 16 | 17-18a |  | 30 | 31-32a |  | 52-53 | 50-51 |
+| 17 | 18b |  | 31 | 32b |  | 54 | 52a |
+| 18-19 | 19-20 |  | 32-35 | 33-36 |  | 55 | 52b |
+| 20 | 21a |  | 36 | 37a |  | 56 | 53 |
+| 21 | 21b |  | 37 | 37b |  |  |  |
 
 ## Not here yet
 

@@ -260,6 +260,16 @@ CATALOGUE = [
          bears_on="12:1-55",
          about="Every Scripture verse the chapter 12 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-13", versions=TANAKH,
+         title="Verses cited in the notes to chapter 13",
+         refs=["Joshua 2:9", "I Kings 19:4", "I Kings 19:10", "Numbers 31:2", "Genesis 45:27",
+               "I Samuel 8:20", "Deuteronomy 5:24", "Judges 16:21", "Exodus 22:7", "Isaiah 32:6", "Exodus 21:30",
+               "II Samuel 21:12", "II Samuel 21:13", "II Samuel 21:14", "I Samuel 25:1", "Deuteronomy 3:5",
+               "I Kings 6:29", "Genesis 4:8", "Numbers 25:12", "Joshua 16:10", "Psalms 103:10",
+               "Leviticus 14:52", "II Kings 23:24", "Leviticus 26:26", "Leviticus 23:40"],
+         bears_on="13:1-56",
+         about="Every Scripture verse the chapter 13 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
                "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
@@ -986,6 +996,25 @@ stop after "our's are your's" at 12:24.
 | 5-22 | 4-21 | | 45 | 45a | | 54 | 53a |
 | 23 | 22-23a | | 46 | 45b | | 55 | 53b |
 | 24 | 23b | |  |  | |  |  |
+
+## Verse map, I Maccabees 13
+
+Sefaria numbers 56 verses; Rahlfs and most English Bibles number 53. Brenton's text has a stray "8" inside 13:7 (Sefaria); "the scarlet robe" at 13:36, where Rahlfs has τὴν βαίνην, a palm branch; and Gaza at 13:43,
+where Rahlfs has Γαζαρα (Gezer), as Fränkel does.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 |  | 22 | 22a |  | 38-46 | 38-46 |
+| 2 | 2-3a |  | 23 | 22b |  | 47 | 47a |
+| 3 | 3b |  | 24 | 23-24 |  | 48 | 47b-48a |
+| 4-6 | 4-6 |  | 25-26 | 25-26 |  | 49 | 48b |
+| 7 | 7-8 |  | 27 | 27-28 |  | 50 | 49a |
+| 8-15 | 9-16 |  | 28-29 | 29-30 |  | 51 | 49b |
+| 16 | 17-18a |  | 30 | 31-32a |  | 52-53 | 50-51 |
+| 17 | 18b |  | 31 | 32b |  | 54 | 52a |
+| 18-19 | 19-20 |  | 32-35 | 33-36 |  | 55 | 52b |
+| 20 | 21a |  | 36 | 37a |  | 56 | 53 |
+| 21 | 21b |  | 37 | 37b |  |  |  |
 
 ## Not here yet
 
