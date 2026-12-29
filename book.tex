@@ -1,5 +1,4 @@
-% LuaLaTeX prototype of the elucidated I Maccabees 1 layout.
-% Build (from this folder): python make_pdf.py  (make_tex.py, then lualatex, then page previews)
+% The elucidated I Maccabees 1. Build with: python build.py  (make_tex.py, then lualatex, then page previews)
 % The pages are assembled by paginate.lua; this file sets up fonts, sizes and the building blocks.
 \documentclass[twoside]{article}
 \usepackage[paperwidth=6.5in,paperheight=9.75in,top=0.5in,bottom=0.6in,inner=0.8in,outer=0.62in,
@@ -83,6 +82,20 @@
   \vskip8pt\hrule height .6pt\vskip5pt
   \hbox to\textwidth{\vtop to\fnh{\unvbox\fncolA\vss}\hfil\vtop to\fnh{\unvbox\fncolB\vss}}}
 
+\pdfextension info{/Title (I Maccabees 1 - elucidated)}
+
 \begin{document}
+\begin{titlepage}\centering
+  \vspace*{2.2in}
+  {\fontsize{17}{20}\selectfont\foreignlanguage{hebrew}{\hebxbold ספר}\par}\vskip2pt
+  {\fontsize{54}{60}\selectfont\foreignlanguage{hebrew}{\hebxbold מקבים א}\par}\vskip16pt
+  \rule{1.9in}{.8pt}\par\vskip1.6pt\rule{1.9in}{.8pt}\par\vskip16pt
+  {\fontsize{15}{18}\selectfont\addfontfeatures{LetterSpace=4}T\fakesc{HE} F\fakesc{IRST} B\fakesc{OOK OF}
+    M\fakesc{ACCABEES}}\par\vskip7pt
+  {\fontsize{11.5}{14}\selectfont\itshape Chapter One}\par\vskip40pt
+  {\fontsize{9.5}{15}\selectfont The Hebrew text of Yitzchak Seckel Fränkel\\
+    with the English of Brenton’s version,\\ an elucidation, notes and diagrams\par}
+\end{titlepage}
+\setcounter{page}{1}% twoside article doesn't reset it; the chapter opens on page 1, a right-hand page
 \directlua{dofile("paginate.lua")}
 \end{document}

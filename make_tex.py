@@ -1,5 +1,5 @@
-"""Write latex/build/units.lua: the edition's content (from ../content.py) converted to LaTeX strings,
-for the LuaLaTeX paginator in paginate.lua.
+"""Write build/units.lua: the edition's content (from content.py) converted to LaTeX strings, for the
+page filler in paginate.lua. build.py runs this.
 
 usage: python -I make_tex.py
 """
@@ -8,10 +8,9 @@ import pathlib
 import re
 import sys
 
-HERE = pathlib.Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))  # this repo's own modules (-I leaves the script folder off the path)
-from content import A, END, FN, INTROS, SECTIONS  # noqa: E402
+from content import A, END, FIGS, FN, INTROS, SECTIONS  # noqa: E402
 from texts import check, fn_order, gem, load_texts  # noqa: E402
 
 EN, HE = load_texts(ROOT / "data" / "en.json", ROOT / "data" / "he.json")
@@ -73,40 +72,9 @@ def html2tex(s):
     return "".join(out)
 
 
-TIMELINE = r"""\fnfig{THE SELEUCID ERA IN THIS CHAPTER}{%
-\setlength\tabcolsep{2pt}\renewcommand\arraystretch{1.15}%
-\begin{tabular}{@{}p{0.28in}p{0.42in}>{\raggedright\arraybackslash}p{1.42in}@{}}
-\textbf{Year}&\textbf{BCE}&\textbf{Event}\\\hline
-1&312/311&The era begins\\\hline
-137&175&Antiochus IV becomes king (v.~13)\\\hline
-143&169&The Sanctuary plundered (v.~22)\\\hline
-145&167&Idol altar set on the Altar, 15 Kislev (v.~53)\\\hline
-148&164&The Altar rededicated, 25 Kislev (4:52)
-\end{tabular}}{}"""
-
-# Same plan as the SVG in content.py (3 units per amah, west at left, north up); y runs downward.
-HEICHAL = r"""\fnfig{THE HEICHAL}{%
-\begin{tikzpicture}[x=0.0088in,y=-0.0088in,font=\fontsize{5.4}{6}\selectfont,line join=round]
-\fill[black!10] (20,35) rectangle (80,95);
-\draw[line width=1.1pt] (20,35) rectangle (80,95);
-\draw[line width=1.1pt] (80,35)--(200,35) (80,95)--(200,95) (200,35)--(200,55) (200,75)--(200,95);
-\draw[line width=.5pt,dash pattern=on 2pt off 1.4pt] (77.5,35)--(77.5,95) (82.5,35)--(82.5,95);
-\begin{scope}[font=\fontsize{4.7}{5}\selectfont]\node[anchor=base] at (49,62) {KODESH}; \node[anchor=base] at (49,70) {HAKODASHIM};\end{scope}
-\node[anchor=base] at (81,110) {PAROCHES}; \node[anchor=base] at (81,118) {(two curtains)};
-\draw[line width=.4pt] (81,103)--(81,97);
-\draw[line width=.7pt,fill=white] (118,42) rectangle (136,50); \node[anchor=base west] at (140,49) {TABLE};
-\draw[line width=.8pt] (127,89)--(127,77) (120,78) .. controls (120,84) .. (127,84) .. controls (134,84) .. (134,78)
-  (123,78) .. controls (123,82) .. (127,82) .. controls (131,82) .. (131,78);
-\node[anchor=base west] at (138,87) {MENORAH};
-\draw[line width=.7pt,fill=white] (150,60) rectangle (160,70);
-\node[anchor=base west] at (164,64) {GOLDEN}; \node[anchor=base west] at (164,72) {ALTAR};
-\node[anchor=base west] at (208,63) {EAST}; \node[anchor=base west] at (208,71) {(entrance)};
-\draw[line width=.7pt,-{Stealth[length=3pt]}] (235,30)--(235,12); \node[anchor=base] at (235,38) {N};
-\end{tikzpicture}}{Positions approximate. The furnishings taken by Antiochus (v.~23).}"""
-
 # paginate.lua hands each page to TeX as one line, so a "%" would comment out the rest of the page:
 # drop the comment-style line ends and join the lines.
-FIG_TEX = {k: re.sub(r"%\n", "", v).replace("\n", " ") for k, v in {"era": TIMELINE, "heichal": HEICHAL}.items()}
+FIG_TEX = {k: re.sub(r"%\n", "", v).replace("\n", " ") for k, v in FIGS.items()}
 assert not any("%" in v for v in FIG_TEX.values())
 
 units = []
@@ -151,7 +119,7 @@ for k, tex in FIG_TEX.items():
 out.append("},")
 out.append("}")
 
-dest = HERE / "build" / "units.lua"
+dest = ROOT / "build" / "units.lua"
 dest.parent.mkdir(exist_ok=True)
 dest.write_text("\n".join(out) + "\n", encoding="utf-8")
 print("wrote", dest, len(units), "units,", len(fn_num), "footnotes")

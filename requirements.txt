@@ -1,1 +1,2 @@
+# Only needed for the page previews (preview.py); the PDF itself needs just Python and LuaLaTeX.
 playwright>=1.40

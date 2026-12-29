@@ -1,6 +1,6 @@
 """Render each page of a PDF to PNG, using pdf.js inside Chrome (no PDF tools need installing).
 
-usage: python preview.py [file.pdf] [out_dir] [scale]   (default: build/prototype.pdf build/pages 1.5)
+usage: python preview.py [file.pdf] [out_dir] [scale]   (default: the book, build/pages, 1.5)
 """
 import base64
 import pathlib
@@ -9,7 +9,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 HERE = pathlib.Path(__file__).resolve().parent
-pdf = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "build" / "prototype.pdf"
+pdf = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "I Maccabees 1 - elucidated.pdf"
 out = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else HERE / "build" / "pages"
 scale = float(sys.argv[3]) if len(sys.argv) > 3 else 1.5
 out.mkdir(parents=True, exist_ok=True)

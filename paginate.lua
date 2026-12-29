@@ -1,7 +1,6 @@
--- Page layout for the LuaLaTeX prototype. Same method as the browser version (build.py's JS):
--- place one unit (Hebrew phrase + its elucidation + its new footnotes) at a time; typeset the whole
--- candidate page into a box and measure it; if it is taller than \textheight, undo the unit and
--- start a new page with it. A footnote stays on the page of its first marker; a diagram that
+-- Fills the pages of book.tex. It places one unit (a Hebrew phrase, its elucidation and its new
+-- footnotes) at a time, typesets the whole candidate page into a box and measures it; if it is
+-- taller than \textheight, it undoes the unit and starts a new page with it. A footnote stays on the page of its first marker; a diagram that
 -- does not fit moves to a later page. TeX does the line breaking, hyphenation and columns.
 
 maccabees = maccabees or {}

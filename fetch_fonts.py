@@ -1,4 +1,4 @@
-"""Download static TTFs of Frank Ruhl Libre and STIX Two Text (SIL Open Font License) into latex/fonts/.
+"""Download static TTFs of Frank Ruhl Libre and STIX Two Text (SIL Open Font License) into fonts/.
 
 Google Fonts serves one static .ttf per weight to clients that don't ask for woff2, which is what
 LuaLaTeX needs. Files are named like FrankRuhlLibre-500.ttf and STIXTwoText-400italic.ttf.

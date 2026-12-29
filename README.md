@@ -5,7 +5,7 @@ elucidated Jewish editions: Hebrew text at the top of each page, a phrase-by-phr
 elucidation below it, and footnotes in two columns at the bottom.
 
 The finished book is [`I Maccabees 1 - elucidated.pdf`](I%20Maccabees%201%20-%20elucidated.pdf)
-(13 pages, 6.5 × 9.75 in).
+(a title page and 11 pages, 6.5 × 9.75 in), typeset with LuaLaTeX.
 
 ## What the page looks like
 
@@ -23,38 +23,28 @@ The finished book is [`I Maccabees 1 - elucidated.pdf`](I%20Maccabees%201%20-%20
 
 ## Building it
 
-You need Python 3.10 or later, Google Chrome, and an internet connection (the fonts, Frank Ruhl
-Libre and STIX Two Text, load from Google Fonts).
+You need:
+
+- Python 3.10 or later.
+- A TeX distribution with LuaLaTeX. On Windows, MiKTeX:
+  ```sh
+  winget install --id MiKTeX.MiKTeX --scope user
+  initexmf --set-config-value=[MPM]AutoInstall=1   # fetch missing LaTeX packages without asking
+  ```
+- For the page previews only: Google Chrome and Playwright (`pip install -r requirements.txt`).
+  Playwright drives the installed Chrome, so there's no browser download.
+- An internet connection on the first build, for the fonts (Frank Ruhl Libre and STIX Two Text,
+  from Google Fonts) and any LaTeX packages MiKTeX lacks.
 
 ```sh
-pip install -r requirements.txt   # Playwright; it drives the installed Chrome, so no browser download
-python -I fetch_texts.py          # optional: download data/en.json and data/he.json again
-python -I build.py                # data/*.json -> build/index.html, and check the text alignment
-python render.py                  # build/index.html -> the PDF, plus build/pages/pNN.png previews
+python -I fetch_texts.py   # optional: download data/en.json and data/he.json again
+python build.py            # -> "I Maccabees 1 - elucidated.pdf", plus build/pages/pNN.png previews
 ```
 
 `build.py` prints a `CHECK:` line for anything wrong with the alignment. Today it prints one
-expected line: a single "And" in verse 10 isn't used. `render.py` prints the page count, any
-page whose content overflows, and the blank space left above the footnotes on each page.
-
-## LaTeX prototype
-
-[`latex/`](latex/) typesets the same content with LuaLaTeX instead of Chrome. The result is
-[`latex/prototype.pdf`](latex/prototype.pdf) (11 pages). TeX breaks the lines of each paragraph
-together and hyphenates the English, so the spacing is more even and the pages are fuller: no
-page except the last leaves more than 28pt unused above the footnotes. It has no title page yet.
-
-You need a TeX distribution with LuaLaTeX. On Windows:
-
-```sh
-winget install --id MiKTeX.MiKTeX --scope user
-initexmf --set-config-value=[MPM]AutoInstall=1   # fetch missing LaTeX packages without asking
-cd latex
-python make_pdf.py   # fonts (first run), content -> build/units.lua -> lualatex -> prototype.pdf -> previews
-```
-
-`make_pdf.py` prints the unused height on each page, and any overfull line. The page previews go
-to `latex/build/pages/`.
+expected line: a single "And" in verse 10 isn't used. It also prints the unused height on each
+page, and any line too long for its column. Use `python build.py --no-preview` to skip the
+previews.
 
 ## Files
 
@@ -62,17 +52,15 @@ to `latex/build/pages/`.
 |------|--------------|
 | `content.py` | The content: sections, phrase alignment, notes, section introductions, diagrams. |
 | `texts.py` | Loads and normalizes the Sefaria texts, numbers the footnotes, and checks the alignment against the texts. |
-| `build.py` | Writes `build/index.html` from the content. The pagination code runs inside that page. |
-| `render.py` | Opens the page in Chrome with print styles, waits for pagination to finish, and saves the PDF and page previews. |
+| `build.py` | Builds the PDF from start to finish. |
+| `make_tex.py` | Converts the content to LaTeX strings in `build/units.lua`. |
+| `book.tex` | Fonts, sizes, running heads, the title page and the page blocks (Hebrew, elucidation, footnotes). |
+| `paginate.lua` | Fills the pages: each page shows only the Hebrew explained on it. |
 | `fetch_texts.py` | Downloads the two texts from Sefaria's public export. |
-| `latex/make_pdf.py` | Builds the LaTeX prototype from start to finish. |
-| `latex/make_tex.py` | Converts the content to LaTeX strings in `latex/build/units.lua`. |
-| `latex/prototype.tex` | Fonts, sizes, running heads and the page blocks (Hebrew, elucidation, footnotes). |
-| `latex/paginate.lua` | Fills the pages, the same way the browser version does. |
-| `latex/fetch_fonts.py` | Downloads Frank Ruhl Libre and STIX Two Text from Google Fonts into `latex/fonts/`. |
-| `latex/preview.py` | Renders a PDF's pages to PNG with pdf.js in Chrome. |
+| `fetch_fonts.py` | Downloads the fonts into `fonts/`. |
+| `preview.py` | Renders a PDF's pages to PNG with pdf.js in Chrome. |
 | `data/` | The Sefaria text files (the whole book in each language). |
-| `build/`, `latex/build/`, `latex/fonts/` | Generated or downloaded, not committed. |
+| `build/`, `fonts/` | Generated or downloaded, not committed. |
 
 ## Sources and licenses
 

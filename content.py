@@ -1,7 +1,7 @@
 """The content of the edition: phrase alignment, section introductions, footnotes and diagrams.
 
-Footnote, introduction and END strings are HTML (only <i>, <b> and the he() span);
-build.py renders them for the browser and latex/make_tex.py converts them to LaTeX.
+Footnote, introduction and END strings use a small HTML subset (<i>, <b> and the he() span), which
+make_tex.py converts to LaTeX. The diagrams (TIMELINE, HEICHAL) are LaTeX: a tabular and a TikZ picture.
 """
 import html
 
@@ -221,38 +221,37 @@ A = {
     62: [("ויהי קצף גדול על כל ישראל.", "«And there was very great wrath upon Israel.»{fn:wrath}")],
 }
 
-TIMELINE = (
-    '<figure class="fig"><h5>THE SELEUCID ERA IN THIS CHAPTER</h5><ul class="tl">'
-    "<li><span>Year</span><span>BCE</span><span>Event</span></li>"
-    "<li><span>1</span><span>312/311</span><span>The era begins</span></li>"
-    "<li><span>137</span><span>175</span><span>Antiochus IV becomes king (v. 13)</span></li>"
-    "<li><span>143</span><span>169</span><span>The Sanctuary plundered (v. 22)</span></li>"
-    "<li><span>145</span><span>167</span><span>Idol altar set on the Altar, 15 Kislev (v. 53)</span></li>"
-    "<li><span>148</span><span>164</span><span>The Altar rededicated, 25 Kislev (4:52)</span></li>"
-    "</ul></figure>"
-)
+TIMELINE = r"""\fnfig{THE SELEUCID ERA IN THIS CHAPTER}{%
+\setlength\tabcolsep{2pt}\renewcommand\arraystretch{1.15}%
+\begin{tabular}{@{}p{0.28in}p{0.42in}>{\raggedright\arraybackslash}p{1.42in}@{}}
+\textbf{Year}&\textbf{BCE}&\textbf{Event}\\\hline
+1&312/311&The era begins\\\hline
+137&175&Antiochus IV becomes king (v.~13)\\\hline
+143&169&The Sanctuary plundered (v.~22)\\\hline
+145&167&Idol altar set on the Altar, 15 Kislev (v.~53)\\\hline
+148&164&The Altar rededicated, 25 Kislev (4:52)
+\end{tabular}}{}"""
 
-# Heichal plan at 3px per amah: Kodesh HaKodashim 20x20, Heichal 40x20, west at left, north at top.
-HEICHAL = (
-    '<figure class="fig"><h5>THE HEICHAL</h5>'
-    '<svg viewBox="0 0 250 150" xmlns="http://www.w3.org/2000/svg" font-family="STIX Two Text, serif" font-size="7">'
-    '<rect x="20" y="35" width="60" height="60" fill="#e9e9e9" stroke="#111" stroke-width="1.4"/>'
-    '<path d="M80 35 H200 M80 95 H200 M200 35 V55 M200 75 V95" fill="none" stroke="#111" stroke-width="1.4"/>'
-    '<path d="M78 35 V95 M83 35 V95" stroke="#111" stroke-width=".8" stroke-dasharray="3 2"/>'
-    '<text x="50" y="62" text-anchor="middle">KODESH</text><text x="50" y="71" text-anchor="middle">HAKODASHIM</text>'
-    '<text x="81" y="108" text-anchor="middle">PAROCHES</text><text x="81" y="116" text-anchor="middle">(two curtains)</text>'
-    '<line x1="81" y1="100" x2="81" y2="96" stroke="#111" stroke-width=".6"/>'
-    '<rect x="118" y="42" width="18" height="8" fill="#fff" stroke="#111"/>'
-    '<text x="140" y="49" text-anchor="start">TABLE</text>'
-    '<g stroke="#111" fill="none" stroke-width=".9"><path d="M127 89 V77 M120 78 Q120 84 127 84 Q134 84 134 78 M123 78 Q123 82 127 82 Q131 82 131 78"/></g>'
-    '<text x="138" y="87" text-anchor="start">MENORAH</text>'
-    '<rect x="150" y="60" width="10" height="10" fill="#fff" stroke="#111"/>'
-    '<text x="164" y="64" text-anchor="start">GOLDEN</text><text x="164" y="72" text-anchor="start">ALTAR</text>'
-    '<text x="212" y="63" text-anchor="start">EAST</text><text x="212" y="71" text-anchor="start">(entrance)</text>'
-    '<path d="M235 30 V12 M231 17 L235 11 L239 17" stroke="#111" fill="none" stroke-width=".9"/>'
-    '<text x="235" y="38" text-anchor="middle">N</text>'
-    "</svg><figcaption>Positions approximate. The furnishings taken by Antiochus (v. 23).</figcaption></figure>"
-)
+# Plan of the Heichal at 3 units per amah: Kodesh HaKodashim 20x20, Heichal 40x20, west at left, north up.
+# y runs downward.
+HEICHAL = r"""\fnfig{THE HEICHAL}{%
+\begin{tikzpicture}[x=0.0088in,y=-0.0088in,font=\fontsize{5.4}{6}\selectfont,line join=round]
+\fill[black!10] (20,35) rectangle (80,95);
+\draw[line width=1.1pt] (20,35) rectangle (80,95);
+\draw[line width=1.1pt] (80,35)--(200,35) (80,95)--(200,95) (200,35)--(200,55) (200,75)--(200,95);
+\draw[line width=.5pt,dash pattern=on 2pt off 1.4pt] (77.5,35)--(77.5,95) (82.5,35)--(82.5,95);
+\begin{scope}[font=\fontsize{4.7}{5}\selectfont]\node[anchor=base] at (49,62) {KODESH}; \node[anchor=base] at (49,70) {HAKODASHIM};\end{scope}
+\node[anchor=base] at (81,110) {PAROCHES}; \node[anchor=base] at (81,118) {(two curtains)};
+\draw[line width=.4pt] (81,103)--(81,97);
+\draw[line width=.7pt,fill=white] (118,42) rectangle (136,50); \node[anchor=base west] at (140,49) {TABLE};
+\draw[line width=.8pt] (127,89)--(127,77) (120,78) .. controls (120,84) .. (127,84) .. controls (134,84) .. (134,78)
+  (123,78) .. controls (123,82) .. (127,82) .. controls (131,82) .. (131,78);
+\node[anchor=base west] at (138,87) {MENORAH};
+\draw[line width=.7pt,fill=white] (150,60) rectangle (160,70);
+\node[anchor=base west] at (164,64) {GOLDEN}; \node[anchor=base west] at (164,72) {ALTAR};
+\node[anchor=base west] at (208,63) {EAST}; \node[anchor=base west] at (208,71) {(entrance)};
+\draw[line width=.7pt,-{Stealth[length=3pt]}] (235,30)--(235,12); \node[anchor=base] at (235,38) {N};
+\end{tikzpicture}}{Positions approximate. The furnishings taken by Antiochus (v.~23).}"""
 
 FN = {
     "method": "The Hebrew text is that of Yitzchak Seckel Fränkel’s translation of the Apocrypha, "
@@ -359,5 +358,5 @@ END = ("<b>Sources.</b> Hebrew text: Y. S. Fränkel, <i>Kesuvim Acharonim</i> (L
        "(sefaria.org), licensed CC BY-SA and reproduced here under the same license. Both were taken from "
        "Sefaria’s public text export. The elucidation, footnotes and diagrams were prepared for this edition.")
 
-# Diagrams shown with a footnote; the page layout may move them to the next page.
+# Diagrams shown with a footnote (by its key). The page filler may move a diagram to a later page.
 FIGS = {"era": TIMELINE, "heichal": HEICHAL}
