@@ -198,6 +198,16 @@ CATALOGUE = [
          bears_on="6:1-67",
          about="Every Scripture verse the chapter 6 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-7", versions=TANAKH,
+         title="Verses cited in the notes to chapter 7",
+         refs=["Psalms 79:1-3", "Psalms 79:12", "Genesis 31:30", "I Kings 5:4", "Exodus 28:41", "Jeremiah 41:6-9",
+               "Ezra 6:10", "Isaiah 56:7", "I Kings 8:29-30", "I Kings 8:43", "II Kings 19:15-19",
+               "II Kings 19:35", "Judges 3:11", "Judges 3:30", "Judges 5:31", "Judges 8:28", "Esther 3:13",
+               "Esther 9:1", "I Samuel 17:51", "I Samuel 17:54", "Psalms 28:3", "Genesis 13:8", "Joel 2:17",
+               "Joshua 8:22"],
+         bears_on="7:1-47",
+         about="Every Scripture verse the chapter 7 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11"],
          versions={"he": ("hebrew", [])},
@@ -262,6 +272,10 @@ CATALOGUE = [
          bears_on="chapters 13-16",
          about="The ordinances of Yochanan Kohen Gadol."),
 
+    dict(path="mishnah/avot-3-2", refs=["Mishnah Avot 3:2"], versions=MISHNAH, title="Mishnah Avos 3:2",
+         bears_on="7:31",
+         about="Rabbi Chanina, the deputy of the Kohanim: “Pray for the welfare of the kingdom, for were it not "
+               "for fear of it, men would swallow one another alive.”"),
     dict(path="mishnah/pesachim-9-2", refs=["Mishnah Pesachim 9:2"], versions=MISHNAH,
          title="Mishnah Pesachim 9:2", bears_on="2:1",
          about="The “distant journey” that puts off the pesach offering is, for Rabbi Akiva, “from Modiin "
@@ -317,6 +331,11 @@ CATALOGUE = [
          title="Bavli Rosh Hashanah 18b", bears_on="1:42-52",
          about="3 Tishrei: the Greek kingdom forbade mentioning the name of Heaven; when the Hasmoneans "
                "prevailed they had it written even in documents. On whether Megillas Taanis still holds."),
+    dict(path="bavli/taanit-18b", refs=["Taanit 18b"], versions=TALMUD, title="Bavli Taanis 18b",
+         bears_on="7:41-46",
+         about="On the days of Megillas Taanis. Nicanor's Day, 13 Adar: Nicanor, one of the Greek governors, "
+               "waved his hand daily against Jerusalem; when the Hasmoneans prevailed they cut off his thumbs "
+               "and big toes and hung them at the gates of Jerusalem. Also Trajan's Day, 12 Adar."),
     dict(path="bavli/sukkah-56b", refs=["Sukkah 56b"], versions=TALMUD, title="Bavli Sukkah 56b",
          bears_on="1:14-17, 21-23",
          about="Miriam bas Bilgah, who married a Greek officer and struck the Altar: “Lukos, lukos (wolf, "
@@ -779,6 +798,18 @@ Sefaria numbers 67 verses; Rahlfs and most English Bibles number 63.
 | 23 | 21-22a | | 54 | 52-53a | | 63 | 59b |
 | 24 | 22b | | 55 | 53b | | 64-67 | 60-63 |
 | 25 | 23-24a | | 56 | 54 | | | |
+
+## Verse map, I Maccabees 7
+
+Sefaria numbers 47 verses; Rahlfs and most English Bibles number 50.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1-2 | | 7-11 | 7-11 | | 17-19 | 18-20 |
+| 3 | 3-4 | | 12 | 12-13 | | 20 | 21-22 |
+| 4 | 5 | | 13-14 | 14-15 | | 21-45 | 23-47 |
+| 5 | 6a | | 15 | 16a | | 46 | 48-49 |
+| 6 | 6b | | 16 | 16b-17 | | 47 | 50 |
 
 ## Not here yet
 

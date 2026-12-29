@@ -348,8 +348,8 @@ FN = {
                f"a man shall do, and live by them” (<i>Vayikra</i> 18:5): {he('וחי בהם ולא שימות בהם')}, “live "
                "by them, and not die by them” (<i>Yoma</i> 85b).",
     "hasidim": f"Brenton’s “Assideans” is the Greek form of {he('חסידים')}, “the pious,” Fränkel’s word. They "
-               "were the first to seek peace with Alkimus, trusting him as a Kohen (7:12–13); in <i>II "
-               "Maccabees</i> Alkimus calls Yehudah their leader (14:6).",
+               "were the first to seek peace with Alcimus, trusting him as a Kohen (7:12–13); in <i>II "
+               "Maccabees</i> Alcimus calls Yehudah their leader (14:6).",
     "milah": "Josephus adds that Mattisyahu drove away those appointed to prevent the circumcisions "
              "(<i>Antiquities</i> 12.6.2).",
     "fathers": "Each of the fathers named in vv. 54–62 was rewarded for faithfulness in a time of trial. The last, "

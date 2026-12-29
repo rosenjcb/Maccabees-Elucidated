@@ -76,7 +76,10 @@ def check(EN, HE, SECTIONS, INTROS, A, FN):
                             break
                         start = j + 1
         leftover = "".join(c if not u else "\0" for c, u in zip(sec_text, used))
-        words = [w for w in re.split(r"\0+", leftover) if re.search(r"\w", w)]
+        # A bare number left over is a verse number that Sefaria's merge left inside Brenton's text
+        # (7:3, 9:68, 13:7), not a word of the translation.
+        words = [w for w in re.split(r"\0+", leftover)
+                 if re.search(r"\w", w) and not re.fullmatch(r"\s*\d+\s*", w)]
         if words:
             problems.append(f"section {a}-{b}: English not used: {words}")
     covered = [v for a, b in SECTIONS for v in range(a, b + 1)]

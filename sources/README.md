@@ -51,6 +51,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-4.json](scripture/verses-cited-in-chapter-4.json) | Verses cited in the notes to chapter 4 | 4:1-59 | Every Scripture verse the chapter 4 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-5.json](scripture/verses-cited-in-chapter-5.json) | Verses cited in the notes to chapter 5 | 5:1-65 | Every Scripture verse the chapter 5 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-6.json](scripture/verses-cited-in-chapter-6.json) | Verses cited in the notes to chapter 6 | 6:1-67 | Every Scripture verse the chapter 6 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/verses-cited-in-chapter-7.json](scripture/verses-cited-in-chapter-7.json) | Verses cited in the notes to chapter 7 | 7:1-47 | Every Scripture verse the chapter 7 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
@@ -66,6 +67,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [mishnah/avodah-zarah-1-3.json](mishnah/avodah-zarah-1-3.json) | Mishnah Avodah Zarah 1:3 | 1:13 | The pagan festivals: Kalenda, Saturnalia, Kratesis, and the kings' day of genusia (the Gemara debates whether that is a coronation day or a birthday). | he: Public Domain; en: CC-BY |
 | [mishnah/parah-3-5.json](mishnah/parah-3-5.json) | Mishnah Parah 3:5 | chapters 13-16 | The red heifers prepared by each Kohen Gadol, Yochanan Kohen Gadol among them. | he: Public Domain; en: CC-BY |
 | [mishnah/sotah-9-10.json](mishnah/sotah-9-10.json) | Mishnah Sotah 9:10 | chapters 13-16 | The ordinances of Yochanan Kohen Gadol. | he: Public Domain; en: CC-BY |
+| [mishnah/avot-3-2.json](mishnah/avot-3-2.json) | Mishnah Avos 3:2 | 7:31 | Rabbi Chanina, the deputy of the Kohanim: “Pray for the welfare of the kingdom, for were it not for fear of it, men would swallow one another alive.” | he: Public Domain; en: CC-BY |
 | [mishnah/pesachim-9-2.json](mishnah/pesachim-9-2.json) | Mishnah Pesachim 9:2 | 2:1 | The “distant journey” that puts off the pesach offering is, for Rabbi Akiva, “from Modiin outward” (מן המודיעים ולחוץ): Modiin as a measure of distance from Jerusalem. | he: Public Domain; en: CC-BY |
 | [mishnah/chagigah-3-5.json](mishnah/chagigah-3-5.json) | Mishnah Chagigah 3:5 | 2:1 | Potters are believed about the purity of earthenware “from Modiin inward” (מן המודיעית ולפנים), but not beyond it. | he: Public Domain; en: CC-BY |
 | [mishnah/sanhedrin-9-6.json](mishnah/sanhedrin-9-6.json) | Mishnah Sanhedrin 9:6 | 2:24-27 | One who cohabits with a gentile woman: “zealots may strike him” (קנאין פוגעין בו), the law of Pinchas and Zimri. | he: Public Domain; en: CC-BY |
@@ -77,6 +79,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [bavli/avodah-zarah-9a-10a.json](bavli/avodah-zarah-9a-10a.json) | Bavli Avodah Zarah 9a-10a | 1:13, 22, 53 | The kingdoms' years “in the presence of the Temple” (Persia 34, Greece 180, the Hasmoneans 103, Herod 103) (9a); “in the Diaspora one counts only by the Greek kings” (10a), the era later called מנין שטרות. The Talmud itself does not use that phrase. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/avodah-zarah-52b.json](bavli/avodah-zarah-52b.json) | Bavli Avodah Zarah 52b | 1:23, 53-57; 4:43-45 | The stones of the Altar that the Greek kings defiled, and why the Hasmoneans stored them away; on the gentiles' entry into the Heichal and the status of its vessels. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/rosh-hashanah-18b.json](bavli/rosh-hashanah-18b.json) | Bavli Rosh Hashanah 18b | 1:42-52 | 3 Tishrei: the Greek kingdom forbade mentioning the name of Heaven; when the Hasmoneans prevailed they had it written even in documents. On whether Megillas Taanis still holds. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/taanit-18b.json](bavli/taanit-18b.json) | Bavli Taanis 18b | 7:41-46 | On the days of Megillas Taanis. Nicanor's Day, 13 Adar: Nicanor, one of the Greek governors, waved his hand daily against Jerusalem; when the Hasmoneans prevailed they cut off his thumbs and big toes and hung them at the gates of Jerusalem. Also Trajan's Day, 12 Adar. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sukkah-56b.json](bavli/sukkah-56b.json) | Bavli Sukkah 56b | 1:14-17, 21-23 | Miriam bas Bilgah, who married a Greek officer and struck the Altar: “Lukos, lukos (wolf, wolf)!” | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/gittin-57b.json](bavli/gittin-57b.json) | Bavli Gittin 57b | 1:58-61 | The woman and her seven sons, killed for refusing to bow to an idol (cf. II Maccabees 7). The Talmud sets the story in the Roman period, not under Antiochus. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/megillah-11a.json](bavli/megillah-11a.json) | Bavli Megillah 11a | background; chapter 2 | On Vayikra 26:44, ולא געלתים: in the days of the Greeks, “I set up for them Shimon HaTzaddik, Chashmonai and his sons, and Mattisyahu the Kohen Gadol.” | he: CC-BY-SA; en: CC-BY-NC |
@@ -227,6 +230,18 @@ Sefaria numbers 67 verses; Rahlfs and most English Bibles number 63.
 | 23 | 21-22a | | 54 | 52-53a | | 63 | 59b |
 | 24 | 22b | | 55 | 53b | | 64-67 | 60-63 |
 | 25 | 23-24a | | 56 | 54 | | | |
+
+## Verse map, I Maccabees 7
+
+Sefaria numbers 47 verses; Rahlfs and most English Bibles number 50.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1-2 | | 7-11 | 7-11 | | 17-19 | 18-20 |
+| 3 | 3-4 | | 12 | 12-13 | | 20 | 21-22 |
+| 4 | 5 | | 13-14 | 14-15 | | 21-45 | 23-47 |
+| 5 | 6a | | 15 | 16a | | 46 | 48-49 |
+| 6 | 6b | | 16 | 16b-17 | | 47 | 50 |
 
 ## Not here yet
 

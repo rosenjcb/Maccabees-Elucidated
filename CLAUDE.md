@@ -186,6 +186,8 @@ quick look while writing one; it leaves the book's PDF alone. The full book take
 - The English is the version Sefaria calls "Brenton's Septuagint" (from Wikisource), except 2:57,
   which Sefaria's merged text takes from "Brenton's Septuagint -- updated". `END` says so. If a later
   chapter mixes versions too, say so there.
+- Sefaria's merge left a stray verse number inside Brenton's text at 7:3 ("4"), 9:68 ("66") and
+  13:7 ("8"). Leave it out of the bold chunks; `texts.check` ignores a leftover that is a bare number.
 - Bold chunks must match Brenton exactly, punctuation included: put a comma that Brenton lacks
   outside the `«»`. Brenton uses curly apostrophes (`king’s`).
 
