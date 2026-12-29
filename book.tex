@@ -81,7 +81,7 @@
      \setbox\fncolB=\copy\fnall
      \setbox\fncolA=\vsplit\fncolB to \fnh
      \ifdim\dimexpr\ht\fncolB+\dp\fncolB>\fnh \advance\fnh by 1pt \repeat
-   \global\setbox\fncolA=\box\fncolA \global\setbox\fncolB=\box\fncolB}%
+   \global\fnh=\fnh \global\setbox\fncolA=\box\fncolA \global\setbox\fncolB=\box\fncolB}%
   \setbox\fntmp=\vbox{\unvcopy\fncolA}\ifdim\ht\fntmp>\fnh \fnh=\ht\fntmp\fi
   \vskip8pt\hrule height .6pt
   \hbox to\textwidth{\vtop to\fnh{\unvbox\fncolA\vss}\hfil\vtop to\fnh{\unvbox\fncolB\vss}}}

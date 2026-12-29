@@ -175,6 +175,18 @@ CATALOGUE = [
          bears_on="4:1-59",
          about="Every Scripture verse the chapter 4 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-5", versions=TANAKH,
+         title="Verses cited in the notes to chapter 5",
+         refs=["Psalms 83:4-9", "Numbers 34:3-4", "Numbers 21:32", "Judges 11:3", "I Samuel 4:12", "Isaiah 8:23",
+               "Exodus 17:9", "Esther 3:13", "Judges 7:16-20", "I Samuel 11:1-11", "Judges 11:29",
+               "Numbers 22:5", "I Samuel 14:8-10", "Deuteronomy 20:5-9", "I Samuel 31:10", "Genesis 14:5",
+               "Numbers 20:14-21", "Deuteronomy 20:10-14", "Joshua 8:28", "I Samuel 30:18-19",
+               "Numbers 31:48-50", "Numbers 9:6-7", "Genesis 11:4", "Numbers 14:40-45", "Deuteronomy 1:41-44",
+               "Esther 8:16", "Esther 9:4", "Genesis 23:19", "Joshua 14:13-14", "Joshua 15:44",
+               "Deuteronomy 7:5", "Deuteronomy 7:25"],
+         bears_on="5:1-65",
+         about="Every Scripture verse the chapter 5 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11"],
          versions={"he": ("hebrew", [])},
@@ -722,6 +734,24 @@ Sefaria numbers 59 verses; Rahlfs and most English Bibles number 61.
 | 14 | 16-17a | | 28 | 30a | | 51 | 52-53 |
 | 15 | 17b | | 29 | 30b | | 52-59 | 54-61 |
 | | | | 30-34 | 31-35 | | | |
+
+## Verse map, I Maccabees 5
+
+Sefaria numbers 65 verses; Rahlfs and most English Bibles number 68.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-6 | 1-6 | | 26 | 27b | | 40 | 40b |
+| 7 | 7-8 | | 27 | 28a | | 41-47 | 41-47 |
+| 8 | 9 | | 28 | 28b-29 | | 48 | 48a |
+| 9 | 10a | | 29 | 30 | | 49 | 48b |
+| 10 | 10b-11 | | 30 | 31-32 | | 50-52 | 49-51 |
+| 11-19 | 12-20 | | 31-35 | 33-37 | | 53 | 52-53 |
+| 20 | 21-22a | | 36 | 38a | | 54-58 | 54-58 |
+| 21 | 22b | | 37 | 38b | | 59 | 59-60 |
+| 22-24 | 23-25 | | 38 | 39 | | 60 | 61-62 |
+| 25 | 26-27a | | 39 | 40a | | 61 | 63-64 |
+| | | | | | | 62-65 | 65-68 |
 
 ## Not here yet
 

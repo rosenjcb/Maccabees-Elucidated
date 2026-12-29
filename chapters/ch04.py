@@ -347,10 +347,9 @@ FN = {
             "(<i>Shemos</i> 40:21). The Second Temple had no Ark: "
             f"{he('משניטל הארון אבן היתה שם מימות נביאים ראשונים')}, “after the Ark was taken away, a stone "
             "was there from the days of the early prophets” (<i>Yoma</i> 5:2).",
-    "sameday": "On 25 Kislev of the year 145 the heathen had first sacrificed on the idol altar set upon the "
-               "Altar (1:53, 57); the new Altar was dedicated on the same day three years later, in 164 BCE. "
-               "Josephus (<i>Antiquities</i> 12.7.6) and <i>II Maccabees</i> (10:5) also note that it was "
-               "the same day; <i>II Maccabees</i> counts two years (10:3).",
+    "sameday": "On 25 Kislev of the year 145 the heathen had first sacrificed on the idol altar (1:53, 57); "
+               "the new Altar was dedicated on the same day three years later, in 164 BCE, as Josephus also "
+               "notes (<i>Antiquities</i> 12.7.6). <i>II Maccabees</i> counts two years (10:3, 5).",
     "nechemyah": "So the wall of Jerusalem was dedicated in Nechemyah’s day: "
                  f"{he('לעשת חנכה ושמחה ובתודות ובשיר מצלתים נבלים ובכנרות')}, “to keep the dedication with "
                  "gladness, with thanksgiving and with song, with cymbals, lutes and harps” (<i>Nechemyah</i> "
@@ -376,4 +375,4 @@ FN = {
              "Yehudah fights the sons of Esav, in Idumea, in the next chapter (5:3).",
 }
 
-FIGS = {"battles": BATTLES}
+FIGS = {"naaleh": BATTLES}
