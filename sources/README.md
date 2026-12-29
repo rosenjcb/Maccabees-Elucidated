@@ -50,6 +50,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-3.json](scripture/verses-cited-in-chapter-3.json) | Verses cited in the notes to chapter 3 | 3:1-60 | Every Scripture verse the chapter 3 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-4.json](scripture/verses-cited-in-chapter-4.json) | Verses cited in the notes to chapter 4 | 4:1-59 | Every Scripture verse the chapter 4 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-5.json](scripture/verses-cited-in-chapter-5.json) | Verses cited in the notes to chapter 5 | 5:1-65 | Every Scripture verse the chapter 5 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/verses-cited-in-chapter-6.json](scripture/verses-cited-in-chapter-6.json) | Verses cited in the notes to chapter 6 | 6:1-67 | Every Scripture verse the chapter 6 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
@@ -95,7 +96,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [midrash/vayikra-rabbah-13-5.json](midrash/vayikra-rabbah-13-5.json) | Vayikra Rabbah 13:5 | 1:1-13 | The four kingdoms in the visions of Daniel and in the unclean animals of Vayikra 11. | he: CC-BY-NC; en: CC-BY |
 | [midrash/eichah-rabbah-1-50.json](midrash/eichah-rabbah-1-50.json) | Eichah Rabbah 1:50 | 1:58-61 | Miriam bas Nachtom and her seven sons, each commanded by the emperor (קיסר) to bow to an image: the Midrash's telling, again set under Rome. | he: CC-BY-NC; en: CC-BY |
 | [midrash/seder-olam-rabbah-30.json](midrash/seder-olam-rabbah-30.json) | Seder Olam Rabbah 30 | 1:1-13 | The rabbinic chronology of the Second Temple. The he-goat of Daniel 8:21 and the mighty king of Daniel 11:3 are “Alexander of Macedon, who reigned twelve years”; with him prophecy ceased. | he: Public Domain; en: CC0 |
-| [megillot/megillat-taanit.json](megillot/megillat-taanit.json) | Megillas Taanis, with the scholion (Warsaw, 1874) | 1:35-36 (23 Iyar); 1:53-57 (3 and 25 Kislev); chapters 4-16 | The Aramaic list of the Second Temple's days of victory, on which fasting and eulogy are forbidden, with its Hebrew scholion. Many entries are Hasmonean; the scholion is much later than the list, and its explanations are not always reliable. | he: Public Domain; en: CC-BY |
+| [megillot/megillat-taanit.json](megillot/megillat-taanit.json) | Megillas Taanis, with the scholion (Warsaw, 1874) | 1:35-36 (23 Iyar); 1:53-57 (3 and 25 Kislev); 6:67 (28 Shevat, Antiochus removed from Jerusalem); chapters 4-16 | The Aramaic list of the Second Temple's days of victory, on which fasting and eulogy are forbidden, with its Hebrew scholion. Many entries are Hasmonean; the scholion is much later than the list, and its explanations are not always reliable. | he: Public Domain; en: CC-BY |
 | [megillot/megillat-antiochus.json](megillot/megillat-antiochus.json) | Megillas Antiochus (Aramaic; Hebrew; English) | 1:1-62; chapters 2-6 | A post-Talmudic Aramaic scroll of the Chanukah story, read in some communities on Chanukah. It is legendary and confuses persons and events; use it for how the story was told, not as history. | arc: CC-BY-SA; he: CC-BY-SA; en: CC-BY-SA |
 | [halachah/rambam-chanukah-3.json](halachah/rambam-chanukah-3.json) | Rambam, Hilchos Megillah VaChanukah 3:1-3 | 1:22-62; 4:36-57 | The Rambam's summary: the kings of Greece decreed against Israel, abolished their religion, seized their property and daughters, entered the Heichal, breached it and defiled what was pure; then the Hasmoneans prevailed. | he: CC-BY-SA; en: CC-BY-NC |
 | [halachah/rambam-fasts-1.json](halachah/rambam-fasts-1.json) | Rambam, Hilchos Taaniyos 1:1-4 | 3:46-54 | It is a positive commandment to cry out and sound the trumpets over every trouble that comes upon the community (Bamidbar 10:9); this is a way of repentance. | he: CC-BY-SA; en: CC-BY-NC |
@@ -210,6 +211,22 @@ Sefaria numbers 65 verses; Rahlfs and most English Bibles number 68.
 | 22-24 | 23-25 | | 38 | 39 | | 60 | 61-62 |
 | 25 | 26-27a | | 39 | 40a | | 61 | 63-64 |
 | | | | | | | 62-65 | 65-68 |
+
+## Verse map, I Maccabees 6
+
+Sefaria numbers 67 verses; Rahlfs and most English Bibles number 63.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-10 | 1-10 | | 26 | 24b | | 57 | 55a |
+| 11 | 11a | | 27-30 | 25-28 | | 58 | 55b |
+| 12 | 11b | | 31 | 29-30 | | 59 | 56 |
+| 13 | 12a | | 32 | 31a | | 60 | 57a |
+| 14 | 12b | | 33 | 31b | | 61 | 57b |
+| 15-22 | 13-20 | | 34-53 | 32-51 | | 62 | 58-59a |
+| 23 | 21-22a | | 54 | 52-53a | | 63 | 59b |
+| 24 | 22b | | 55 | 53b | | 64-67 | 60-63 |
+| 25 | 23-24a | | 56 | 54 | | | |
 
 ## Not here yet
 

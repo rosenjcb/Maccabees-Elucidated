@@ -187,6 +187,17 @@ CATALOGUE = [
          bears_on="5:1-65",
          about="Every Scripture verse the chapter 5 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-6", versions=TANAKH,
+         title="Verses cited in the notes to chapter 6",
+         refs=["Esther 6:1", "Genesis 31:40", "Daniel 10:8", "Lamentations 1:20", "Genesis 42:38", "Judges 9:17",
+               "Isaiah 63:12", "Genesis 49:11", "Deuteronomy 32:14", "II Samuel 5:23-24", "I Samuel 3:11",
+               "Leviticus 25:1-7", "Leviticus 25:20-22", "Nehemiah 10:32", "Esther 1:1", "Joshua 9:15-20",
+               "Ezekiel 9:1-2", "Psalms 15:4", "Ezekiel 17:15-19", "Genesis 10:22", "Leviticus 26:20",
+               "I Kings 20:43", "I Kings 21:4", "Exodus 28:28", "I Samuel 17:5", "I Samuel 9:7", "Esther 2:20",
+               "Psalms 137:4"],
+         bears_on="6:1-67",
+         about="Every Scripture verse the chapter 6 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11"],
          versions={"he": ("hebrew", [])},
@@ -397,7 +408,7 @@ CATALOGUE = [
          versions={"he": ("hebrew", ["Warsaw, 1874"]),
                    "en": ("english", ["Rabbi Mike Feuer, Jerusalem Anthology"], False)},
          title="Megillas Taanis, with the scholion (Warsaw, 1874)", bears_on="1:35-36 (23 Iyar); 1:53-57 "
-         "(3 and 25 Kislev); chapters 4-16",
+         "(3 and 25 Kislev); 6:67 (28 Shevat, Antiochus removed from Jerusalem); chapters 4-16",
          about="The Aramaic list of the Second Temple's days of victory, on which fasting and eulogy are "
                "forbidden, with its Hebrew scholion. Many entries are Hasmonean; the scholion is much later "
                "than the list, and its explanations are not always reliable."),
@@ -752,6 +763,22 @@ Sefaria numbers 65 verses; Rahlfs and most English Bibles number 68.
 | 22-24 | 23-25 | | 38 | 39 | | 60 | 61-62 |
 | 25 | 26-27a | | 39 | 40a | | 61 | 63-64 |
 | | | | | | | 62-65 | 65-68 |
+
+## Verse map, I Maccabees 6
+
+Sefaria numbers 67 verses; Rahlfs and most English Bibles number 63.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-10 | 1-10 | | 26 | 24b | | 57 | 55a |
+| 11 | 11a | | 27-30 | 25-28 | | 58 | 55b |
+| 12 | 11b | | 31 | 29-30 | | 59 | 56 |
+| 13 | 12a | | 32 | 31a | | 60 | 57a |
+| 14 | 12b | | 33 | 31b | | 61 | 57b |
+| 15-22 | 13-20 | | 34-53 | 32-51 | | 62 | 58-59a |
+| 23 | 21-22a | | 54 | 52-53a | | 63 | 59b |
+| 24 | 22b | | 55 | 53b | | 64-67 | 60-63 |
+| 25 | 23-24a | | 56 | 54 | | | |
 
 ## Not here yet
 
