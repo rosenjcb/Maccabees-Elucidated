@@ -251,6 +251,15 @@ CATALOGUE = [
          bears_on="11:1-82",
          about="Every Scripture verse the chapter 11 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-12", versions=TANAKH,
+         title="Verses cited in the notes to chapter 12",
+         refs=["Exodus 8:11", "Esther 9:30", "Genesis 13:8", "Psalms 119:92", "Ezra 6:10", "Psalms 71:20",
+               "I Kings 22:4", "Numbers 34:8", "Song of Songs 3:8", "I Samuel 23:11",
+               "Ezra 2:33", "Numbers 25:18", "Esther 2:21", "I Samuel 31:12", "Joshua 7:3",
+               "Joshua 7:4", "Genesis 50:11", "Deuteronomy 32:26", "Psalms 83:5"],
+         bears_on="12:1-55",
+         about="Every Scripture verse the chapter 12 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
                "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
@@ -962,6 +971,21 @@ Sefaria numbers 82 verses; Rahlfs and most English Bibles number 74. Brenton's t
 | 25 | 22a | | 54 | 46b | | 80 | 71-72 |
 | 26 | 22b | | 55 | 47a | | 81-82 | 73-74 |
 | 27-28 | 23-24 | |  |  | |  |  |
+
+## Verse map, I Maccabees 12
+
+Sefaria numbers 55 verses; Rahlfs and most English Bibles number 53. Brenton's text has Darius at 12:8
+(Sefaria), where Rahlfs and Fränkel have Areus; "Oniares" at 12:20, where Rahlfs has "to Onias"; and no
+stop after "our's are your's" at 12:24.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1-2 | | 25-42 | 24-41 | | 47-51 | 46-50 |
+| 3 | 3a | | 43 | 42-43 | | 52 | 51-52a |
+| 4 | 3b | | 44 | 44 | | 53 | 52b |
+| 5-22 | 4-21 | | 45 | 45a | | 54 | 53a |
+| 23 | 22-23a | | 46 | 45b | | 55 | 53b |
+| 24 | 23b | |  |  | |  |  |
 
 ## Not here yet
 
