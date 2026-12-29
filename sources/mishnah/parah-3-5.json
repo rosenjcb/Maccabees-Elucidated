@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Parah 3:5",
+ "refs": [
+  "Mishnah Parah 3:5"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Parah_3%3A5",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Parah 3:5",
+   "he": "לא מצאו משבע עושין משש. מחמש. מארבע. משלש. משנים. ומאחת. ומי עשאם. הראשונה עשה משה. והשניה עשה עזרא. וחמש מעזרא ואילך. דברי רבי מאיר. וחכמים אומרים שבע מעזרא ואילך. ומי עשאן שמעון הצדיק ויוחנן כהן גדול עשו שתים שתים אליהו עיני בן הקוף וחנמאל המצרי וישמעאל בן פיאני עשו אחת אחת:",
+   "en": "If they did not find the residue of the ashes of the seven [red cows] they performed the sprinkling with those of six, of five, of four, of three, of two or of one. And who prepared these? Moses prepared the first, Ezra prepared the second, and five were prepared from the time of Ezra, the words of Rabbi Meir. But the sages say: seven from the time of Ezra. And who prepared them? Shimon the Just and Yohanan the high priest prepared two each; Elihoenai the son of Ha-Kof and Hanamel the Egyptian and Ishmael the son of Piabi prepared one each."
+  }
+ ]
+}

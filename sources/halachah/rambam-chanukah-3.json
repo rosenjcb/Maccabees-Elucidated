@@ -1,0 +1,39 @@
+{
+ "title": "Rambam, Hilchos Megillah VaChanukah 3:1-3",
+ "refs": [
+  "Mishneh Torah, Scroll of Esther and Hanukkah 3:1-3"
+ ],
+ "url": "https://www.sefaria.org/Mishneh_Torah%2C_Scroll_of_Esther_and_Hanukkah_3%3A1-3",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Wikisource Mishneh Torah",
+   "license": "CC-BY-SA",
+   "source": "http://he.wikisource.org/wiki/%D7%A8%D7%9E%D7%91%22%D7%9D_%D7%94%D7%9C%D7%9B%D7%95%D7%AA_%D7%9E%D7%92%D7%99%D7%9C%D7%94_%D7%95%D7%97%D7%A0%D7%95%D7%9B%D7%94_%D7%93",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007",
+   "license": "CC-BY-NC",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001020101/NLI",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:1",
+   "he": "בבית שני, כשמלכי יון גזרו גזרות על ישראל, ובטלו דתם, ולא הניחו אותם לעסוק בתורה ובמצוות; ופשטו ידם בממונם ובבנותיהם, ונכנסו להיכל, ופרצו בו פרצות, וטמאו הטהרות; וצר להם לישראל מאד מפניהם, ולחצום לחץ גדול. עד שריחם עליהם אלהי אבותינו, והושיעם מידם והצילם, וגברו בני חשמונאי הכהנים הגדולים, והרגום, והושיעו ישראל מידם; והעמידו מלך מן הכהנים, וחזרה מלכות לישראל יתר על מאתים שנים, עד החורבן השני.[עריכה]",
+   "en": "In [the era of] the Second Temple, the Greek kingdom issued decrees against the Jewish people, [attempting to] nullify their faith and refusing to allow them to observe the Torah and its commandments. They extended their hands against their property and their daughters; they entered the Sanctuary, wrought havoc within, and made the sacraments impure.\nThe Jews suffered great difficulties from them, for they oppressed them greatly until the God of our ancestors had mercy upon them, delivered them from their hand, and saved them. The sons of the Hasmoneans, the High Priests, overcame [them], slew them, and saved the Jews from their hand.\nThey appointed a king from the priests, and sovereignty returned to Israel for more than 200 years, until the destruction of the Second Temple."
+  },
+  {
+   "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:2",
+   "he": "וכשגברו ישראל על אויביהם ואבדום בכ\"ה בחדש כסליו היה ונכנסו להיכל ולא מצאו שמן טהור במקדש אלא פך אחד ולא היה בו להדליק אלא יום אחד בלבד והדליקו ממנו נרות המערכה שמונה ימים עד שכתשו זיתים והוציאו שמן טהור.",
+   "en": "When the Jews overcame their enemies and destroyed them, they entered the Sanctuary; this was on the twenty-fifth of Kislev. They could not find any pure oil in the Sanctuary, with the exception of a single cruse. It contained enough oil to burn for merely one day. They lit the arrangement of candles from it for eight days until they could crush olives and produce pure oil."
+  },
+  {
+   "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:3",
+   "he": "ומפני זה התקינו חכמים שבאותו הדור שיהיו שמונת ימים האלו שתחלתן כ\"ה בכסליו ימי שמחה והלל ומדליקין בהן הנרות בערב על פתחי הבתים בכל לילה ולילה משמונת הלילות להראות ולגלות הנס. וימים אלו הן הנקראין חנוכה והן אסורין בהספד ותענית כימי הפורים. והדלקת הנרות בהן מצוה מדברי סופרים כקריאת המגילה.",
+   "en": "Accordingly, the Sages of that generation ordained that these eight days, which begin from the twenty-fifth of Kislev, should be commemorated to be days of happiness and praise [of God]. Candles should be lit in the evening at the entrance to the houses on each and every one of these eight nights to publicize and reveal the miracle.\nThese days are called Chanukah. It is forbidden to eulogize and fast on them, as on the days of Purim. Lighting the candles on these days is a Rabbinic mitzvah, like the reading of the Megillah."
+  }
+ ]
+}

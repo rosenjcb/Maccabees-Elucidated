@@ -49,7 +49,7 @@ A = {
     3: [("ויוסף להלחם מלחמות רבות,", "«And He fought a lot of battles,»"),
         ("וילכד ערים בצורות,", "«and took almost all the strong holds,»"),
         ("ויך את מלכי הארץ לפי חרב.", "«and slew almost all the kings of the earth,» [by the sword].")],
-    4: [("וילך הלוך ונסוע עד קצווי ארץ,", "«And went through to the ends of the earth,»"),
+    4: [("וילך הלוך ונסוע עד קצווי ארץ,", "«And went through to the ends of the earth,»{fn:tamid}"),
         ("וייקח שלל גויים רבים.", "«and took spoils of many nations,»")],
     5: [("ויהי כי נכבשו כל הארצות לפניו,", "«insomuch that the earth was quiet before him;»"),
         ("וירום לבו ויגבה מאוד.", "«whereupon he was exalted and his heart was lifted up.»{fn:heart}")],
@@ -87,7 +87,7 @@ A = {
          ("ויצווה המלך בידם ללכת בדרכי הגויים ובחוקותיהם.", "«who gave them a license to do after the ordinances of the heathen,»")],
     17: [("ויקימו בית משחק בירושלים במשפט הגויים,", "«whereupon they built a place of exercise» — a gymnasium{fn:gym} — «at Jerusalem according to the customs of the heathen»"),
          ("ולא מלו עוד את בניהם,", "«and made themselves uncircumcised,»{fn:uncirc}"),
-         ("ויעזבו את ברית הקודש ללכת בחקותם,", "«and forsook the holy covenant, and joined themselves to the heathen,»"),
+         ("ויעזבו את ברית הקודש ללכת בחקותם,", "«and forsook the holy covenant, and joined themselves to the heathen,»{fn:bilgah}"),
          ("ויתמכרו לעשות הרע בעיני ה׳.", "«and were sold to do mischief» [in the eyes of %H%].{fn:sold}")],
     18: [("ויהי כשבת אנטיוכוס בטח על כסא מלכותו,", "«Now when the kingdom was established before Antiochus,»"),
          ("וישאהו לבו לכבוש את ארץ מצרים", "«he thought to reign over Egypt»"),
@@ -101,7 +101,7 @@ A = {
          ("והעם נפלו חללים חללים.", "«and many were wounded to death.»")],
     21: [("וילכוד כל עיר מבצר במצרים,", "«Thus they got the strong cities in the land of Egypt»"),
          ("ויבוז שלל רב מאוד.", "«and he took the spoils thereof.»")],
-    22: [("ויהי אחרי שובו מהכות את מצרים,", "«And after that Antiochus had smitten Egypt, he returned again»"),
+    22: [("ויהי אחרי שובו מהכות את מצרים,", "«And after that Antiochus had smitten Egypt, he returned again»{fn:dan28}"),
          ("בשנת שלוש וארבעים ומאה,", "«in the hundred forty and third year,»{fn:y143}"),
          ("ויעל על ישראל למלחמה,", "«and went up against Israel»"),
          ("ויבוא בחיל כבד ועצום ירושלימה.", "«and Jerusalem with a great multitude,»")],
@@ -116,7 +116,7 @@ A = {
          ("ויקצץ אותם.", "«all which he pulled off.»")],
     24: [("וייקח גם את הכסף ואת הזהב", "«He took also the silver and the gold,»"),
          ("וכל כלי חמדה", "«and the precious vessels:»"),
-         ("וכל אוצר טמון אשר מצא,", "«also he took the hidden treasures which he found.»"),
+         ("וכל אוצר טמון אשר מצא,", "«also he took the hidden treasures which he found.»{fn:treasure}"),
          ("וייקחם ויעבירם אל ארצו.", "«And when he had taken all away, he went into his own land,»")],
     25: [("ויך מכה רבה בעם,", "«having made a great massacre,»"),
          ("וידבר אליהם בגאווה ובוז.", "«and spoken very proudly.»")],
@@ -150,7 +150,7 @@ A = {
          ("ויצברו בה אוכל ונשק", "«They stored it also with armour and victuals,»"),
          ("וכל רכוש ירושלים העבירו שמה.", "«and when they had gathered together the spoils of Jerusalem, they laid them up there,»")],
     37: [("ויארבו מעל המצודה למקדש ה׳,", "«For it was a place to lie in wait against the sanctuary,» [of %H%;]"),
-         ("וישפכו דם נקי סביבותיו ויחללוהו,", "«Thus they shed innocent blood on every side of the sanctuary, and defiled it:»"),
+         ("וישפכו דם נקי סביבותיו ויחללוהו,", "«Thus they shed innocent blood on every side of the sanctuary, and defiled it:»{fn:breaches}"),
          ("ותהי לשטן ולמוקש לישראל ימים רבים.", "«and so they became a sore snare:» «and an evil adversary to Israel» [for many days].")],
     38: [("וינוס כל אזרח בישראל מירושלים,", "«Insomuch that the inhabitants of Jerusalem fled because of them:»"),
          ("וזרים ישבו תחתם.", "«whereupon the city was made an habitation of strangers,»"),
@@ -180,7 +180,7 @@ A = {
          ("ולהקריב בשר חזיר וכל בהמה טמאה.", "«and sacrifice swine’s flesh, and unclean beasts:»")],
     48: [("ויצווה לבלתי המול להם כל זכר,", "«That they should also leave their children uncircumcised,»"),
          ("ולשקץ את נפשותם בכל דבר פיגול,", "«and make their souls abominable with all manner of uncleanness and profanation:»{fn:piggul}"),
-         ("להעבירם מחוקות אלוהים", "«To the end they might forget the law,»"),
+         ("להעבירם מחוקות אלוהים", "«To the end they might forget the law,»{fn:hanissim}"),
          ("ולשנות את דרכם.", "«and change all the ordinances.»")],
     49: [("וכל איש אשר ימרה את פי המלך —", "«And whosoever would not do according to the commandment of the king,»"),
          ("מות יומת.", "«he said, he should die.»")],
@@ -229,7 +229,7 @@ TIMELINE = r"""\fnfig{THE SELEUCID ERA IN THIS CHAPTER}{%
 137&175&Antiochus IV becomes king (v.~13)\\\hline
 143&169&The Sanctuary plundered (v.~22)\\\hline
 145&167&Idol altar set on the Altar, 15 Kislev (v.~53)\\\hline
-148&164&The Altar rededicated, 25 Kislev (4:52)
+148&164&The Altar rededicated, 25 Kislev (4:51)
 \end{tabular}}{}"""
 
 # Plan of the Heichal at 3 units per amah: Kodesh HaKodashim 20x20, Heichal 40x20, west at left, north up.
@@ -259,14 +259,25 @@ FN = {
               "published by Sefaria. The original Hebrew of I Maccabees is lost, and both are translations of the "
               "Greek, so they do not always agree. In the elucidation, words in <b>bold</b> are the English "
               "version, at times rearranged to follow the order of the Hebrew; words in brackets render Fränkel’s "
-              "Hebrew where the English has no counterpart; other words in regular type are explanatory.",
+              "Hebrew where the English has no counterpart; other words in regular type are explanatory. The "
+              "notes, introductions and diagrams were written for this edition. Verse numbers, here and in "
+              "references to other chapters of I Maccabees, follow Sefaria’s text; most English Bibles divide "
+              "this chapter into 64 verses.",
     "alex": "Alexander the Great (356–323 BCE). His victory over Darius III at Gaugamela in 331 BCE ended the "
-            "Persian Empire, under which the Jews had lived since the return from Babylon. The Talmud records "
-            "his meeting with Shimon HaTzaddik, the Kohen Gadol, who went out to greet him (<i>Yoma</i> 69a).",
+            "Persian Empire, under which the Jews had lived since the return from Babylon. The Talmud relates that "
+            "when the Cutheans had obtained his leave to destroy the Beis HaMikdash, Shimon HaTzaddik went out to "
+            "meet him dressed in the priestly garments. Alexander stepped down from his chariot and bowed before "
+            f"him, explaining, {he('דמות דיוקנו של זה מנצחת לפני בבית מלחמתי')}, “the likeness of this man’s "
+            "image leads me to victory in my battles” (<i>Yoma</i> 69a). Josephus tells the story of the Kohen "
+            "Gadol Jaddua (<i>Antiquities</i> 11.8.5).",
     "kittim": f"{he('כתים')}, <i>Kittim,</i> named for Kition on Cyprus. Scripture extends the name to the peoples "
-              f"of the western sea ({he('וצים מיד כתים')}, <i>Bamidbar</i> 24:24). In <i>Daniel</i> 11:30 the "
-              "“ships of Kittim” are generally understood as the Roman fleet that would force Antiochus out of "
-              "Egypt (see note {ref:ptolemy}); this book uses the name for Macedon.",
+              f"of the western sea ({he('וצים מיד כתים')}, <i>Bamidbar</i> 24:24). In <i>Daniel</i> 11:30 Rashi "
+              f"explains {he('כתים')} as the Romans, and historians read that verse’s “ships of Kittim” as the "
+              "Roman fleet that would force Antiochus out of Egypt (see note {ref:ptolemy}); this book uses the "
+              "name for Macedon.",
+    "tamid": "The Talmud tells that at the gate of Gan Eden Alexander demanded a gift, and was given an eyeball "
+             "that outweighed all his gold and silver until it was covered with a little earth: the eye of man is "
+             "never satisfied (<i>Tamid</i> 32b, citing <i>Mishlei</i> 27:20).",
     "heart": f"{he('וירום לבו ויגבה')} — Fränkel uses Scripture’s language for the pride that precedes a fall: "
              f"{he('ורם לבבך')} (<i>Devarim</i> 8:14), and, of King Uzziah, {he('גבה לבו עד להשחית')} "
              "(<i>II Divrei HaYamim</i> 26:16).",
@@ -275,37 +286,67 @@ FN = {
     "karvu": f"{he('וירא כי קרבו ימיו למות')} echoes the deathbed scenes of Yaakov (<i>Bereishis</i> 47:29) and of "
              f"David (<i>I Melachim</i> 2:1). Fränkel’s {he('וייפול למשכב')} in the preceding verse is taken from "
              "<i>Shemos</i> 21:18.",
-    "twelve": "336–323 BCE. Alexander died in Babylon at the age of thirty-two.",
+    "twelve": "336–323 BCE; he died in Babylon at thirty-two. <i>Seder Olam</i> (ch. 30) also gives him twelve "
+              "years, and identifies him with the great horn of Daniel’s he-goat, “the first king” of Greece, "
+              "broken at the height of its strength (<i>Daniel</i> 8:8, 21).",
     "diadochi": "The <i>Diadochi</i> (“successors”), Alexander’s generals, divided his empire among themselves. "
+                "Josephus, who says that this happened only after his death, names Antigonus in Asia, Seleucus in "
+                "Babylon, Lysimachus at the Hellespont, Cassander in Macedonia and Ptolemy in Egypt "
+                "(<i>Antiquities</i> 12.1.1). Daniel had foreseen it: "
+                f"{he('תשבר מלכותו ותחץ לארבע רוחות השמים ולא לאחריתו')}, “his kingdom shall be broken, and "
+                "shall be divided toward the four winds of heaven, but not to his posterity” (<i>Daniel</i> 11:4). "
                 "Eretz Yisrael fell first to the Ptolemies of Egypt and, about 200 BCE, to the Seleucids of Syria.",
     "epiphanes": f"Antiochus IV (reigned 175–164 BCE). <i>Epiphanes</i> means “[god] manifest”; his critics "
                  f"punned <i>Epimanes,</i> “the madman” (Polybius). Fränkel renders it {he('המפואר')}, “the "
                  "glorified.” He had been held in Rome as a hostage under the Peace of Apamea (188 BCE), which "
                  "ended his father Antiochus III’s war with Rome.",
-    "era": "The book dates by the Seleucid era, which began in 312/311 BCE; year 137 is 175 BCE. This is the "
-           f"count the Talmud calls {he('מנין שטרות')}, the “count of contracts,” long used in Jewish documents "
-           "(<i>Avodah Zarah</i> 10a). See the chart.",
+    "era": "The book dates by the Seleucid era, which began in 312/311 BCE; year 137 is 175 BCE. Jewish "
+           "documents were dated by this era for many centuries: "
+           f"{he('בגולה אין מונין אלא למלכי יונים בלבד')}, “in the Diaspora one counts only by the Greek kings” "
+           f"(<i>Avodah Zarah</i> 10a). Later generations called it {he('מנין שטרות')}, the “count of "
+           "documents.” The Talmud there reckons that the Greeks ruled for 180 years while the Temple stood (9a). "
+           "See the chart.",
     "belial": "Fränkel casts this verse in the words of <i>Devarim</i> 13:14, the law of the city led astray into "
               f"idolatry: {he('יצאו אנשים בני בליעל מקרבך וידיחו את ישבי עירם לאמר')}. The Hellenizers are thus "
               f"branded as {he('מדיחים')}, those who lead the people astray.",
     "gym": f"Greek <i>gymnasion,</i> Fränkel’s {he('בית משחק')}. It was built under the Hellenizing Kohen Gadol "
-           "Jason [Yehoshua], who had bought the office from Antiochus (<i>II Maccabees</i> 4:7–12).",
+           "Jason, who had bought the office from Antiochus and set the gymnasium right below the citadel "
+           "(<i>II Maccabees</i> 4:7–12). His Hebrew name was Yeshua (Josephus, <i>Antiquities</i> 12.5.1).",
     "uncirc": "The Greek says they “made themselves foreskins”: since athletes exercised unclothed, Hellenizers "
-              "surgically disguised their circumcision. Fränkel’s Hebrew says instead that they no longer "
+              "surgically disguised their circumcision. Josephus, too, says that they hid it so as to pass for "
+              "Greeks when unclothed (<i>Antiquities</i> 12.5.1). Fränkel’s Hebrew says instead that they no longer "
               f"circumcised their sons: {he('ולא מלו עוד את בניהם')}.",
+    "bilgah": "Among those who forsook the covenant the Sages record Miriam, of the priestly family of Bilgah, who "
+              "abandoned her faith and married an officer of the Greek kings. When the Greeks entered the Heichal "
+              f"she kicked the Altar with her sandal, crying, {he('לוקוס לוקוס')}, “<i>Lukos, lukos</i> [Wolf, "
+              "wolf]! How long will you consume the wealth of Israel, yet not stand by them in their time of "
+              "distress?” When the Sages heard of it, they penalized her family’s priestly watch for all time "
+              "(<i>Succah</i> 56b; Mishnah <i>Succah</i> 5:8).",
     "sold": f"{he('ויתמכרו לעשות הרע בעיני ה׳')} is the language of <i>II Melachim</i> 17:17; cf. "
             "<i>I Melachim</i> 21:20, said of Ahab.",
-    "elephants": f"Fränkel writes {he('שנהבים')}, the word <i>I Melachim</i> 10:22 uses for ivory, which the "
-                 "commentators there explain as elephant tusk.",
+    "elephants": f"Fränkel writes {he('שנהבים')}, the word <i>I Melachim</i> 10:22 uses for ivory, which Targum "
+                 f"Yonasan there renders {he('שן דפיל')}, “elephant’s tooth” (cited by Rashi and Radak).",
     "ptolemy": "Ptolemy VI Philometor, Antiochus’s nephew, in the Sixth Syrian War (170–168 BCE). A second "
                "campaign ended when the Roman envoy Popilius Laenas drew a circle in the sand around Antiochus and "
-               "demanded his answer before he stepped out of it.",
-    "y143": "169 BCE. According to <i>II Maccabees</i> 5:15, the Kohen Gadol Menelaus himself guided Antiochus "
-            "into the Sanctuary.",
+               "demanded his answer before he stepped out of it. This is not King Talmai of the Talmud, at whose "
+               "command seventy-two elders translated the Torah into Greek (<i>Megillah</i> 9a); that was Ptolemy "
+               "II, about a century earlier.",
+    "dan28": "Historians read <i>Daniel</i> 11:25–28 as this campaign: the king of the north stirs up his army "
+             "against the king of the south, and then "
+             f"{he('וישב ארצו ברכוש גדול ולבבו על ברית קדש')}, “he shall return to his land with great "
+             "substance, and his heart shall be against the holy covenant” (11:28). Rashi reads the passage as "
+             "Rome.",
+    "y143": "169 BCE. Josephus says that the king’s partisans opened the gates to him (<i>Antiquities</i> "
+            "12.5.3); according to <i>II Maccabees</i> 5:15, the Kohen Gadol Menelaus himself guided him into the "
+            "Sanctuary.",
     "heichal": "The furnishings of the Heichal: the golden Altar of incense, the Menorah and the Table of the "
                "showbread (<i>Shemos</i> 25:23–40; 30:1–10). The Talmud’s account of Chanukah begins with this "
                f"desecration: {he('כשנכנסו יוונים להיכל טמאו כל השמנים שבהיכל')}, “when the Greeks entered the "
                "Heichal, they defiled all the oils in the Heichal” (<i>Shabbos</i> 21b). See the diagram.",
+    "treasure": "<i>II Maccabees</i> 5:21 puts the plunder at 1,800 talents. Josephus places the stripping of the "
+                "Sanctuary two years later, on the king’s second visit (compare vv. 30–33), and says that he was "
+                "“led by his covetous inclination” (<i>Antiquities</i> 12.5.4). Answering the slanders of Apion, he "
+                "adds that the king robbed the Temple because he needed money (<i>Against Apion</i> 2.8).",
     "dirge": "The narrative breaks here into a lament in biblical parallelism (vv. 26–29), which Fränkel weaves "
              f"out of Scriptural phrases: {he('אומללו')} (<i>Eichah</i> 2:8), {he('חמרמרו')} (<i>Iyov</i> 16:16), "
              f"and the bridegroom and bride of <i>Yoel</i> 2:16.",
@@ -318,36 +359,57 @@ FN = {
     "deceit": f"{he('תוך ומרמה')} is <i>Tehillim</i> 55:12; {he('וידבר אתם טובות')} recalls <i>Yirmiyahu</i> "
               f"12:6, {he('אל תאמן בם כי ידברו אליך טובות')}. According to <i>II Maccabees</i> 5:25–26, he "
               "waited for the Sabbath, when the Jews would not fight, before he struck.",
-    "akra": "The Akra, a fortress overlooking the Temple Mount, garrisoned by the king’s troops and by "
-            "Hellenizing Jews. It held out for a quarter century, until Shimon the Hasmonean took it in the year "
-            "171 [141 BCE] (<i>I Maccabees</i> 13:49–51). <i>Megillas Taanis</i> counts the day its garrison left "
-            "Jerusalem, 23 Iyar, among the days of celebration on which fasting is forbidden.",
+    "akra": "The Akra. Josephus describes it as a citadel in the lower city, high enough to overlook the Temple, "
+            "walled and towered, and held by a Macedonian garrison and by the lawless among the Jews "
+            "(<i>Antiquities</i> 12.5.4). It held out for a quarter century, until Shimon the Hasmonean took it in "
+            "the year 171 [141 BCE] (13:50–53). <i>Megillas Taanis</i> makes that day a festival: "
+            f"{he('בעשרין ותלתא ביה נפקו בני חקרא מירושלם')}, “On the twenty-third of [Iyar] the men of the "
+            "Akra went out of Jerusalem.”",
+    "breaches": "The Mishnah records thirteen breaches that “the kings of Greece” made in the <i>soreg,</i> the "
+                "low lattice fence that ringed the inner precincts of the Temple Mount; when they were closed, the "
+                "Sages instituted thirteen prostrations, one opposite each (<i>Middos</i> 2:3). The Rambam counts "
+                f"this among the Greek outrages: {he('ונכנסו להיכל ופרצו בו פרצות וטמאו הטהרות')}, “they "
+                "entered the Heichal, made breaches in it, and defiled what was pure” (<i>Hilchos Chanukah</i> 3:1).",
     "vomit": f"Fränkel’s Hebrew is starker: {he('ותקיא את בניה')}, “it vomited out its children,” the language "
              "with which the Torah warns that the Land expels a sinful people (<i>Vayikra</i> 18:25–28).",
     "amos": f"From <i>Amos</i> 8:10, {he('והפכתי חגיכם לאבל')}, quoted almost word for word in the Greek as "
             "well. Chapter 4 will reverse it: at the rededication “there was very great gladness among the "
-            "people” (4:58).",
+            "people” (4:56).",
     "onelaw": f"The Hebrew reads {he('אך תורה אחת וחוקה אחת')}, “only one law and one statute,” an ironic "
               f"inversion of the Torah’s own formula, {he('תורה אחת ומשפט אחד')} (<i>Bamidbar</i> 15:16; cf. "
               "9:14). Historians find no evidence of such an empire-wide decree; the persecution seems to have "
-              "fallen on Judea alone.",
+              "fallen on Judea alone. The Samaritans, Josephus relates, petitioned the king to exempt them as no "
+              "kin of the Jews, and to name their temple on Mount Gerizim for Zeus (<i>Antiquities</i> 12.5.5; cf. "
+              "<i>II Maccabees</i> 6:2).",
     "decrees": "The decrees strike at each pillar of Jewish life in turn: the Temple service, Shabbos and the "
-               "festivals, <i>bris milah,</i> and the dietary laws.",
+               "festivals, <i>bris milah,</i> and the dietary laws. The Sages remembered others: the Greek kingdom "
+               "forbade the mention of the Name of Heaven (<i>Rosh Hashanah</i> 18b), and commanded, "
+               f"{he('כתבו על קרן השור שאין לכם חלק באלהי ישראל')}, “Write on the horn of the ox that you have no "
+               "portion in the God of Israel” (<i>Bereishis Rabbah</i> 2:4).",
+    "hanissim": "The two aims named here, that Israel forget the Torah and be turned from its statutes, are those "
+                "of <i>Al HaNissim,</i> the thanksgiving said on Chanukah: the wicked kingdom of Greece rose "
+                f"against Israel {he('להשכיחם תורתך ולהעבירם מחקי רצונך')}, “to make them forget Your Torah and "
+                "to turn them from the statutes of Your will.” Fränkel’s wording is close to the prayer’s.",
     "piggul": f"{he('דבר פיגול')}; cf. <i>Yeshayahu</i> 65:4, where {he('פגלים')} appears beside "
               f"{he('האכלים בשר החזיר')}, “those who eat the flesh of swine.”",
-    "overseers": "Chapter 2 opens with one such visit, to Modein, where Mattathias refuses to sacrifice and "
-                 "begins the revolt.",
+    "overseers": "In chapter 2 the king’s officers come to Modein (2:14), where Mattathias refuses to sacrifice "
+                 "and begins the revolt.",
     "kislev15": "Kislev of 167 BCE.",
-    "abom": f"{he('שיקוץ משומם')} is the phrase of <i>Daniel</i> 11:31 and 12:11, generally understood as a "
-            "bitter pun on the name of the Syrian god <i>Baal Shamem,</i> “Lord of Heaven,” whose altar was "
+    "abom": f"{he('שיקוץ משומם')} is the phrase of <i>Daniel</i> 11:31 (cf. 9:27; 12:11), generally understood "
+            "as a bitter pun on the name of the Syrian god <i>Baal Shamem,</i> “Lord of Heaven,” whose altar was "
             "erected upon the Altar. <i>II Maccabees</i> 6:2 says that the Temple was renamed for Olympian Zeus.",
     "kislev25": "Exactly three years later, on 25 Kislev of the year 148 [164 BCE], Yehudah and his brothers "
                 "purified the Sanctuary and dedicated a new Altar, on the very day on which the gentiles had "
-                "defiled it (<i>I Maccabees</i> 4:52–54): the origin of Chanukah.",
+                "defiled it (4:51–54): the origin of Chanukah. The stones of the defiled Altar were stored away "
+                "(4:44–45); the Mishnah places them in a chamber of the Beis HaMoked, "
+                f"{he('בה גנזו בני חשמונאי את אבני המזבח ששקצום מלכי יון')}, “in which the Hasmoneans stored away "
+                "the stones of the Altar that the kings of Greece had defiled” (<i>Middos</i> 1:6).",
     "women": "<i>II Maccabees</i> 6:10 tells of two such mothers, who were paraded about the city with their "
              "infants at their breasts and then thrown from the wall.",
-    "martyrs": "Their stories are told at length in <i>II Maccabees</i> 6–7: the aged scribe Eleazar, and the "
-               "mother and her seven sons, whose story the Talmud also tells (<i>Gittin</i> 57b).",
+    "martyrs": "Their stories are told at length in <i>II Maccabees</i>: the aged scribe Eleazar (6:18–31), and "
+               "the mother and her seven sons (ch. 7). The Talmud tells of a mother and seven sons who would not bow "
+               "to an idol, but sets the story under the Roman emperor (<i>Gittin</i> 57b; <i>Eichah Rabbah</i> "
+               "1:50 calls her Miriam bas Nachtom).",
     "wrath": f"Fränkel closes with the words of <i>II Melachim</i> 3:27, {he('ויהי קצף גדול על ישראל')}. "
              "Whose wrath, the verse does not say; <i>II Maccabees</i> 6:12–16 presents the persecution as "
              "chastisement meant to discipline the nation, not to destroy it.",
@@ -356,7 +418,9 @@ FN = {
 END = ("<b>Sources.</b> Hebrew text: Y. S. Fränkel, <i>Kesuvim Acharonim</i> (Leipzig, 1830), public domain; "
        "digitized by Da’at and published by Sefaria. English text: “Brenton’s Septuagint — updated,” Sefaria "
        "(sefaria.org), licensed CC BY-SA and reproduced here under the same license. Both were taken from "
-       "Sefaria’s public text export. The elucidation, footnotes and diagrams were prepared for this edition.")
+       "Sefaria’s public text export. The elucidation, footnotes and diagrams were prepared for this edition. "
+       "Quotations from the Talmud, Midrash, Josephus and other works were checked against the texts published "
+       "by Sefaria, and the Greek of I and II Maccabees against Rahlfs’s Septuagint.")
 
 # Diagrams shown with a footnote (by its key). The page filler may move a diagram to a later page.
 FIGS = {"era": TIMELINE, "heichal": HEICHAL}

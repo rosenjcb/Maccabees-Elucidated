@@ -30,6 +30,7 @@ def lualatex():
 if not (ROOT / "fonts").is_dir():
     subprocess.run([sys.executable, "-I", "fetch_fonts.py"], cwd=ROOT, check=True)
 subprocess.run([sys.executable, "-I", "make_tex.py"], cwd=ROOT, check=True)
+subprocess.run([sys.executable, "-I", "check_quotes.py"], cwd=ROOT, check=True)  # quotations vs. sources/
 
 BUILD.mkdir(exist_ok=True)
 with open(BUILD / "run.txt", "wb") as out:

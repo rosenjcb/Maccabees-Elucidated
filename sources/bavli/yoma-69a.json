@@ -1,0 +1,104 @@
+{
+ "title": "Bavli Yoma 69a",
+ "refs": [
+  "Yoma 69a"
+ ],
+ "url": "https://www.sefaria.org/Yoma_69a",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Wikisource Talmud Bavli",
+   "license": "CC-BY-SA",
+   "source": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "William Davidson Edition - English",
+   "license": "CC-BY-NC",
+   "source": "https://korenpub.com/collections/the-noe-edition-koren-talmud-bavli-1",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Yoma 69a:1",
+   "he": "וסיפא איצטריכא ליה פושטין ומקפלין ומניחין תחת ראשיהם",
+   "en": "That mishna’s teaching highlighting the prohibition to sleep in priestly vestments **is needed for the latter clause** of that mishna, which states: **They remove** their priestly vestments **and fold them and place them under their heads.** Since they are allowed to sleep on them, it must be emphasized that they may not sleep while wearing them."
+  },
+  {
+   "ref": "Yoma 69a:2",
+   "he": "פושטין ומקפלין ומניחין אותן תחת ראשיהן שמעת מינה בגדי כהונה ניתנו ליהנות בהן אמר רב פפא לא תימא תחת ראשיהן אלא אימא כנגד ראשיהן אמר רב משרשיא שמעת מינה תפילין מן הצד שפיר דמי",
+   "en": "The Gemara considers resolving the dilemma from the latter clause: **They remove** their priestly vestments **and fold them and place them under their heads.** The Gemara suggests: **Learn from this** that **it is permitted to derive benefit from priestly vestments. Rav Pappa said: Do not say** that the mishna means they may actually place the vestments **under their heads** as a pillow; **rather, say** that the mishna permits the vestments to be placed only **next to their heads. Rav Mesharshiyya said:** Given this understanding of that mishna, one can **learn from here** that one who places **phylacteries to the side** of his head when he sleeps has done **well;** there is no concern that he will turn over in his sleep and lie upon them."
+  },
+  {
+   "ref": "Yoma 69a:3",
+   "he": "הכי נמי מסתברא דכנגד ראשיהן דאי סלקא דעתך תחת ראשיהן ותיפוק לי משום כלאים דהא איכא אבנט ונהי נמי דניתנו ליהנות בהן הא מתהני מכלאים",
+   "en": "**So too, it is reasonable** to say **that** the mishna permits the vestments to be placed only **next to their heads** and not under their heads; **as, if it could enter your mind** to say that the mishna permits the vestments to be placed **under their heads, and I would derive** that it is prohibited **due to** the fact the priestly vestments contain a forbidden mixture of **diverse kinds, as** among them **there is** the **belt,** which is woven from a mixture of wool and linen. **And even if** it is assumed **that it is permitted to derive benefit from** priestly vestments, it would still be prohibited to lie upon them because by doing so the priests would be **deriving benefit from** a garment made of **diverse kinds.**"
+  },
+  {
+   "ref": "Yoma 69a:4",
+   "he": "הניחא למ\"ד אבנטו של כהן גדול (בשאר ימות השנה) זה הוא אבנטו של כהן הדיוט אלא למאן דאמר אבנטו של כ\"ג לא זה הוא אבנטו של כהן הדיוט מאי איכא למימר",
+   "en": "The Gemara elaborates on the preceding argument: If one claims that the mishna permits priests to sleep upon their vestments, **it works out well according to the one who said: The belt of the High Priest** worn on Yom Kippur, which does not contain diverse kinds, **is the same as the belt of a common priest.** According to this view, the common priest’s belt does not contain diverse kinds, and therefore it may be permitted for a priest to sleep upon it. **However, according to the one who said** that **the High Priest’s belt** on Yom Kippur **is not the same as the belt of a common priest,** and that the belt of the common priest is made of diverse kinds, **what is there to say?** How could the mishna possibly permit priests to sleep upon their vestments?"
+  },
+  {
+   "ref": "Yoma 69a:5",
+   "he": "וכי תימא כלאים בלבישה והעלאה הוא דאסור בהצעה שרי והתניא (ויקרא יט, יט) לא יעלה עליך אבל אתה מותר להציעו תחתיך אבל אמרו חכמים אסור לעשות כן שמא תיכרך נימא אחת על בשרו",
+   "en": "**And if you say** that with regard to the prohibition of **diverse kinds** only **wearing** or **placing** the garment **upon oneself is prohibited, but spreading them out** and lying upon them on **is permitted,** and as such it should be permitted for the priests to sleep upon their vestments, this is incorrect. As, **wasn’t it taught** in a baraita that the verse states: **“Neither shall there come upon you** a garment of diverse kinds”(Leviticus 19:19), which implies: **But you are permitted to spread it beneath you** to lie upon. This is true according to Torah law, **but the Sages said: It is prohibited to do so, lest a fiber wrap upon his flesh,** which would lead to the transgression of the Torah prohibition."
+  },
+  {
+   "ref": "Yoma 69a:6",
+   "he": "וכ\"ת דמפסיק ליה מידי ביני ביני והאמר ר\"ש בן פזי אמר ר' יהושע בן לוי אמר רבי משום קהלא קדישא שבירושלים אפי' עשר מצעות זו על גב זו וכלאים תחתיהן אסור לישן עליהן אלא לאו שמע מינה כנגד ראשיהן שמע מינה",
+   "en": "**And if you say** that a priest could still avoid the prohibition of diverse kinds by **placing a separation between** himself and the belt containing diverse kinds, **didn’t Rabbi Shimon ben Pazi say** that **Rabbi Yehoshua ben Levi said** that **Rabbi** Yehuda HaNasi **said in the name of the holy community in Jerusalem: Even** if there are **ten mattresses** piled **one atop the other and** a garment of **diverse kinds** is placed **underneath them** all, **it is prohibited to sleep upon them?** This is because the rabbinic decree is applied equally to all cases irrespective of whether the original concern exists. Therefore, there can be no way for the priests to sleep upon the vestments without transgressing the prohibition of diverse kinds. **Rather,** must one **not conclude from** the preceding discussion that the mishna permits the vestments to be placed only **next to their heads?** The Gemara concludes: **Learn from it** that this is indeed so."
+  },
+  {
+   "ref": "Yoma 69a:7",
+   "he": "רב אשי אמר לעולם תחת ראשיהן והא קא מתהני מכלאים בגדי כהונה קשין הן כי הא דאמר רב הונא בריה דר' יהושע האי נמטא גמדא דנרש שריא",
+   "en": "**Rav Ashi said: Actually,** the mishna may be understood as permitting the vestments to be placed **under their heads.** One should not object that by doing so the priests would be **deriving benefit from** a garment made of **diverse kinds** because **priestly vestments,** and specifically the belt, **are stiff,** and therefore the prohibition of diverse kinds does not apply to them. This is **in accordance with that** which **Rav Huna, son of Rabbi Yehoshua, said: This stiff felt [namta],** made of diverse kinds, that is produced **in** the city of **Neresh, is permitted,** since a stiff object does not wrap around the body to provide warmth, and therefore the person wearing is not considered to have derived benefit from it."
+  },
+  {
+   "ref": "Yoma 69a:8",
+   "he": "ת\"ש בגדי כהונה היוצא בהן למדינה אסור ובמקדש בין בשעת עבודה בין שלא בשעת עבודה מותר מפני שבגדי כהונה ניתנו ליהנות בהן ש\"מ",
+   "en": "Since the mishna’s intention is uncertain, it cannot provide a clear proof for the dilemma of whether it is permitted to derive benefit from priestly vestments. The Gemara therefore suggests another proof: **Come** and **hear** an explicit baraita concerning this issue: With regard to **priestly vestments, it is prohibited to go out to the country,** i.e., outside the Temple, while **wearing them, but in the Temple it is permitted** for the priests to wear them, **whether during the** Temple **service or not during the service, due to** the fact **that it is permitted to derive benefit from priestly vestments. Learn from this** that it is indeed permitted."
+  },
+  {
+   "ref": "Yoma 69a:9",
+   "he": "ובמדינה לא והתניא בעשרים וחמשה [בטבת] יום הר גרזים [הוא] דלא למספד",
+   "en": "§ The baraita taught that the priestly vestments may not be worn outside the Temple. The Gemara challenges this: Is it really **not** permitted to wear priestly vestments **in the country? Wasn’t it taught** in another baraita, in Megillat Ta’anit: **The twenty-fifth of Tevet** is known as **the day of Mount Gerizim,** which was established as a joyful day, and therefore **eulogizing** is **not** permitted."
+  },
+  {
+   "ref": "Yoma 69a:10",
+   "he": "יום שבקשו כותיים את בית אלהינו מאלכסנדרוס מוקדון להחריבו ונתנו להם באו והודיעו את שמעון הצדיק מה עשה לבש בגדי כהונה ונתעטף בבגדי כהונה ומיקירי ישראל עמו ואבוקות של אור בידיהן וכל הלילה הללו הולכים מצד זה והללו הולכים מצד זה עד שעלה עמוד השחר",
+   "en": "What occurred on that date? It was on that **day that the Samaritans [kutim] requested the House of our Lord from Alexander the Macedonian in order to destroy it, and he gave it to them,** i.e., he gave them permission to destroy it. People **came and informed** the High Priest, **Shimon HaTzaddik,** of what had transpired. **What did he do? He donned the priestly vestments and wrapped himself in the priestly vestments. And the nobles of the Jewish People** were **with him,** with **torches of fire in their hands. And all that night, these,** the representatives of the Jewish people, **approached from this side, and those,** the armies of Alexander and the Samaritans, **approached from that side, until dawn,** when they finally saw one another."
+  },
+  {
+   "ref": "Yoma 69a:11",
+   "he": "כיון שעלה עמוד השחר אמר להם מי הללו אמרו לו יהודים שמרדו בך כיון שהגיע לאנטיפטרס זרחה חמה ופגעו זה בזה כיון שראה לשמעון הצדיק ירד ממרכבתו והשתחוה לפניו אמרו לו מלך גדול כמותך ישתחוה ליהודי זה אמר להם דמות דיוקנו של זה מנצחת לפני בבית מלחמתי",
+   "en": "**When dawn arrived,** Alexander **said to** the Samaritans: **Who are these** people coming to meet us? **They said to him:** These are the **Jews who rebelled against you. When he reached Antipatris, the sun shone and** the two camps **met each other. When** Alexander **saw Shimon HaTzaddik, he descended from his chariot and bowed before him.** His escorts **said to him:** Should **an important king such as you bow to this Jew?** He **said to them:** I do so because **the image of this man’s face is victorious before me on my battlefields,** i.e., when I fight I see his image going before me as a sign of victory, and therefore I know that he has supreme sanctity."
+  },
+  {
+   "ref": "Yoma 69a:12",
+   "he": "אמר להם למה באתם אמרו אפשר בית שמתפללים בו עליך ועל מלכותך שלא תחרב יתעוך עובדי כוכבים להחריבו אמר להם מי הללו אמרו לו כותיים הללו שעומדים לפניך אמר להם הרי הם מסורין בידיכם",
+   "en": "**He said** to the representatives of the Jewish people: **Why have you come? They said** to him: **Is it possible that** the Temple, the **house in which we pray for you and for your kingdom not to be destroyed, gentiles will** try to **mislead you into destroying it,** and we would remain silent and not tell you? **He said to them: Who are these** people who want to destroy it? The Jews **said to him:** They are **these Samaritans who stand before you. He said to them:** If so, **they are delivered into your hands** to deal with them as you please."
+  },
+  {
+   "ref": "Yoma 69a:13",
+   "he": "מיד נקבום בעקביהם ותלאום בזנבי סוסיהם והיו מגררין אותן על הקוצים ועל הברקנים עד שהגיעו להר גרזים כיון שהגיעו להר גריזים חרשוהו וזרעוהו כרשינין כדרך שבקשו לעשות לבית אלהינו ואותו היום עשאוהו יו\"ט",
+   "en": "**Immediately, they stabbed** the Samaritans **in their heels and hung them from their horses’ tails and continued to drag them over the thorns and thistles until they reached Mount Gerizim. When they arrived at Mount Gerizim,** where the Samaritans had their temple, **they plowed it over and seeded** the area **with leeks,** a symbol of total destruction. This was **just as they had sought to do to the House of our Lord. And they made that day a festival** to celebrate the salvation of the Temple and the defeat of the Samaritans."
+  },
+  {
+   "ref": "Yoma 69a:14",
+   "he": "אי בעית אימא ראויין לבגדי כהונה ואי בעית אימא (תהלים קיט, קכו) עת לעשות לה' הפרו תורתך",
+   "en": "It is apparent from the baraita that Shimon HaTzaddik wore the priestly vestments even outside the Temple. This would seem to be in contravention of the ruling of the other baraita prohibiting this. The Gemara resolves the contradiction: **If you wish, say** Shimon HaTzaddik did not wear a set of genuine, sanctified priestly vestments; rather, he wore garments that were **fitting to be priestly vestments** in that they were made of the same material and design. **And if you wish, say** instead that he indeed wore a set of genuine priestly vestments, but in times of great need, such as when one seeks to prevent the destruction of the Temple, it is permitted to violate the halakha, as indicated by the verse: **“It is time to act for the Lord, they have nullified your Torah”** (Psalms 119:126)."
+  },
+  {
+   "ref": "Yoma 69a:15",
+   "he": "חזן הכנסת נוטל ספר תורה ש\"מ חולקין כבוד לתלמיד במקום הרב אמר אביי כולה משום כבודו דכ\"ג היא",
+   "en": "§ It was taught in the mishna: **The synagogue attendant takes a Torah scroll** and gives it to the head of the synagogue, who gives it to the deputy High Priest, who gives it to the High Priest. The Gemara suggests: **Learn from here** that **honor may be given to a student in the presence of the teacher.** Although the High Priest is considered everyone’s teacher and master, honor was nevertheless extended to other individuals without fear of impugning the High Priest’s honor. **Abaye said:** A proof may not be adduced from here because **the entire** process **is for the honor of the High Priest.** The passing of the Torah scroll to people of increasing importance demonstrates that the High Priest is considered the most important of all those present."
+  },
+  {
+   "ref": "Yoma 69a:16",
+   "he": "וכהן גדול עומד מכלל שהוא יושב והא אנן תנן",
+   "en": "§ It was further taught in the mishna: **The High Priest stands** and receives the scroll from the Deputy. **By inference,** until that point **he** had been **sitting. But didn’t we learn** in a mishna:"
+  }
+ ]
+}

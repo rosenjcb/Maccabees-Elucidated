@@ -99,11 +99,41 @@ local function finish(pg)
   pages[#pages + 1] = node.copy(tex.box[TB])
 end
 
+-- Take back everything placed on pg since the snapshot s (units, footnotes, deferred diagrams).
+local function snapshot(pg) return { nu = #pg.units, ni = #pg.items, np = #pending } end
+local function restore(pg, s)
+  for k = #pg.units, s.nu + 1, -1 do table.remove(pg.units, k) end
+  for k = #pg.items, s.ni + 1, -1 do
+    if pg.items[k].fn then placed[pg.items[k].fn] = nil end
+    table.remove(pg.items, k)
+  end
+  for k = #pending, s.np + 1, -1 do table.remove(pending, k) end
+end
+
+-- A section introduction should not end a page without any of the text it introduces. If it and
+-- the unit after it don't both fit, the introduction moves to the next page, unless that would leave
+-- more than KEEP unused here; then it stays, as any other unit would.
+local KEEP = 30 * 65536
 local cur = newpage(true)
-for i = 1, #D.units do
+local i = 1
+while i <= #D.units do
   try_figs(cur)
-  if not place(cur, i, #cur.units == 0) then
-    finish(cur); cur = newpage(false); try_figs(cur); place(cur, i, true)
+  if D.units[i].t == "intro" and i < #D.units and #cur.units > 0 then
+    local s = snapshot(cur)
+    if place(cur, i, false) and place(cur, i + 1, false) then
+      i = i + 2
+    else
+      restore(cur, s)
+      if TH - measure(cur) <= KEEP or not place(cur, i, false) then
+        finish(cur); cur = newpage(false)
+      else
+        i = i + 1
+      end
+    end
+  elseif place(cur, i, #cur.units == 0) then
+    i = i + 1
+  else
+    finish(cur); cur = newpage(false); try_figs(cur); place(cur, i, true); i = i + 1
   end
 end
 while #pending > 0 do

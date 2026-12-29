@@ -1,0 +1,44 @@
+{
+ "title": "Mishnah Avos 1:2-5",
+ "refs": [
+  "Pirkei Avot 1:2-5"
+ ],
+ "url": "https://www.sefaria.org/Pirkei_Avot_1%3A2-5",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Pirkei Avot 1:2",
+   "he": "שמעון הצדיק היה משירי כנסת הגדולה. הוא היה אומר על שלשה דברים העולם עומד. על התורה. ועל העבודה. ועל גמילות חסדים:",
+   "en": "Shimon the Righteous was one of the last of the men of the great assembly. He used to say: the world stands upon three things: the Torah, the Temple service, and the practice of acts of piety."
+  },
+  {
+   "ref": "Pirkei Avot 1:3",
+   "he": "אנטיגנוס איש סוכו קבל משמעון הצדיק. הוא היה אומר אל תהיו כעבדים המשמשין את הרב על מנת לקבל פרס. אלא הוו כעבדים המשמשין את הרב. שלא על מנת לקבל פרס. ויהי מורא שמים עליכם:",
+   "en": "Antigonus a man of Socho received [the oral tradition] from Shimon the Righteous. He used to say: do not be like servants who serve the master in the expectation of receiving a reward, but be like servants who serve the master without the expectation of receiving a reward, and let the fear of Heaven be upon you."
+  },
+  {
+   "ref": "Pirkei Avot 1:4",
+   "he": "יוסי בן יועזר איש צרדה. ויוסי בן יוחנן איש ירושלים קבלו מהם. יוסי בן יועזר אומר יהי ביתך בית ועד לחכמים. והוי מתאבק בעפר רגליהם. והוי שותה בצמא את דבריהם:",
+   "en": "Yose ben Yoezer (a man) of Zeredah and Yose ben Yohanan (a man) of Jerusalem received [the oral tradition] from them [i.e. Shimon the Righteous and Antigonus]. Yose ben Yoezer used to say: let thy house be a house of meeting for the Sages and sit in the very dust of their feet, and drink in their words with thirst."
+  },
+  {
+   "ref": "Pirkei Avot 1:5",
+   "he": "יוסי בן יוחנן איש ירושלים אומר יהי ביתך פתוח לרוחה. ויהיו עניים בני ביתך. ואל תרבה שיחה עם האשה. באשתו אמרו. קל וחומר באשת חברו. מכאן אמרו חכמים כל זמן שאדם מרבה שיחה עם האשה. גורם רעה לעצמו. ובוטל מדברי תורה. וסופו יורש גיהנום:",
+   "en": "Yose ben Yochanan (a man) of Jerusalem used to say: Let thy house be wide open, and let the poor be members of thy household. Engage not in too much conversation with women. They said this with regard to one’s own wife, how much more [does the rule apply] with regard to another man’s wife. From here the Sages said: as long as a man engages in too much conversation with women, he causes evil to himself, he neglects the study of the Torah, and in the end he will inherit gehinnom."
+  }
+ ]
+}

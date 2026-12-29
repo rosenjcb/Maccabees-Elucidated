@@ -1,0 +1,44 @@
+{
+ "title": "Daniel 9:24-27",
+ "refs": [
+  "Daniel 9:24-27"
+ ],
+ "url": "https://www.sefaria.org/Daniel_9%3A24-27",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Tanach with Text Only",
+   "license": "Public Domain",
+   "source": "http://www.tanach.us/Tanach.xml",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "license": "Public Domain",
+   "source": "http://opensiddur.org/2010/08/%D7%AA%D7%A0%D7%B4%D7%9A-the-holy-scriptures-a-new-translation-jps-1917/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Daniel 9:24",
+   "he": "שבעים שבעים נחתך על עמך ועל עיר קדשך לכלא הפשע ולחתם [ולהתם] חטאות [חטאת] ולכפר עון ולהביא צדק עלמים ולחתם חזון ונביא ולמשח קדש קדשים",
+   "en": "Seventy weeks are decreed upon thy people and upon thy holy city, to finish the transgression, and to make an end of sin, and to forgive iniquity, and to bring in everlasting righteousness, and to seal vision and prophet, and to anoint the most holy place."
+  },
+  {
+   "ref": "Daniel 9:25",
+   "he": "ותדע ותשכל מן מצא דבר להשיב ולבנות ירושלם עד משיח נגיד שבעים שבעה ושבעים ששים ושנים תשוב ונבנתה רחוב וחרוץ ובצוק העתים",
+   "en": "Know therefore and discern, that from the going forth of the word to restore and to build Jerusalem unto one anointed, a prince, shall be seven weeks; and for threescore and two weeks, it shall be built again, with broad place and moat, but in troublous times."
+  },
+  {
+   "ref": "Daniel 9:26",
+   "he": "ואחרי השבעים ששים ושנים יכרת משיח ואין לו והעיר והקדש ישחית עם נגיד הבא וקצו בשטף ועד קץ מלחמה נחרצת שממות",
+   "en": "And after the threescore and two weeks shall an anointed one be cut off, and be no more; and the people of a prince that shall come shall destroy the city and the sanctuary; but his end shall be with a flood; and unto the end of the war desolations are determined."
+  },
+  {
+   "ref": "Daniel 9:27",
+   "he": "והגביר ברית לרבים שבוע אחד וחצי השבוע ישבית זבח ומנחה ועל כנף שקוצים משמם ועד כלה ונחרצה תתך על שמם",
+   "en": "And he shall make a firm covenant with many for one week; and for half of the week he shall cause the sacrifice and the offering to cease; and upon the wing of detestable things shall be that which causeth appalment; and that until the extermination wholly determined be poured out upon that which causeth appalment.’"
+  }
+ ]
+}

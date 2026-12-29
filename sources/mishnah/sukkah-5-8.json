@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Sukkah 5:8",
+ "refs": [
+  "Mishnah Sukkah 5:8"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Sukkah_5%3A8",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Sukkah 5:8",
+   "he": "חל להיות יום אחד להפסיק בינתיים. משמר שזמנו קבוע היה נוטל עשר חלות והמתעכב נוטל שתים ובשאר ימות השנה הנכנס נוטל שש והיוצא נוטל שש רבי יהודה אומר הנכנס נוטל שבע. והיוצא נוטל חמש. הנכנסין חולקין בצפון. והיוצאין בדרום. בילגה לעולם חולקת בדרום. וטבעתה קבועה וחלונה סתומה:",
+   "en": "If one day intervened between them [Shabbat and Yom Tov], the watch whose time of service was fixed [for that week] took ten [of the] loaves, while they that were detained took two. On all other days of the year the incoming watch took six loaves and the outgoing watch six. Rabbi Judah said, the incoming watch took seven and the outgoing five. The incoming watch divided it in the north, and the outgoing in the south. [The watch of] Bilgah always divided it in the south; their ring was fixed and their alcove was blocked up."
+  }
+ ]
+}

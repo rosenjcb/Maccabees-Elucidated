@@ -1,0 +1,39 @@
+{
+ "title": "Mishnah Taanis 2:8-10",
+ "refs": [
+  "Mishnah Taanit 2:8-10"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Taanit_2%3A8-10",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Ta'anit 2:8",
+   "he": "כל הכתוב במגילת תענית דלא למספד. לפניו אסור. לאחריו מותר. רבי יוסי אומר לפניו ולאחריו אסור. דלא להתענאה בהון. לפניו ולאחריו מותר. ר' יוסי אומר לפניו אסור. לאחריו מותר:",
+   "en": "[With regard to every day] about which it is written in the Scroll of Fasts (Megillat Taanit) “One may not eulogize” on the preceding day it is prohibited but on the following day it is permitted. Rabbi Yose says: it is forbidden [to mourn] both on the preceding day and on the following day. [On days about which it is written], “One may not fast” on the preceding day and on the following day it is permitted. Rabbi Yose says: on the preceding day it is forbidden but on the following day it is permitted."
+  },
+  {
+   "ref": "Mishnah Ta'anit 2:9",
+   "he": "אין גוזרין תענית על הצבור בתחלה בחמישי. שלא להפקיע השערים. אלא שלש תעניות הראשונות שני וחמישי ושני ושלש שניות חמישי שני וחמישי. ר' יוסי אומר כשם שאין הראשונות בחמישי כך לא שניות. ולא אחרונות:",
+   "en": "They do not decree upon the community a fast to begin on a Thursday in order not to cause a rise in the market prices. Rather the first three fasts are held [in this order], Monday, Thursday, and Monday; the second three, Thursday, Monday, and Thursday. Rabbi Yose says: just as the first three [fasts] should not begin on a Thursday so too neither the second [three] nor the last [seven]."
+  },
+  {
+   "ref": "Mishnah Ta'anit 2:10",
+   "he": "אין גוזרין תענית על הצבור בראש חודש בחנוכה ובפורים. ואם התחילו אין מפסיקין דברי רבן גמליאל. אמר ר' מאיר אף על פי שאמר רבן גמליאל אין מפסיקין מודה היה שאין משלימין. וכן תשעה באב שחל להיות בערב שבת:",
+   "en": "They do not ordain upon the community a fast on Rosh Hodesh, on Hanukkah, or on Purim, but if they had already begun [a series of fasts and one of these days intervened] they do not interrupt [their fasts], the words of Rabban Gamaliel. Rabbi Meir said: even though Rabban Gamaliel said that the [fasts] should not be interrupted he agrees that they should not complete their fasts. And the same applies to the Ninth of Av should it fall on Friday."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "title": "Rashi and Radak on verses cited in chapter 1",
+ "refs": [
+  "Rashi on I Kings 10:22",
+  "Radak on I Kings 10:22"
+ ],
+ "url": "https://www.sefaria.org/Rashi_on_I_Kings_10%3A22",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "The Metsudah Tanach series, Lakewood, N.J ",
+   "license": "CC-BY",
+   "source": "https://www.judaicaplace.com/search/brand/Metsudah-Publications/",
+   "via": "sefaria.org",
+   "also": [
+    {
+     "version": "Radak on Nach",
+     "license": "Public Domain",
+     "source": "https://www.sefaria.org",
+     "via": "sefaria.org"
+    }
+   ]
+  }
+ },
+ "segments": [
+  {
+   "ref": "Rashi on I Kings 10:22:1",
+   "he": "**אֳנִי תַרְשִׁישׁ.** (תַּרְגּוּם:) סְפִינַת אַפְרִיקָא."
+  },
+  {
+   "ref": "Rashi on I Kings 10:22:2",
+   "he": "**שֶׁנְהַבִּים וְקֹפִים וְתֻכִּיִּים.** (תַּרְגּוּם:) שֵׁן דְּפִיל וְקוֹפִין וְטַוָּסִין."
+  },
+  {
+   "ref": "Radak on I Kings 10:22:1",
+   "he": "**תרשיש. **תרגם יונתן אפריקא:",
+   "he_version": "Radak on Nach"
+  },
+  {
+   "ref": "Radak on I Kings 10:22:2",
+   "he": "**נושאת זהב וכסף. ** בהנעת האל\"ף:",
+   "he_version": "Radak on Nach"
+  },
+  {
+   "ref": "Radak on I Kings 10:22:3",
+   "he": "**שנהבים וקופים ותוכיים. **תרגם יונתן שן דפיל וקופין וטווסין שן הפיל ידוע והקוף גם כן שדומים פניו לפני אדם וטווס הוא העוף הנקרא בלע\"ז פאוו\"ן :",
+   "he_version": "Radak on Nach"
+  }
+ ]
+}

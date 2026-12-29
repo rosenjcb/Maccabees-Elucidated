@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Bava Kamma 6:6",
+ "refs": [
+  "Mishnah Bava Kamma 6:6"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Bava_Kamma_6%3A6",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Bava Kamma 6:6",
+   "he": "גץ שיצא מתחת הפטיש והזיק חייב. גמל שהיה טעון פשתן ועבר ברשות הרבים. ונכנס פשתנו לתוך החנות. ודלקו בנרו של חנוני והדליק את הבירה. בעל הגמל חייב. הניח חנוני נרו מבחוץ החנוני חייב. רבי יהודה אומר בנר חנוכה פטור:",
+   "en": "If a spark flew out from under the hammer and caused damage, he is liable. If a camel laden with flax passed by in the public domain and its load of flax entered into a shop and caught fire, the owner of the camel is liable. But if the shopkeeper left his light outside, the shopkeeper is liable. Rabbi Judah says: “If it was a Hannukah light, he is not liable.”"
+  }
+ ]
+}

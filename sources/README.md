@@ -1,0 +1,139 @@
+# Source library
+
+Texts that bear on I Maccabees: the Greek of the book itself, a second Hebrew translation, II Maccabees,
+Josephus, the Mishnah, Tosefta, both Talmuds, Midrash, Megillas Taanis, the Rambam and the siddur.
+**Use them when writing or revising the notes and introductions:** look up the parallel before writing a
+note, quote it from here, and cite it by the reference in the file. Don't cite a source from memory when
+it is in this folder; check it here first. When a note needs a source that isn't here, add it to the
+catalogue in `fetch_sources.py` and fetch it.
+
+This file is written by `fetch_sources.py`; edit the catalogue there, not this file.
+
+## Files
+
+Each JSON file holds:
+
+- `title`, `refs`, `url`, `fetched`: what the passage is, where it came from, and when.
+- `versions`: for each text field (`he`, `en`, `arc`, `grc`, ...), the edition or translation, its
+  license and its source.
+- `segments`: the passage, one entry per Sefaria segment (a verse, a mishnah, a line of Gemara), with a
+  `ref` and one field per version.
+
+The Davidson Talmud English marks the literal translation in `**bold**`; the rest is Steinsaltz's
+explanation. Hebrew is stored as published, often with vowels. To compare or quote without vowels, strip
+the marks: `re.sub(r"[\u0591-\u05bd\u05bf-\u05c7]", "", s)` keeps letters and maqaf.
+
+I Maccabees verses below use Sefaria's numbering, as in `data/`, `content.py` and the book (chapter
+1 has 62 verses). Sefaria's numbers differ from the standard ones throughout the book (the "very great
+gladness" of standard 4:58 is Sefaria's 4:56). The Greek file uses Rahlfs's numbering, which is the
+standard one; see the verse map for chapter 1 at the end. II Maccabees is cited by the standard numbers,
+which the Greek file has and Fränkel's Hebrew doesn't.
+
+| File | Source | Bears on (I Macc.) | What it is | License |
+|------|--------|--------------------|------------|---------|
+| [maccabees/1-maccabees-greek-rahlfs.json](maccabees/1-maccabees-greek-rahlfs.json) | I Maccabees in Greek (Septuagint, ed. Rahlfs 1935) | the whole book; ch. 1 has 64 verses here (see the verse map below) | The oldest surviving text of the book: the Greek from which Brenton and Fränkel both translate. Check any note that says what “the Greek” has against this. | grc: text public domain; Wikisource transcription CC BY-SA |
+| [maccabees/1-maccabees-kahana.json](maccabees/1-maccabees-kahana.json) | I Maccabees, Hebrew translation of Avraham Kahana (HaSefarim HaChitzonim, 1937) | the whole book | A second, later Hebrew translation from the Greek, with Kahana's bracketed readings. Compare it with Fränkel where the two differ or where Fränkel's phrasing is unclear. Never replace Fränkel's text with it. | he: unknown |
+| [maccabees/2-maccabees.json](maccabees/2-maccabees.json) | II Maccabees (Fränkel's Hebrew; Sefaria community English) | as for the Greek of II Maccabees below, but under Fränkel's own verse numbers | An independent account of the same events, with more detail on the Hellenizing high priests and on the martyrs. Fränkel's verse numbers here often differ from the standard ones (his 4:14 is the gymnasium of 4:12); cite II Maccabees by the standard numbering, checked in the Greek. | he: Public Domain; en: CC0 |
+| [maccabees/2-maccabees-greek-rahlfs.json](maccabees/2-maccabees-greek-rahlfs.json) | II Maccabees in Greek (Septuagint, ed. Rahlfs 1935) | 1:10-17 (Jason, the gymnasium: 4:7-17); 1:22-25 (5:11-21); 1:30-36 (Apollonius: 5:24-26); 1:42-62 (6:1-11); 1:60-61 (Eleazar, the mother and seven sons: 6:18-7:42); 4:36-57 (10:1-8) | The original text of II Maccabees, in the standard verse numbering that English Bibles and the notes use. Check every II Maccabees citation against this file. | grc: text public domain; Wikisource transcription CC BY-SA |
+| [josephus/antiquities-11.json](josephus/antiquities-11.json) | Josephus, Antiquities 11.8 (Whiston) | 1:1-9 | Alexander the Great, the Samaritans, and Alexander's visit to Jerusalem, where he bows to the high priest Jaddua: Josephus's version of the story the Talmud tells of Shimon HaTzaddik (Yoma 69a). | en: CC-BY-SA |
+| [josephus/antiquities-12.json](josephus/antiquities-12.json) | Josephus, Antiquities book 12 (Whiston) | 1:10-62 (12.5 = Whiston 12:5:1-5); chapters 2-9 | From the Diadochi to the death of Judah. 12:5 retells I Maccabees 1 with its own details: the quarrel of the high priests, the Tobiads, Antiochus's entry, the Akra, the decrees, and the Samaritans' petition. 12:6-11 parallel chapters 2-9. | en: CC-BY-SA |
+| [josephus/antiquities-13.json](josephus/antiquities-13.json) | Josephus, Antiquities book 13 (Whiston) | chapters 9-16 | Jonathan, Shimon and John Hyrcanus: the later chapters of I Maccabees, and beyond. | en: CC-BY-SA |
+| [josephus/war-1.json](josephus/war-1.json) | Josephus, Jewish War 1.1-2 (Simhoni's Hebrew; Whiston) | 1:10-62; chapters 2-16 | Josephus's earlier, shorter account of Antiochus's capture of Jerusalem and the revolt, through John Hyrcanus. Its details sometimes differ from Antiquities (for example, on Onias). | he: Public Domain; en: Public Domain |
+| [josephus/against-apion-2.json](josephus/against-apion-2.json) | Josephus, Against Apion 2.7-8 | 1:22-24 | Josephus answers the slanders that Greek writers attached to Antiochus's entry into the Temple, and says he plundered it for want of money. | he: CC-BY-SA; en: CC-BY-SA |
+| [scripture/daniel-8.json](scripture/daniel-8.json) | Daniel 8 | 1:1-13 | The ram and the he-goat: Persia and Greece (8:20-21), the great horn broken into four (8:8, 22), and the little horn that ends the daily offering (8:9-14, 23-25). | he: Public Domain; en: Public Domain |
+| [scripture/daniel-9.json](scripture/daniel-9.json) | Daniel 9:24-27 | 1:53 | The seventy weeks; 9:27 has שקוצים משמם. | he: Public Domain; en: Public Domain |
+| [scripture/daniel-11.json](scripture/daniel-11.json) | Daniel 11 | 1:1-62 | The kings of the north and south. Historians read it as Alexander (11:3-4), the Ptolemies and Seleucids (11:5-20), and Antiochus IV (11:21-39): the Egyptian campaigns, the ships of Kittim (11:30), the desecration and השקוץ משומם (11:31), and the Hellenizers, מרשיעי ברית (11:32). Rashi reads 11:21 onward as Rome (see his commentary). | he: Public Domain; en: Public Domain |
+| [scripture/daniel-12.json](scripture/daniel-12.json) | Daniel 12 | 1:53 | 12:11: שקוץ שמם. | he: Public Domain; en: Public Domain |
+| [scripture/rashi-on-daniel-11.json](scripture/rashi-on-daniel-11.json) | Rashi on Daniel 11 | 1:1-62 | Rashi reads vv. 2-20 as the Persian and Greek kings (Alexander at v. 3, the fourfold division at v. 4, “Antiochus the wicked, king of Greece” at v. 17, Mattisyahu at v. 20), and vv. 21 onward as Rome. He cites Sefer Yosippon (“the book of Yosef ben Gurion”). | he: CC0; en: CC-BY |
+| [scripture/verses-cited-in-chapter-1.json](scripture/verses-cited-in-chapter-1.json) | Verses cited in the notes to chapter 1 | 1:1-62 | Every Scripture verse the chapter 1 notes quote or cite, outside Daniel, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in chapter 1 | 1:19 (elephants) | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” | he: CC-BY, Public Domain |
+| [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
+| [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
+| [mishnah/sukkah-5-8.json](mishnah/sukkah-5-8.json) | Mishnah Sukkah 5:8 | 1:14-17 | The priestly watch of Bilgah always took its share in the south, with its ring fixed and its window closed. The Gemara (Sukkah 56b) and Tosefta explain why: Miriam bas Bilgah. | he: Public Domain; en: CC-BY |
+| [mishnah/avot-1.json](mishnah/avot-1.json) | Mishnah Avos 1:2-5 | background to the period | Shimon HaTzaddik, Antigonus of Socho, and Yose ben Yoezer and Yose ben Yochanan, the first pair, who lived in the generation of the persecution. | he: Public Domain; en: CC-BY |
+| [mishnah/rosh-hashanah-1-3.json](mishnah/rosh-hashanah-1-3.json) | Mishnah Rosh Hashanah 1:3 | 1:57; 4:51-57 | Messengers go out in Kislev to announce the new month, because of Chanukah. | he: Public Domain; en: CC-BY |
+| [mishnah/taanit-2-8-10.json](mishnah/taanit-2-8-10.json) | Mishnah Taanis 2:8-10 | 1:35-36 (the Akra); 4:57 | The days written in Megillas Taanis, on which one may not fast or eulogize (2:8); no public fast is decreed on Rosh Chodesh, Chanukah or Purim (2:10). | he: Public Domain; en: CC-BY |
+| [mishnah/megillah-3-4-6.json](mishnah/megillah-3-4-6.json) | Mishnah Megillah 3:4-6 | 4:51-57 | The Torah readings for the special Shabbasos and festivals; on Chanukah, the offerings of the princes (Bamidbar 7). | he: Public Domain; en: CC-BY |
+| [mishnah/bava-kamma-6-6.json](mishnah/bava-kamma-6-6.json) | Mishnah Bava Kamma 6:6 | 4:49 | A Chanukah lamp set outside: the earliest Mishnah to mention the Chanukah light. | he: Public Domain; en: CC-BY |
+| [mishnah/avodah-zarah-1-3.json](mishnah/avodah-zarah-1-3.json) | Mishnah Avodah Zarah 1:3 | 1:13 | The pagan festivals: Kalenda, Saturnalia, Kratesis, and the kings' day of genusia (the Gemara debates whether that is a coronation day or a birthday). | he: Public Domain; en: CC-BY |
+| [mishnah/parah-3-5.json](mishnah/parah-3-5.json) | Mishnah Parah 3:5 | chapters 13-16 | The red heifers prepared by each Kohen Gadol, Yochanan Kohen Gadol among them. | he: Public Domain; en: CC-BY |
+| [mishnah/sotah-9-10.json](mishnah/sotah-9-10.json) | Mishnah Sotah 9:10 | chapters 13-16 | The ordinances of Yochanan Kohen Gadol. | he: Public Domain; en: CC-BY |
+| [tosefta/sukkah-4-28.json](tosefta/sukkah-4-28.json) | Tosefta Sukkah 4:28 (ed. Lieberman) | 1:14-17, 21-23 | Miriam of the watch of Bilgah, who apostatized and married an officer of the Greek kings; when the gentiles entered the Heichal she struck the roof of the Altar: “Lukos, lukos!” Also another reason for Bilgah's penalty. | he: CC-BY |
+| [yerushalmi/sukkah-5-8.json](yerushalmi/sukkah-5-8.json) | Yerushalmi Sukkah 5:8 (Guggenheimer's numbering) | 1:14-17, 21-23 | The Yerushalmi's account of Bilgah's watch and Miriam bas Bilgah. | he: CC-BY; en: CC-BY |
+| [bavli/shabbat-21b.json](bavli/shabbat-21b.json) | Bavli Shabbos 21b | 1:23 (the Menorah); 1:53-57; 4:36-57 | מאי חנוכה: the Greeks defiled the oils of the Heichal; the one cruse sealed by the Kohen Gadol; the eight days. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/yoma-69a.json](bavli/yoma-69a.json) | Bavli Yoma 69a | 1:1-9 | Alexander of Macedon bows before Shimon HaTzaddik, who came out to meet him at Antipatris in the priestly garments; the day of Har Gerizim, 25 Teves. (Megillas Taanis puts that day on 21 Kislev.) | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/avodah-zarah-9a-10a.json](bavli/avodah-zarah-9a-10a.json) | Bavli Avodah Zarah 9a-10a | 1:13, 22, 53 | The kingdoms' years “in the presence of the Temple” (Persia 34, Greece 180, the Hasmoneans 103, Herod 103) (9a); “in the Diaspora one counts only by the Greek kings” (10a), the era later called מנין שטרות. The Talmud itself does not use that phrase. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/avodah-zarah-52b.json](bavli/avodah-zarah-52b.json) | Bavli Avodah Zarah 52b | 1:23, 53-57; 4:43-45 | The stones of the Altar that the Greek kings defiled, and why the Hasmoneans stored them away; on the gentiles' entry into the Heichal and the status of its vessels. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/rosh-hashanah-18b.json](bavli/rosh-hashanah-18b.json) | Bavli Rosh Hashanah 18b | 1:42-52 | 3 Tishrei: the Greek kingdom forbade mentioning the name of Heaven; when the Hasmoneans prevailed they had it written even in documents. On whether Megillas Taanis still holds. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/sukkah-56b.json](bavli/sukkah-56b.json) | Bavli Sukkah 56b | 1:14-17, 21-23 | Miriam bas Bilgah, who married a Greek officer and struck the Altar: “Lukos, lukos (wolf, wolf)!” | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/gittin-57b.json](bavli/gittin-57b.json) | Bavli Gittin 57b | 1:58-61 | The woman and her seven sons, killed for refusing to bow to an idol (cf. II Maccabees 7). The Talmud sets the story in the Roman period, not under Antiochus. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/megillah-11a.json](bavli/megillah-11a.json) | Bavli Megillah 11a | background; chapter 2 | On Vayikra 26:44, ולא געלתים: in the days of the Greeks, “I set up for them Shimon HaTzaddik, Chashmonai and his sons, and Mattisyahu the Kohen Gadol.” | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/megillah-9a-9b.json](bavli/megillah-9a-9b.json) | Bavli Megillah 9a-9b | 1:18-20 (the Ptolemies); the Greek translation | King Talmai (Ptolemy II) and the seventy-two elders who translated the Torah into Greek: the Septuagint, to which our English version belongs. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/menachot-28b.json](bavli/menachot-28b.json) | Bavli Menachos 28b | 1:23; 4:48 | The Menorah of the Hasmoneans, first of iron spits overlaid with tin, then silver, then gold. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/tamid-31b-32b.json](bavli/tamid-31b-32b.json) | Bavli Tamid 31b-32b | 1:1-9 | Alexander of Macedon questions the elders of the south, and reaches the gate of Gan Eden; the eye that is never satisfied. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/sanhedrin-91a.json](bavli/sanhedrin-91a.json) | Bavli Sanhedrin 91a | 1:1-9 | Geviha ben Pesisa answers the Africans, Egyptians and Ishmaelites before Alexander of Macedon. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/sotah-49b.json](bavli/sotah-49b.json) | Bavli Sotah 49b | background to 1:14-17 | “Cursed is one who teaches his son Greek wisdom,” said at the siege during the Hasmonean civil war, generations after our chapter; and Greek language as distinct from Greek wisdom. | he: CC-BY-SA; en: CC-BY-NC |
+| [midrash/bereshit-rabbah-2-4.json](midrash/bereshit-rabbah-2-4.json) | Bereishis Rabbah 2:4 | 1:42-52 | “Darkness” (Bereishis 1:2) is the exile of Greece, “which darkened the eyes of Israel with its decrees, saying: Write on the horn of the ox that you have no portion in the God of Israel.” | he: CC-BY-NC; en: CC-BY |
+| [midrash/bereshit-rabbah-44-17.json](midrash/bereshit-rabbah-44-17.json) | Bereishis Rabbah 44:17 | 1:1-13 | The four kingdoms read into Avraham's vision (Bereishis 15:12); Greece among them. | he: CC-BY-NC; en: CC-BY |
+| [midrash/bereshit-rabbah-65-22.json](midrash/bereshit-rabbah-65-22.json) | Bereishis Rabbah 65:22 | 1:44, 51-52; chapter 7 | Yosef Meshisa, who entered the Temple Mount for the enemies and brought out the golden Menorah; and Yakum of Tzeroros, who mocked his uncle Yose ben Yoezer of Tzereda on the way to his execution. The Midrash does not name the enemies; Yose ben Yoezer places the story in the Hasmonean era. | he: CC-BY-NC; en: CC-BY |
+| [midrash/vayikra-rabbah-13-5.json](midrash/vayikra-rabbah-13-5.json) | Vayikra Rabbah 13:5 | 1:1-13 | The four kingdoms in the visions of Daniel and in the unclean animals of Vayikra 11. | he: CC-BY-NC; en: CC-BY |
+| [midrash/eichah-rabbah-1-50.json](midrash/eichah-rabbah-1-50.json) | Eichah Rabbah 1:50 | 1:58-61 | Miriam bas Nachtom and her seven sons, each commanded by the emperor (קיסר) to bow to an image: the Midrash's telling, again set under Rome. | he: CC-BY-NC; en: CC-BY |
+| [midrash/seder-olam-rabbah-30.json](midrash/seder-olam-rabbah-30.json) | Seder Olam Rabbah 30 | 1:1-13 | The rabbinic chronology of the Second Temple. The he-goat of Daniel 8:21 and the mighty king of Daniel 11:3 are “Alexander of Macedon, who reigned twelve years”; with him prophecy ceased. | he: Public Domain; en: CC0 |
+| [megillot/megillat-taanit.json](megillot/megillat-taanit.json) | Megillas Taanis, with the scholion (Warsaw, 1874) | 1:35-36 (23 Iyar); 1:53-57 (3 and 25 Kislev); chapters 4-16 | The Aramaic list of the Second Temple's days of victory, on which fasting and eulogy are forbidden, with its Hebrew scholion. Many entries are Hasmonean; the scholion is much later than the list, and its explanations are not always reliable. | he: Public Domain; en: CC-BY |
+| [megillot/megillat-antiochus.json](megillot/megillat-antiochus.json) | Megillas Antiochus (Aramaic; Hebrew; English) | 1:1-62; chapters 2-6 | A post-Talmudic Aramaic scroll of the Chanukah story, read in some communities on Chanukah. It is legendary and confuses persons and events; use it for how the story was told, not as history. | arc: CC-BY-SA; he: CC-BY-SA; en: CC-BY-SA |
+| [halachah/rambam-chanukah-3.json](halachah/rambam-chanukah-3.json) | Rambam, Hilchos Megillah VaChanukah 3:1-3 | 1:22-62; 4:36-57 | The Rambam's summary: the kings of Greece decreed against Israel, abolished their religion, seized their property and daughters, entered the Heichal, breached it and defiled what was pure; then the Hasmoneans prevailed. | he: CC-BY-SA; en: CC-BY-NC |
+| [liturgy/al-hanisim.json](liturgy/al-hanisim.json) | Al HaNissim for Chanukah (Siddur Ashkenaz) | 1:42-52, 60-62 | “When the wicked Greek kingdom rose against Your people Israel, to make them forget Your Torah and to remove them from the statutes of Your will.” | he: Public Domain |
+
+## Using these sources in the book
+
+- The book's Hebrew and English must not change (see `CLAUDE.md`). These sources are for the notes and
+  section introductions only.
+- Quote Hebrew and Aramaic from these files, unvocalized, and give the reference: *Shabbos* 21b,
+  *Middos* 1:6, *Bereishis Rabbah* 2:4, *Antiquities* 12.5.4 (Whiston's book.chapter.section).
+- `check_quotes.py` (run by `build.py`) looks for every Hebrew quotation in the notes in `data/` and
+  here, ignoring vowels and punctuation. A quotation it can't find is either wrong or from a source that
+  isn't here yet; fetch the source rather than leave the quotation unchecked.
+- Translate quotations yourself, or say whose translation it is. Several versions here are CC BY-NC
+  (the Davidson Talmud English, the Touger Rambam, the Torat Emet Midrash Rabbah); use them to
+  understand a passage, not as text for the book.
+- Say what each source is. Megillas Antiochus and the scholion to Megillas Taanis are late and
+  legendary; Josephus wrote 250 years after the events; the Talmud places the mother and seven sons
+  under Rome. Don't present a legend as history.
+- The catalogue's descriptions were written for this project. If one is wrong, fix it in
+  `fetch_sources.py`.
+
+## Licenses
+
+Each file names its versions and licenses. Public domain, CC0, CC BY and CC BY-SA texts may be quoted
+with attribution (CC BY-SA quotations make that part of the book CC BY-SA, which the English already is).
+CC BY-NC texts are kept here for study; don't reproduce them in the book.
+
+## Verse map, I Maccabees 1
+
+Sefaria (Fränkel, Brenton) numbers 62 verses; Rahlfs, Kahana and most English Bibles number 64. Sefaria
+divides some verses differently, and Fränkel and Brenton don't always break at the same place (for
+example, Fränkel's v. 8 begins with the end of Rahlfs v. 5, and Fränkel's vv. 39-40 are Rahlfs v. 39).
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1 | | 23 | 21-22 | | 42-46 | 41-45 |
+| 3 | 2 | | 24-29 | 23-28 | | 47 | 46-47 |
+| 4-5 | 3 | | 30 | 29 | | 48 | 48-49 |
+| 6 | 4 | | 31-32 | 30 | | 49-53 | 50-54 |
+| 7 | 5 | | 33-35 | 31-33 | | 54 | 55-56 |
+| 8 | 6 | | 36 | 34-35a | | 55-62 | 57-64 |
+| 9 | 7 | | 37 | 35b-36 | | | |
+| 10 | 8-9a | | 38 | 37-38 | | | |
+| 11 | 9b | | 39 | 39 | | | |
+| 12-13 | 10 | | 40-41 | 40 | | | |
+| 14-15 | 11 | | | | | | |
+| 16 | 12-13 | | | | | | |
+| 17 | 14-15 | | | | | | |
+| 18-22 | 16-20 | | | | | | |
+
+## Not here yet
+
+- **Yosippon** (Sefer Yosippon, 10th century, in Hebrew), which retells the Maccabean history: not on
+  Sefaria, and Hebrew Wikisource has only its first chapters.
+- The Greek of Josephus, and the Greek and Roman historians (Polybius, Diodorus, Livy) on Antiochus IV.
+- Commentaries on Daniel other than Rashi (Ibn Ezra, Malbim), and the Yerushalmi beyond Sukkah 5:7.

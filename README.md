@@ -5,7 +5,7 @@ elucidated Jewish editions: Hebrew text at the top of each page, a phrase-by-phr
 elucidation below it, and footnotes in two columns at the bottom.
 
 The finished book is [`I Maccabees 1 - elucidated.pdf`](I%20Maccabees%201%20-%20elucidated.pdf)
-(a title page and 11 pages, 6.5 × 9.75 in), typeset with LuaLaTeX.
+(a title page and 12 pages, 6.5 × 9.75 in), typeset with LuaLaTeX.
 
 ## What the page looks like
 
@@ -37,13 +37,15 @@ You need:
   from Google Fonts) and any LaTeX packages MiKTeX lacks.
 
 ```sh
-python -I fetch_texts.py   # optional: download data/en.json and data/he.json again
-python build.py            # -> "I Maccabees 1 - elucidated.pdf", plus build/pages/pNN.png previews
+python -I fetch_texts.py     # optional: download data/en.json and data/he.json again
+python -I fetch_sources.py   # optional: download the source library in sources/ again
+python build.py              # -> "I Maccabees 1 - elucidated.pdf", plus build/pages/pNN.png previews
 ```
 
 `build.py` prints a `CHECK:` line for anything wrong with the alignment. Today it prints one
-expected line: a single "And" in verse 10 isn't used. It also prints the unused height on each
-page, and any line too long for its column. Use `python build.py --no-preview` to skip the
+expected line: a single "And" in verse 10 isn't used. It prints a `QUOTE:` line for any Hebrew
+quotation in the notes that it can't find in `data/` or `sources/`; today there are none. It also
+prints the unused height on each page, and any line too long for its column. Use `python build.py --no-preview` to skip the
 previews.
 
 ## Files
@@ -57,9 +59,12 @@ previews.
 | `book.tex` | Fonts, sizes, running heads, the title page and the page blocks (Hebrew, elucidation, footnotes). |
 | `paginate.lua` | Fills the pages: each page shows only the Hebrew explained on it. |
 | `fetch_texts.py` | Downloads the two texts from Sefaria's public export. |
+| `fetch_sources.py` | Downloads the source library into `sources/`, and writes `sources/README.md` from its catalogue. |
+| `check_quotes.py` | Checks that every Hebrew quotation in the notes occurs in `data/` or `sources/`. |
 | `fetch_fonts.py` | Downloads the fonts into `fonts/`. |
 | `preview.py` | Renders a PDF's pages to PNG with pdf.js in Chrome. |
 | `data/` | The Sefaria text files (the whole book in each language). |
+| `sources/` | The texts the notes draw on: the Greek of I and II Maccabees, Josephus, Daniel, Mishnah, Talmud, Midrash, Megillas Taanis, the Rambam and Al HaNissim. Its `README.md` lists each file, the verses it bears on, and its license. |
 | `build/`, `fonts/` | Generated or downloaded, not committed. |
 
 ## Sources and licenses
@@ -72,8 +77,13 @@ previews.
 - The texts come from [Sefaria-Export](https://github.com/Sefaria/Sefaria-Export). That repository
   is now only an index; the files are in the public bucket at
   `storage.googleapis.com/sefaria-export`.
+- **Source library:** the texts in `sources/` come from [Sefaria](https://www.sefaria.org) and
+  [Wikisource](https://el.wikisource.org) (Rahlfs's Greek of I and II Maccabees). Each file records
+  its versions and licenses; `sources/README.md` summarizes them. Some English versions there are
+  CC BY-NC, for study only: the notes translate their own quotations.
 - The elucidation glosses, section introductions, footnotes and diagrams were written for this
-  project from general knowledge. They have not been checked against the scholarly literature.
+  project. Their quotations and citations were checked against the source library, not against the
+  scholarly literature.
 
 ## Limitations
 

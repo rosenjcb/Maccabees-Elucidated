@@ -1,0 +1,614 @@
+"""Download the reference library in sources/: rabbinic, Josephan, scriptural and Greek texts that bear on
+I Maccabees, with the edition, translator and license of each.
+
+Most texts come from Sefaria's API; the Greek of I Maccabees comes from Greek Wikisource (Rahlfs).
+Each source becomes one JSON file, and sources/README.md is written from the catalogue below, so the
+index always matches the files. The catalogue's "about" lines and verse lists were written for this
+project; everything under "segments" in the JSON files is the published text.
+
+usage: python -I fetch_sources.py [key ...]     (default: everything; a key is a file path such as
+                                                 bavli/shabbat-21b, or a folder such as bavli)
+       python -I fetch_sources.py --readme      (only rewrite sources/README.md from the catalogue)
+"""
+import datetime
+import html.parser
+import json
+import pathlib
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent / "sources"
+UA = {"User-Agent": "maccabees-elucidated-source-fetch/1.0 (research; one request at a time)"}
+sys.stdout.reconfigure(encoding="utf-8")
+
+# Preferred versions, by kind of text. Each key of the output segments maps to (Sefaria language, version
+# titles in order of preference[, False]). If none of them has the passage, Sefaria's primary version is
+# taken, unless it is machine-translated or the tuple ends with False. Licenses are recorded per file; a
+# segment taken from another version than the file's names it in "<key>_version".
+TALMUD = {"he": ("hebrew", ["Wikisource Talmud Bavli", "William Davidson Edition - Aramaic"]),
+          "en": ("english", ["William Davidson Edition - English"])}
+MISHNAH = {"he": ("hebrew", ["Mishnah, ed. Romm, Vilna 1913", "Torat Emet 357"]), "en": ("english", ["Mishnah Yomit by Dr. Joshua Kulp"])}
+TANAKH = {"he": ("hebrew", ["Tanach with Text Only"]),
+          "en": ("english", ["The Holy Scriptures: A New Translation (JPS 1917)"])}
+RABBAH = {"he": ("hebrew", ["Midrash Rabbah -- TE"]), "en": ("english", ["The Sefaria Midrash Rabbah, 2022"])}
+DEFAULT = {"he": ("hebrew", []), "en": ("english", [])}
+
+# I Maccabees chapter 1 verses are in Sefaria's numbering (62 verses), as in data/ and content.py.
+CATALOGUE = [
+    # --- The book itself, in other forms -------------------------------------------------------------
+    dict(path="maccabees/1-maccabees-greek-rahlfs", wikisource="Μακκαβαίων Α' (Rahlfs)",
+         book="1 Maccabees", min_verses=900,
+         title="I Maccabees in Greek (Septuagint, ed. Rahlfs 1935)",
+         bears_on="the whole book; ch. 1 has 64 verses here (see the verse map below)",
+         about="The oldest surviving text of the book: the Greek from which Brenton and Fränkel both translate. "
+               "Check any note that says what “the Greek” has against this."),
+    dict(path="maccabees/1-maccabees-kahana", refs=["The Book of Maccabees I (Kahana Translation)"],
+         versions={"he": ("hebrew", ["ספר המקבים"])},
+         title="I Maccabees, Hebrew translation of Avraham Kahana (HaSefarim HaChitzonim, 1937)",
+         bears_on="the whole book",
+         about="A second, later Hebrew translation from the Greek, with Kahana's bracketed readings. Compare "
+               "it with Fränkel where the two differ or where Fränkel's phrasing is unclear. Never replace "
+               "Fränkel's text with it."),
+    dict(path="maccabees/2-maccabees", refs=["The Book of Maccabees II"],
+         versions={"he": ("hebrew", ["כתובים אחרונים - יצחק זעקיל פרענקיל"]),
+                   "en": ("english", ["Sefaria Community Translation"])},
+         title="II Maccabees (Fränkel's Hebrew; Sefaria community English)",
+         bears_on="as for the Greek of II Maccabees below, but under Fränkel's own verse numbers",
+         about="An independent account of the same events, with more detail on the Hellenizing high priests "
+               "and on the martyrs. Fränkel's verse numbers here often differ from the standard ones (his 4:14 "
+               "is the gymnasium of 4:12); cite II Maccabees by the standard numbering, checked in the Greek."),
+    dict(path="maccabees/2-maccabees-greek-rahlfs", wikisource="Μακκαβαίων Β' (Rahlfs)",
+         book="2 Maccabees", min_verses=500,
+         title="II Maccabees in Greek (Septuagint, ed. Rahlfs 1935)",
+         bears_on="1:10-17 (Jason, the gymnasium: 4:7-17); 1:22-25 (5:11-21); 1:30-36 (Apollonius: 5:24-26); "
+                  "1:42-62 (6:1-11); 1:60-61 (Eleazar, the mother and seven sons: 6:18-7:42); 4:36-57 (10:1-8)",
+         about="The original text of II Maccabees, in the standard verse numbering that English Bibles and "
+               "the notes use. Check every II Maccabees citation against this file."),
+
+    # --- Josephus -------------------------------------------------------------------------------------
+    dict(path="josephus/antiquities-11", refs=["The Antiquities of the Jews 11:8"],
+         versions={"en": ("english", ["The Antiquities of the Jews, translated by William Whiston, 1825"])},
+         title="Josephus, Antiquities 11.8 (Whiston)",
+         bears_on="1:1-9",
+         about="Alexander the Great, the Samaritans, and Alexander's visit to Jerusalem, where he bows to "
+               "the high priest Jaddua: Josephus's version of the story the Talmud tells of Shimon "
+               "HaTzaddik (Yoma 69a)."),
+    dict(path="josephus/antiquities-12", refs=["The Antiquities of the Jews 12"],
+         versions={"en": ("english", ["The Antiquities of the Jews, translated by William Whiston, 1825"])},
+         title="Josephus, Antiquities book 12 (Whiston)",
+         bears_on="1:10-62 (12.5 = Whiston 12:5:1-5); chapters 2-9",
+         about="From the Diadochi to the death of Judah. 12:5 retells I Maccabees 1 with its own details: "
+               "the quarrel of the high priests, the Tobiads, Antiochus's entry, the Akra, the decrees, "
+               "and the Samaritans' petition. 12:6-11 parallel chapters 2-9."),
+    dict(path="josephus/antiquities-13", refs=["The Antiquities of the Jews 13"],
+         versions={"en": ("english", ["The Antiquities of the Jews, translated by William Whiston, 1825"])},
+         title="Josephus, Antiquities book 13 (Whiston)",
+         bears_on="chapters 9-16",
+         about="Jonathan, Shimon and John Hyrcanus: the later chapters of I Maccabees, and beyond."),
+    dict(path="josephus/war-1", refs=["The War of the Jews 1:1", "The War of the Jews 1:2"],
+         versions={"he": ("hebrew", ["The Jewish Wars, trans. Y.N. Simhoni, Warsaw, 1923"]),
+                   "en": ("english", ["The War of the Jews, translated by William Whiston"])},
+         title="Josephus, Jewish War 1.1-2 (Simhoni's Hebrew; Whiston)",
+         bears_on="1:10-62; chapters 2-16",
+         about="Josephus's earlier, shorter account of Antiochus's capture of Jerusalem and the revolt, "
+               "through John Hyrcanus. Its details sometimes differ from Antiquities (for example, on Onias)."),
+    dict(path="josephus/against-apion-2", refs=["Against Apion 2:7", "Against Apion 2:8"],
+         versions={"he": ("hebrew", ["Kadmut haYehudim -- ed. Simhoni, Berlin 1928 -- Wikisource"]),
+                   "en": ("english", [])},
+         title="Josephus, Against Apion 2.7-8",
+         bears_on="1:22-24",
+         about="Josephus answers the slanders that Greek writers attached to Antiochus's entry into the "
+               "Temple, and says he plundered it for want of money."),
+
+    # --- Scripture ------------------------------------------------------------------------------------
+    dict(path="scripture/daniel-8", refs=["Daniel 8"], versions=TANAKH, title="Daniel 8",
+         bears_on="1:1-13",
+         about="The ram and the he-goat: Persia and Greece (8:20-21), the great horn broken into four "
+               "(8:8, 22), and the little horn that ends the daily offering (8:9-14, 23-25)."),
+    dict(path="scripture/daniel-9", refs=["Daniel 9:24-27"], versions=TANAKH, title="Daniel 9:24-27",
+         bears_on="1:53",
+         about="The seventy weeks; 9:27 has שקוצים משמם."),
+    dict(path="scripture/daniel-11", refs=["Daniel 11"], versions=TANAKH, title="Daniel 11",
+         bears_on="1:1-62",
+         about="The kings of the north and south. Historians read it as Alexander (11:3-4), the Ptolemies "
+               "and Seleucids (11:5-20), and Antiochus IV (11:21-39): the Egyptian campaigns, the ships of "
+               "Kittim (11:30), the desecration and השקוץ משומם (11:31), and the Hellenizers, מרשיעי ברית "
+               "(11:32). Rashi reads 11:21 onward as Rome (see his commentary)."),
+    dict(path="scripture/daniel-12", refs=["Daniel 12"], versions=TANAKH, title="Daniel 12",
+         bears_on="1:53", about="12:11: שקוץ שמם."),
+    dict(path="scripture/rashi-on-daniel-11", refs=["Rashi on Daniel 11"],
+         versions={"he": ("hebrew", ["Sefaria Vocalized Edition", "On Your Way"]),
+                   "en": ("english", ["The Judaica Press complete Tanach with Rashi, translated by A. J. Rosenberg"])},
+         title="Rashi on Daniel 11", bears_on="1:1-62",
+         about="Rashi reads vv. 2-20 as the Persian and Greek kings (Alexander at v. 3, the fourfold "
+               "division at v. 4, “Antiochus the wicked, king of Greece” at v. 17, Mattisyahu at v. 20), and "
+               "vv. 21 onward as Rome. He cites Sefer Yosippon (“the book of Yosef ben Gurion”)."),
+    dict(path="scripture/verses-cited-in-chapter-1", versions=TANAKH,
+         title="Verses cited in the notes to chapter 1",
+         refs=["Numbers 24:24", "Deuteronomy 8:14", "II Chronicles 26:16", "Genesis 49:15", "Joshua 16:10",
+               "Genesis 47:29", "I Kings 2:1", "Exodus 21:18", "Deuteronomy 13:14", "II Kings 17:17",
+               "I Kings 21:20", "I Kings 10:22", "Lamentations 2:5", "Lamentations 2:8", "Job 16:16",
+               "Joel 2:16", "Isaiah 24:4", "Psalms 55:12", "Jeremiah 12:6", "Leviticus 18:25-28",
+               "Amos 8:10", "Numbers 15:16", "Numbers 9:14", "Isaiah 65:4", "II Kings 3:27",
+               "Exodus 25:23-40", "Exodus 30:1-10", "Proverbs 27:20"],
+         bears_on="1:1-62",
+         about="Every Scripture verse the chapter 1 notes quote or cite, outside Daniel, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/commentaries-on-cited-verses",
+         refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22"],
+         versions={"he": ("hebrew", [])},
+         title="Rashi and Radak on verses cited in chapter 1", bears_on="1:19 (elephants)",
+         about="Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, "
+               "“elephant's tooth.”"),
+
+    # --- Mishnah --------------------------------------------------------------------------------------
+    dict(path="mishnah/middot-1-6", refs=["Mishnah Middot 1:6"], versions=MISHNAH, title="Mishnah Middos 1:6",
+         bears_on="1:53, 57; 4:43-45",
+         about="In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar "
+               "“that the kings of Greece had defiled” (ששקצום מלכי יון)."),
+    dict(path="mishnah/middot-2-3", refs=["Mishnah Middot 2:3"], versions=MISHNAH, title="Mishnah Middos 2:3",
+         bears_on="1:22-24, 37-39",
+         about="The thirteen breaches that the kings of Greece made in the soreg, the lattice around the "
+               "Temple; when they were repaired, thirteen prostrations were instituted opposite them."),
+    dict(path="mishnah/sukkah-5-8", refs=["Mishnah Sukkah 5:8"], versions=MISHNAH, title="Mishnah Sukkah 5:8",
+         bears_on="1:14-17",
+         about="The priestly watch of Bilgah always took its share in the south, with its ring fixed and "
+               "its window closed. The Gemara (Sukkah 56b) and Tosefta explain why: Miriam bas Bilgah."),
+    dict(path="mishnah/avot-1", refs=["Pirkei Avot 1:2-5"], versions=MISHNAH, title="Mishnah Avos 1:2-5",
+         bears_on="background to the period",
+         about="Shimon HaTzaddik, Antigonus of Socho, and Yose ben Yoezer and Yose ben Yochanan, the first "
+               "pair, who lived in the generation of the persecution."),
+    dict(path="mishnah/rosh-hashanah-1-3", refs=["Mishnah Rosh Hashanah 1:3"], versions=MISHNAH,
+         title="Mishnah Rosh Hashanah 1:3", bears_on="1:57; 4:51-57",
+         about="Messengers go out in Kislev to announce the new month, because of Chanukah."),
+    dict(path="mishnah/taanit-2-8-10", refs=["Mishnah Taanit 2:8-10"], versions=MISHNAH,
+         title="Mishnah Taanis 2:8-10", bears_on="1:35-36 (the Akra); 4:57",
+         about="The days written in Megillas Taanis, on which one may not fast or eulogize (2:8); no public "
+               "fast is decreed on Rosh Chodesh, Chanukah or Purim (2:10)."),
+    dict(path="mishnah/megillah-3-4-6", refs=["Mishnah Megillah 3:4-6"], versions=MISHNAH,
+         title="Mishnah Megillah 3:4-6", bears_on="4:51-57",
+         about="The Torah readings for the special Shabbasos and festivals; on Chanukah, the offerings of "
+               "the princes (Bamidbar 7)."),
+    dict(path="mishnah/bava-kamma-6-6", refs=["Mishnah Bava Kamma 6:6"], versions=MISHNAH,
+         title="Mishnah Bava Kamma 6:6", bears_on="4:49",
+         about="A Chanukah lamp set outside: the earliest Mishnah to mention the Chanukah light."),
+    dict(path="mishnah/avodah-zarah-1-3", refs=["Mishnah Avodah Zarah 1:3"], versions=MISHNAH,
+         title="Mishnah Avodah Zarah 1:3", bears_on="1:13",
+         about="The pagan festivals: Kalenda, Saturnalia, Kratesis, and the kings' day of genusia (the "
+               "Gemara debates whether that is a coronation day or a birthday)."),
+    dict(path="mishnah/parah-3-5", refs=["Mishnah Parah 3:5"], versions=MISHNAH, title="Mishnah Parah 3:5",
+         bears_on="chapters 13-16",
+         about="The red heifers prepared by each Kohen Gadol, Yochanan Kohen Gadol among them."),
+    dict(path="mishnah/sotah-9-10", refs=["Mishnah Sotah 9:10"], versions=MISHNAH, title="Mishnah Sotah 9:10",
+         bears_on="chapters 13-16",
+         about="The ordinances of Yochanan Kohen Gadol."),
+
+    # --- Tosefta and Yerushalmi -----------------------------------------------------------------------
+    dict(path="tosefta/sukkah-4-28", refs=["Tosefta Sukkah (Lieberman) 4:28"],
+         versions={"he": ("hebrew", []), "en": ("english", [])},
+         title="Tosefta Sukkah 4:28 (ed. Lieberman)", bears_on="1:14-17, 21-23",
+         about="Miriam of the watch of Bilgah, who apostatized and married an officer of the Greek kings; "
+               "when the gentiles entered the Heichal she struck the roof of the Altar: “Lukos, lukos!” "
+               "Also another reason for Bilgah's penalty."),
+    dict(path="yerushalmi/sukkah-5-8", refs=["Jerusalem Talmud Sukkah 5:8"],
+         versions={"he": ("hebrew", ["The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015"]),
+                   "en": ("english", ["The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015"])},
+         title="Yerushalmi Sukkah 5:8 (Guggenheimer's numbering)", bears_on="1:14-17, 21-23",
+         about="The Yerushalmi's account of Bilgah's watch and Miriam bas Bilgah."),
+
+    # --- Bavli ----------------------------------------------------------------------------------------
+    dict(path="bavli/shabbat-21b", refs=["Shabbat 21b"], versions=TALMUD, title="Bavli Shabbos 21b",
+         bears_on="1:23 (the Menorah); 1:53-57; 4:36-57",
+         about="מאי חנוכה: the Greeks defiled the oils of the Heichal; the one cruse sealed by the Kohen "
+               "Gadol; the eight days."),
+    dict(path="bavli/yoma-69a", refs=["Yoma 69a"], versions=TALMUD, title="Bavli Yoma 69a",
+         bears_on="1:1-9",
+         about="Alexander of Macedon bows before Shimon HaTzaddik, who came out to meet him at Antipatris "
+               "in the priestly garments; the day of Har Gerizim, 25 Teves. (Megillas Taanis puts that day "
+               "on 21 Kislev.)"),
+    dict(path="bavli/avodah-zarah-9a-10a", refs=["Avodah Zarah 9a", "Avodah Zarah 9b", "Avodah Zarah 10a"],
+         versions=TALMUD, title="Bavli Avodah Zarah 9a-10a", bears_on="1:13, 22, 53",
+         about="The kingdoms' years “in the presence of the Temple” (Persia 34, Greece 180, the Hasmoneans "
+               "103, Herod 103) (9a); “in the Diaspora one counts only by the Greek kings” (10a), the era "
+               "later called מנין שטרות. The Talmud itself does not use that phrase."),
+    dict(path="bavli/avodah-zarah-52b", refs=["Avodah Zarah 52b"], versions=TALMUD,
+         title="Bavli Avodah Zarah 52b", bears_on="1:23, 53-57; 4:43-45",
+         about="The stones of the Altar that the Greek kings defiled, and why the Hasmoneans stored them "
+               "away; on the gentiles' entry into the Heichal and the status of its vessels."),
+    dict(path="bavli/rosh-hashanah-18b", refs=["Rosh Hashanah 18b"], versions=TALMUD,
+         title="Bavli Rosh Hashanah 18b", bears_on="1:42-52",
+         about="3 Tishrei: the Greek kingdom forbade mentioning the name of Heaven; when the Hasmoneans "
+               "prevailed they had it written even in documents. On whether Megillas Taanis still holds."),
+    dict(path="bavli/sukkah-56b", refs=["Sukkah 56b"], versions=TALMUD, title="Bavli Sukkah 56b",
+         bears_on="1:14-17, 21-23",
+         about="Miriam bas Bilgah, who married a Greek officer and struck the Altar: “Lukos, lukos (wolf, "
+               "wolf)!”"),
+    dict(path="bavli/gittin-57b", refs=["Gittin 57b"], versions=TALMUD, title="Bavli Gittin 57b",
+         bears_on="1:58-61",
+         about="The woman and her seven sons, killed for refusing to bow to an idol (cf. II Maccabees 7). "
+               "The Talmud sets the story in the Roman period, not under Antiochus."),
+    dict(path="bavli/megillah-11a", refs=["Megillah 11a"], versions=TALMUD, title="Bavli Megillah 11a",
+         bears_on="background; chapter 2",
+         about="On Vayikra 26:44, ולא געלתים: in the days of the Greeks, “I set up for them Shimon HaTzaddik, "
+               "Chashmonai and his sons, and Mattisyahu the Kohen Gadol.”"),
+    dict(path="bavli/megillah-9a-9b", refs=["Megillah 9a", "Megillah 9b"], versions=TALMUD,
+         title="Bavli Megillah 9a-9b", bears_on="1:18-20 (the Ptolemies); the Greek translation",
+         about="King Talmai (Ptolemy II) and the seventy-two elders who translated the Torah into Greek: the "
+               "Septuagint, to which our English version belongs."),
+    dict(path="bavli/menachot-28b", refs=["Menachot 28b"], versions=TALMUD, title="Bavli Menachos 28b",
+         bears_on="1:23; 4:48",
+         about="The Menorah of the Hasmoneans, first of iron spits overlaid with tin, then silver, then gold."),
+    dict(path="bavli/tamid-31b-32b", refs=["Tamid 31b", "Tamid 32a", "Tamid 32b"], versions=TALMUD,
+         title="Bavli Tamid 31b-32b", bears_on="1:1-9",
+         about="Alexander of Macedon questions the elders of the south, and reaches the gate of Gan Eden; "
+               "the eye that is never satisfied."),
+    dict(path="bavli/sanhedrin-91a", refs=["Sanhedrin 91a"], versions=TALMUD, title="Bavli Sanhedrin 91a",
+         bears_on="1:1-9",
+         about="Geviha ben Pesisa answers the Africans, Egyptians and Ishmaelites before Alexander of Macedon."),
+    dict(path="bavli/sotah-49b", refs=["Sotah 49b"], versions=TALMUD, title="Bavli Sotah 49b",
+         bears_on="background to 1:14-17",
+         about="“Cursed is one who teaches his son Greek wisdom,” said at the siege during the Hasmonean "
+               "civil war, generations after our chapter; and Greek language as distinct from Greek wisdom."),
+
+    # --- Midrash and chronology -----------------------------------------------------------------------
+    dict(path="midrash/bereshit-rabbah-2-4", refs=["Bereshit Rabbah 2:4"],
+         versions={"he": ("hebrew", ["Midrash Rabbah -- TE"]), "en": ("english", ["The Sefaria Midrash Rabbah, 2022"])},
+         title="Bereishis Rabbah 2:4", bears_on="1:42-52",
+         about="“Darkness” (Bereishis 1:2) is the exile of Greece, “which darkened the eyes of Israel with "
+               "its decrees, saying: Write on the horn of the ox that you have no portion in the God of "
+               "Israel.”"),
+    dict(path="midrash/bereshit-rabbah-44-17", refs=["Bereshit Rabbah 44:17"], versions=RABBAH,
+         title="Bereishis Rabbah 44:17", bears_on="1:1-13",
+         about="The four kingdoms read into Avraham's vision (Bereishis 15:12); Greece among them."),
+    dict(path="midrash/bereshit-rabbah-65-22", refs=["Bereshit Rabbah 65:22"], versions=RABBAH,
+         title="Bereishis Rabbah 65:22", bears_on="1:44, 51-52; chapter 7",
+         about="Yosef Meshisa, who entered the Temple Mount for the enemies and brought out the golden "
+               "Menorah; and Yakum of Tzeroros, who mocked his uncle Yose ben Yoezer of Tzereda on the way "
+               "to his execution. The Midrash does not name the enemies; Yose ben Yoezer places the story "
+               "in the Hasmonean era."),
+    dict(path="midrash/vayikra-rabbah-13-5", refs=["Vayikra Rabbah 13:5"], versions=RABBAH,
+         title="Vayikra Rabbah 13:5", bears_on="1:1-13",
+         about="The four kingdoms in the visions of Daniel and in the unclean animals of Vayikra 11."),
+    dict(path="midrash/eichah-rabbah-1-50", refs=["Eikhah Rabbah 1:50"], versions=RABBAH,
+         title="Eichah Rabbah 1:50", bears_on="1:58-61",
+         about="Miriam bas Nachtom and her seven sons, each commanded by the emperor (קיסר) to bow to an "
+               "image: the Midrash's telling, again set under Rome."),
+    dict(path="midrash/seder-olam-rabbah-30", refs=["Seder Olam Rabbah 30"],
+         versions={"he": ("hebrew", ["Seder Olam, Warsaw 1904"]), "en": ("english", ["Sefaria Community Translation"])},
+         title="Seder Olam Rabbah 30", bears_on="1:1-13",
+         about="The rabbinic chronology of the Second Temple. The he-goat of Daniel 8:21 and the mighty "
+               "king of Daniel 11:3 are “Alexander of Macedon, who reigned twelve years”; with him "
+               "prophecy ceased."),
+
+    # --- Megillos of the period -----------------------------------------------------------------------
+    dict(path="megillot/megillat-taanit",
+         refs=[f"Megillat Ta'anit, {m}" for m in ("Nisan", "Iyar", "Sivan", "Tammuz", "Av", "Elul", "Tishrei",
+                                                  "Cheshvan", "Kislev", "Tevet", "Shevat", "Adar")],
+         versions={"he": ("hebrew", ["Warsaw, 1874"]),
+                   "en": ("english", ["Rabbi Mike Feuer, Jerusalem Anthology"], False)},
+         title="Megillas Taanis, with the scholion (Warsaw, 1874)", bears_on="1:35-36 (23 Iyar); 1:53-57 "
+         "(3 and 25 Kislev); chapters 4-16",
+         about="The Aramaic list of the Second Temple's days of victory, on which fasting and eulogy are "
+               "forbidden, with its Hebrew scholion. Many entries are Hasmonean; the scholion is much later "
+               "than the list, and its explanations are not always reliable."),
+    dict(path="megillot/megillat-antiochus", refs=["Megillat Antiochus"],
+         versions={"arc": ("hebrew", ["the Open Siddur Project - Aramaic"]),
+                   "he": ("hebrew", ["the Open Siddur Project"]),
+                   "en": ("english", ["the Open Siddur Project"])},
+         title="Megillas Antiochus (Aramaic; Hebrew; English)", bears_on="1:1-62; chapters 2-6",
+         about="A post-Talmudic Aramaic scroll of the Chanukah story, read in some communities on Chanukah. "
+               "It is legendary and confuses persons and events; use it for how the story was told, not as "
+               "history."),
+
+    # --- Halachah and liturgy -------------------------------------------------------------------------
+    dict(path="halachah/rambam-chanukah-3", refs=["Mishneh Torah, Scroll of Esther and Hanukkah 3:1-3"],
+         versions={"he": ("hebrew", ["Wikisource Mishneh Torah", "Torat Emet 363"]),
+                   "en": ("english", ["Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007"])},
+         title="Rambam, Hilchos Megillah VaChanukah 3:1-3", bears_on="1:22-62; 4:36-57",
+         about="The Rambam's summary: the kings of Greece decreed against Israel, abolished their religion, "
+               "seized their property and daughters, entered the Heichal, breached it and defiled what was "
+               "pure; then the Hasmoneans prevailed."),
+    dict(path="liturgy/al-hanisim",
+         refs=["Siddur Ashkenaz, Shabbat, Minchah, Amidah, Thanksgiving, Al Hanisim for Chanukkah"],
+         versions={"he": ("hebrew", ["Daat Siddur Ashkenaz"])},
+         title="Al HaNissim for Chanukah (Siddur Ashkenaz)", bears_on="1:42-52, 60-62",
+         about="“When the wicked Greek kingdom rose against Your people Israel, to make them forget Your "
+               "Torah and to remove them from the statutes of Your will.”"),
+]
+
+
+def get_json(url):
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < 3:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise
+        finally:
+            time.sleep(0.4)  # be gentle with the servers
+
+
+class Clean(html.parser.HTMLParser):
+    """Sefaria HTML -> plain text. Footnotes are dropped; <b>/<strong> become **...** (in the Davidson
+    Talmud, bold is the literal translation and plain is Steinsaltz's explanation)."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.skip = [], 0
+
+    VOID = {"br", "img", "hr", "wbr"}
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if self.skip:
+            self.skip += tag not in self.VOID
+        elif (tag == "sup" and "footnote-marker" in (a.get("class") or "")) or \
+                (tag == "i" and "footnote" in (a.get("class") or "")):
+            self.skip = 1
+        elif tag in ("b", "strong"):
+            self.out.append("**")
+        elif tag == "br":
+            self.out.append("\n")
+
+    def handle_endtag(self, tag):
+        if self.skip:
+            self.skip -= tag not in self.VOID
+        elif tag in ("b", "strong"):
+            self.out.append("**")
+
+    def handle_startendtag(self, tag, attrs):
+        if tag == "br" and not self.skip:
+            self.out.append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.out.append(data)
+
+
+def clean(s):
+    p = Clean()
+    p.feed(s)
+    p.close()
+    s = "".join(p.out)
+    s = s.replace("****", "")
+    s = re.sub(r"\*\*(\s*)\*\*", r"\1", s)
+    s = re.sub(r"[ \t\u00a0]+", " ", s)
+    s = re.sub(r" *\n *", "\n", s)
+    return s.strip()
+
+
+def flatten(text, prefix, start, depth_sep):
+    """Nested Sefaria text -> [(ref, str)]. depth_sep is the separator before the first index."""
+    if isinstance(text, str):
+        return [(prefix, text)]
+    out = []
+    for i, t in enumerate(text):
+        idx = start + i if isinstance(start, int) else start
+        out += flatten(t, f"{prefix}{depth_sep}{idx}", 1, ":")
+    return out
+
+
+def sefaria(ref, lang, titles, primary_ok=True):
+    """Return (version info, [(segment ref, text)]) for the first version that has the passage."""
+    for title in titles + ([None] if primary_ok else []):
+        v = f"{lang}|{title}" if title else lang
+        url = (f"https://www.sefaria.org/api/v3/texts/{urllib.parse.quote(ref)}"
+               f"?version={urllib.parse.quote(v)}")
+        d = get_json(url)
+        vers = [x for x in d.get("versions", []) if x.get("language") == lang[:2] or x.get("actualLanguage") == lang[:2]]
+        if not vers:
+            continue
+        x = vers[0]
+        if title is None and re.search(r"AI Translation|\(Russian\)|\[[a-z]{2}\]", x["versionTitle"]):
+            return None, []
+        secs, tos, depth = d.get("sections", []), d.get("toSections", []), d.get("textDepth", 1)
+        if isinstance(x["text"], str):
+            segs = [(d["ref"], x["text"])]
+        elif len(secs) < depth and secs == tos:  # a whole section (or book): the list is its contents
+            segs = flatten(x["text"], d.get("sectionRef") or d["ref"], 1, ":" if secs else " ")
+        else:  # a range of segments within one section, such as Daniel 11:21-39
+            assert secs[:-1] == tos[:-1] and secs[-1].isdigit(), f"unsupported range {ref}"
+            segs = flatten(x["text"], d["sectionRef"], int(secs[-1]), ":")
+        segs = [(r, clean(t)) for r, t in segs]
+        segs = [(r, t) for r, t in segs if t]
+        if not segs:
+            continue
+        info = {"version": x["versionTitle"], "license": x.get("license") or "unknown",
+                "source": x.get("versionSource") or "", "via": "sefaria.org"}
+        return info, segs
+    return None, []
+
+
+def fetch_sefaria(entry):
+    spec = entry.get("versions", DEFAULT)
+    segments, versions, order = {}, {}, []
+    for ref in entry["refs"]:
+        for key, (lang, titles, *opt) in spec.items():
+            info, segs = sefaria(ref, lang, titles, *opt)
+            if not info:
+                print(f"  {ref}: no {key} text")
+                continue
+            versions.setdefault(key, info)
+            other = versions[key]["version"] != info["version"]
+            if other:
+                versions[key].setdefault("also", [])
+                if info not in versions[key]["also"]:
+                    versions[key]["also"].append(info)
+            for r, t in segs:
+                if r not in segments:
+                    segments[r] = {"ref": r}
+                    order.append(r)
+                segments[r][key] = t
+                if other:
+                    segments[r][key + "_version"] = info["version"]
+    return versions, [segments[r] for r in order]
+
+
+def wiki_clean(s):
+    s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)
+    s = re.sub(r"\{\{[^{}]*\}\}", "", s)
+    s = re.sub(r"<[^>]+>", "", s)
+    s = s.replace("'''", "").replace("''", "")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def fetch_wikisource(entry):
+    url = ("https://el.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page="
+           + urllib.parse.quote(entry["wikisource"]))
+    d = get_json(url)
+    w = d["parse"]["wikitext"]["*"]
+    segments = []
+    for chap, body in re.findall(r"^===\s*(\d+)\s*===\s*$(.*?)(?=^===\s*\d+\s*===|\Z)", w, re.M | re.S):
+        for verse, text in re.findall(r"\{\{κ\|(\d+)\}\}(.*?)(?=\{\{κ\|\d+\}\}|\Z)", body, re.S):
+            segments.append({"ref": f"{entry['book']} {chap}:{verse}", "grc": wiki_clean(text)})
+    assert len(segments) >= entry["min_verses"], f"only {len(segments)} verses parsed"
+    versions = {"grc": {"version": "Septuaginta, ed. Alfred Rahlfs (Stuttgart, 1935)",
+                        "license": "text public domain; Wikisource transcription CC BY-SA",
+                        "source": "https://el.wikisource.org/wiki/" + urllib.parse.quote(entry["wikisource"].replace(" ", "_")),
+                        "via": "el.wikisource.org"}}
+    return versions, segments
+
+
+def write_readme():
+    rows = []
+    for e in CATALOGUE:
+        f = ROOT / (e["path"] + ".json")
+        if not f.exists():
+            continue
+        d = json.load(open(f, encoding="utf-8"))
+        lic = "; ".join(f"{k}: " + ", ".join(sorted({v["license"]} | {a["license"] for a in v.get("also", [])}))
+                        for k, v in d["versions"].items())
+        rows.append(f"| [{e['path']}.json]({e['path']}.json) | {e['title']} | {e['bears_on']} | {e['about']} | {lic} |")
+    body = README_HEAD + "\n".join(rows) + "\n" + README_TAIL
+    (ROOT / "README.md").write_text(body, encoding="utf-8", newline="\n")
+
+
+README_HEAD = """# Source library
+
+Texts that bear on I Maccabees: the Greek of the book itself, a second Hebrew translation, II Maccabees,
+Josephus, the Mishnah, Tosefta, both Talmuds, Midrash, Megillas Taanis, the Rambam and the siddur.
+**Use them when writing or revising the notes and introductions:** look up the parallel before writing a
+note, quote it from here, and cite it by the reference in the file. Don't cite a source from memory when
+it is in this folder; check it here first. When a note needs a source that isn't here, add it to the
+catalogue in `fetch_sources.py` and fetch it.
+
+This file is written by `fetch_sources.py`; edit the catalogue there, not this file.
+
+## Files
+
+Each JSON file holds:
+
+- `title`, `refs`, `url`, `fetched`: what the passage is, where it came from, and when.
+- `versions`: for each text field (`he`, `en`, `arc`, `grc`, ...), the edition or translation, its
+  license and its source.
+- `segments`: the passage, one entry per Sefaria segment (a verse, a mishnah, a line of Gemara), with a
+  `ref` and one field per version.
+
+The Davidson Talmud English marks the literal translation in `**bold**`; the rest is Steinsaltz's
+explanation. Hebrew is stored as published, often with vowels. To compare or quote without vowels, strip
+the marks: `re.sub(r"[\\u0591-\\u05bd\\u05bf-\\u05c7]", "", s)` keeps letters and maqaf.
+
+I Maccabees verses below use Sefaria's numbering, as in `data/`, `content.py` and the book (chapter
+1 has 62 verses). Sefaria's numbers differ from the standard ones throughout the book (the "very great
+gladness" of standard 4:58 is Sefaria's 4:56). The Greek file uses Rahlfs's numbering, which is the
+standard one; see the verse map for chapter 1 at the end. II Maccabees is cited by the standard numbers,
+which the Greek file has and Fränkel's Hebrew doesn't.
+
+| File | Source | Bears on (I Macc.) | What it is | License |
+|------|--------|--------------------|------------|---------|
+"""
+
+README_TAIL = """
+## Using these sources in the book
+
+- The book's Hebrew and English must not change (see `CLAUDE.md`). These sources are for the notes and
+  section introductions only.
+- Quote Hebrew and Aramaic from these files, unvocalized, and give the reference: *Shabbos* 21b,
+  *Middos* 1:6, *Bereishis Rabbah* 2:4, *Antiquities* 12.5.4 (Whiston's book.chapter.section).
+- `check_quotes.py` (run by `build.py`) looks for every Hebrew quotation in the notes in `data/` and
+  here, ignoring vowels and punctuation. A quotation it can't find is either wrong or from a source that
+  isn't here yet; fetch the source rather than leave the quotation unchecked.
+- Translate quotations yourself, or say whose translation it is. Several versions here are CC BY-NC
+  (the Davidson Talmud English, the Touger Rambam, the Torat Emet Midrash Rabbah); use them to
+  understand a passage, not as text for the book.
+- Say what each source is. Megillas Antiochus and the scholion to Megillas Taanis are late and
+  legendary; Josephus wrote 250 years after the events; the Talmud places the mother and seven sons
+  under Rome. Don't present a legend as history.
+- The catalogue's descriptions were written for this project. If one is wrong, fix it in
+  `fetch_sources.py`.
+
+## Licenses
+
+Each file names its versions and licenses. Public domain, CC0, CC BY and CC BY-SA texts may be quoted
+with attribution (CC BY-SA quotations make that part of the book CC BY-SA, which the English already is).
+CC BY-NC texts are kept here for study; don't reproduce them in the book.
+
+## Verse map, I Maccabees 1
+
+Sefaria (Fränkel, Brenton) numbers 62 verses; Rahlfs, Kahana and most English Bibles number 64. Sefaria
+divides some verses differently, and Fränkel and Brenton don't always break at the same place (for
+example, Fränkel's v. 8 begins with the end of Rahlfs v. 5, and Fränkel's vv. 39-40 are Rahlfs v. 39).
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1 | | 23 | 21-22 | | 42-46 | 41-45 |
+| 3 | 2 | | 24-29 | 23-28 | | 47 | 46-47 |
+| 4-5 | 3 | | 30 | 29 | | 48 | 48-49 |
+| 6 | 4 | | 31-32 | 30 | | 49-53 | 50-54 |
+| 7 | 5 | | 33-35 | 31-33 | | 54 | 55-56 |
+| 8 | 6 | | 36 | 34-35a | | 55-62 | 57-64 |
+| 9 | 7 | | 37 | 35b-36 | | | |
+| 10 | 8-9a | | 38 | 37-38 | | | |
+| 11 | 9b | | 39 | 39 | | | |
+| 12-13 | 10 | | 40-41 | 40 | | | |
+| 14-15 | 11 | | | | | | |
+| 16 | 12-13 | | | | | | |
+| 17 | 14-15 | | | | | | |
+| 18-22 | 16-20 | | | | | | |
+
+## Not here yet
+
+- **Yosippon** (Sefer Yosippon, 10th century, in Hebrew), which retells the Maccabean history: not on
+  Sefaria, and Hebrew Wikisource has only its first chapters.
+- The Greek of Josephus, and the Greek and Roman historians (Polybius, Diodorus, Livy) on Antiochus IV.
+- Commentaries on Daniel other than Rashi (Ibn Ezra, Malbim), and the Yerushalmi beyond Sukkah 5:7.
+"""
+
+
+def main():
+    if "--readme" in sys.argv:
+        write_readme()
+        return
+    want = sys.argv[1:]
+    for e in CATALOGUE:
+        if want and not any(e["path"] == w or e["path"].startswith(w.rstrip("/") + "/") for w in want):
+            continue
+        print(e["path"])
+        if "wikisource" in e:
+            versions, segments = fetch_wikisource(e)
+            url = versions["grc"]["source"]
+            refs = [e["wikisource"]]
+        else:
+            versions, segments = fetch_sefaria(e)
+            refs = e["refs"]
+            url = "https://www.sefaria.org/" + urllib.parse.quote(refs[0].replace(" ", "_"))
+        if not segments:
+            sys.exit(f"  nothing fetched for {e['path']}")
+        doc = {"title": e["title"], "refs": refs, "url": url, "fetched": datetime.date.today().isoformat(),
+               "versions": versions, "segments": segments}
+        out = ROOT / (e["path"] + ".json")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        print(f"  {len(segments)} segments; " + "; ".join(f"{k}={v['version']} ({v['license']})"
+                                                         for k, v in versions.items()))
+    write_readme()
+
+
+if __name__ == "__main__":
+    main()

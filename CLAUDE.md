@@ -46,6 +46,46 @@ pitfalls already hit.
 - **Facts in the notes must be right.** Cite only references you are sure of (book, chapter, verse;
   Talmud page). When unsure, cut the claim rather than hedge it. Quote Hebrew unvocalized unless you
   are certain of the vowels; the main text has no vowels either.
+- **Check notes against the source library, not memory.** Every quotation and citation in a note
+  should be confirmed in `sources/` (see the next section) or in `data/`. Some claims made from memory
+  in the first draft turned out wrong when checked: the Talmud never uses the phrase מנין שטרות, Rashi
+  reads Daniel 11:21 onward as Rome rather than Antiochus, and the Talmud's mother and seven sons are
+  set under Rome.
+
+## The source library: `sources/`
+
+`sources/` holds the texts the notes draw on, so that they can be quoted and checked rather than
+recalled: the Greek of I and II Maccabees (Rahlfs), Kahana's Hebrew translation of I Maccabees,
+Fränkel's II Maccabees, Josephus (*Antiquities* 11.8, 12, 13; *War* 1.1-2; *Against Apion* 2.7-8),
+Daniel 8, 9, 11 and 12 with Rashi on 11, every other verse the chapter 1 notes cite, Mishnah, Tosefta,
+Yerushalmi and Bavli passages (Chanukah, Alexander, the Seleucid era, Bilgah, the Altar stones, the
+breaches in the soreg, the decrees), Midrash Rabbah, Seder Olam, Megillas Taanis, Megillas Antiochus,
+the Rambam's Hilchos Chanukah and Al HaNissim. **Read `sources/README.md` before writing or revising
+notes**: it lists each file, the verses of I Maccabees it bears on, what it says, and its license.
+
+- **Use it for every chapter.** Before annotating a verse, look up the files that bear on it, and
+  look for parallels the notes don't use yet. Josephus and II Maccabees often add a detail or tell
+  the same event differently; the Talmud and Midrash preserve how the Sages remembered it.
+- **Get more from Sefaria first** (its API is easy and most texts are there), then Wikisource. To add
+  a source, add an entry to `CATALOGUE` in `fetch_sources.py` (path, Sefaria refs, preferred versions,
+  the verses it bears on, a one-line description) and run `python -I fetch_sources.py <path>`. Each
+  later chapter will need its own passages: Josephus and II Maccabees are already whole, but add the
+  rabbinic passages for that chapter.
+- `check_quotes.py`, run by `build.py`, looks for every Hebrew quotation in the notes in `data/` and
+  `sources/`, ignoring vowels and punctuation (a quotation may drop a one-letter prefix such as ש).
+  It prints `QUOTE:` for any it can't find. Hebrew used as a term rather than a quotation goes in
+  its `TERMS`.
+- **Verse numbers.** The book, `data/` and cross-references to other chapters of I Maccabees use
+  Sefaria's numbering, which differs from the standard numbering throughout (standard 4:58 is
+  Sefaria's 4:56); `sources/README.md` maps chapter 1. Cite II Maccabees by the standard numbering,
+  checked in the Greek file: Fränkel's II Maccabees is numbered differently. Cite Josephus by
+  Whiston's book.chapter.section, as Sefaria does (*Antiquities* 12.5.4).
+- **Say what kind of source it is.** Megillas Antiochus and the scholion of Megillas Taanis are late
+  and legendary; where the Talmud and the historians differ (Rashi on Daniel 11, Josephus's dating of
+  the plunder), say so.
+- **Licenses.** Quote freely from public domain, CC0, CC BY and CC BY-SA texts. CC BY-NC versions
+  (the Davidson Talmud English, the Touger Rambam, the Torat Emet Midrash Rabbah) are for study only:
+  translate quotations yourself. The ancient texts themselves are not under copyright.
 
 ## Where the content lives: `content.py`
 
@@ -70,13 +110,16 @@ and stops on any other tag, so add a conversion there before you use a new one.
 1. `fetch_fonts.py`, if `fonts/` is missing: Frank Ruhl Libre and STIX Two Text as static TTFs.
 2. `make_tex.py`: runs the text checks and turns each unit into two LaTeX strings, its Hebrew for
    the top block and its elucidation. It writes them, with the notes and diagrams, to
-   `build/units.lua`.
+   `build/units.lua`. Then `check_quotes.py` checks the notes' Hebrew quotations against `data/`
+   and `sources/`.
 3. `lualatex book.tex`. `book.tex` sets up the fonts, sizes, running heads, title page and page
    blocks, then runs `paginate.lua`. That places one unit at a time: it appends the unit's Hebrew
    phrase to the top block, its elucidation to the middle and its new footnotes to the bottom,
    typesets the whole candidate page into a box with `tex.runtoks`, and compares its height with
    `\textheight`. If the page is too tall, the unit is taken back and starts the next page. A
-   footnote always stays on the page of its first marker; only diagrams move to a later page. The
+   footnote always stays on the page of its first marker; only diagrams move to a later page. A
+   section introduction is kept with the unit after it, so that it doesn't end a page alone, unless
+   moving it would leave more than 30pt unused. The
    footnotes are set in one column, then split into two columns of nearly equal height with
    `\vsplit`.
 4. The PDF is copied to `I Maccabees 1 - elucidated.pdf`, the only PDF in the repo, and
@@ -85,7 +128,7 @@ and stops on any other tag, so add a conversion there before you use a new one.
 ## Checking your work
 
 1. Run `python build.py`. The only `CHECK:` line should be the known "And" in verse 10. There
-   should be no `Overfull` or `font shape missing` lines.
+   should be no `QUOTE:`, `Overfull` or `font shape missing` lines.
 2. It prints the unused height on each page. More than about 30pt on any page but the last means
    something needs fixing: usually a long footnote, or a diagram that should move on.
 3. **Look at the previews** in `build/pages/` with the Read tool: at least the title page, the
@@ -122,6 +165,11 @@ and stops on any other tag, so add a conversion there before you use a new one.
   Playwright's imports.
 - The Windows console is cp1252. Printing Hebrew raises `UnicodeEncodeError`, so use
   `sys.stdout.reconfigure(encoding="utf-8")`, or don't print Hebrew.
+- On Windows, `curl --data-urlencode` with Hebrew or Greek arguments sends mangled text (Wikisource
+  answers "invalid or non-normalized data"). Build such URLs in Python with `urllib.parse.quote`, as
+  `fetch_sources.py` does. Wikimedia also rate-limits bursts of API calls: fetch one page at a time.
+- Sefaria's I Maccabees numbering is not the standard one (see "The source library"). A reference
+  remembered from an English Bible will often be a verse or two off here: look it up in `data/`.
 - The Sefaria "merged" English splits verse 1 mid-sentence ("…the Makedonian, son" / "of
   Philippos…"). Align by sense across the two verses, as `A[1]` and `A[2]` do.
 

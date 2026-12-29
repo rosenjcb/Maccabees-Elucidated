@@ -1,0 +1,109 @@
+{
+ "title": "Bavli Menachos 28b",
+ "refs": [
+  "Menachot 28b"
+ ],
+ "url": "https://www.sefaria.org/Menachot_28b",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Wikisource Talmud Bavli",
+   "license": "CC-BY-SA",
+   "source": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "William Davidson Edition - English",
+   "license": "CC-BY-NC",
+   "source": "https://korenpub.com/collections/the-noe-edition-koren-talmud-bavli-1",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Menachot 28b:1",
+   "he": "שעשה משה כשרים לו וכשרים לדורות חצוצרות כשרות לו ופסולות לדורות",
+   "en": "**that Moses fashioned** were **fit for his** generation **and** were **fit for** future **generations.** Yet the **trumpets** that Moses fashioned were **fit for his** generation **but** were **unfit for** future **generations.**"
+  },
+  {
+   "ref": "Menachot 28b:2",
+   "he": "חצוצרות מ\"ט אילימא דאמר קרא (במדבר י, ב) עשה לך לך ולא לדורות אלא מעתה (דברים י, א) ועשית לך ארון עץ הכי נמי דלך ולא לדורות",
+   "en": "The Gemara asks: **What is the reason** that the **trumpets** were unfit for future generations? **If we say that** it is because **the verse states: “Make for you** two silver trumpets” (Numbers 10:2), meaning that they are fit **for you, but not for** future **generations,** that is difficult; **if that is so,** then the verse: **“Make for you an Ark of wood”** (Deuteronomy 10:1), should **also** teach **that** the Ark is fit only **for you, but not for** future **generations.** This cannot be the halakha, as the baraita stated explicitly that all vessels, other than the trumpets, that were fashioned by Moses were fit for future generations."
+  },
+  {
+   "ref": "Menachot 28b:3",
+   "he": "אלא אי למאן דאמר לך משלך אי למ\"ד כביכול בשלך אני רוצה יותר משלהם האי נמי מיבעי ליה להכי שאני התם דאמר קרא לך לך תרי זימני עשה לך והיו לך",
+   "en": "**Rather,** the term “for you” that is written with regard to the fashioning of the Ark should be understood **either according to the one who says** that **“for you”** means **from your own** property, **or according to the one who says** that God said to Moses: **I desire, as it were,** that the Ark be fashioned **from your** property **more than** I desire that it be fashioned **from** the property **of** the rest of the nation (see Yoma 3b). Accordingly, **here too,** with regard to the trumpets, the term “for you” **should be** understood in **this** manner. The Gemara responds: **There,** with regard to the trumpets, **it is different, as the verse states “for you” twice: “Make for you** two trumpets of silver, of beaten work you shall make them, **and they shall be for you** for the calling of the congregation” (Numbers 10:2)."
+  },
+  {
+   "ref": "Menachot 28b:4",
+   "he": "תני רב פפא בריה דרב חנין קמיה דרב יוסף מנורה היתה באה מן העשת מן הזהב עשאה של כסף כשרה של בעץ ושל אבר ושל גיסטרון רבי פוסל ור' יוסי ברבי יהודה מכשיר של עץ ושל עצם ושל זכוכית דברי הכל פסולה",
+   "en": "§ The Gemara relates: **Rav Pappa, son of Rav Ḥanin, taught** a baraita **before Rav Yosef:** The **Candelabrum** could be **fashioned from** a complete **block** and **from gold.** If one **fashioned it from silver,** it is **fit.** If one fashioned it **from tin, or from lead, or from other types of metal [gisteron], Rabbi** Yehuda HaNasi **deems** it **unfit, and Rabbi Yosei, son of Rabbi Yehuda, deems** it **fit.** If one fashioned it **from wood, or from bone, or from glass, everyone agrees** that it is **unfit.**"
+  },
+  {
+   "ref": "Menachot 28b:5",
+   "he": "א\"ל מאי דעתך א\"ל בין מר ובין מר כללי ופרטי דרשי",
+   "en": "Rav Yosef **said to him: What,** in **your opinion,** is the explanation of the dispute between Rabbi Yehuda HaNasi and Rabbi Yosei, son of Rabbi Yehuda? Rav Pappa, son of Rav Ḥanin, **said to him: Both** this **Sage and** that **Sage interpret** the verse: “And you will make a Candelabrum of pure gold; of beaten work will the Candelabrum be made” (Exodus 25:31), by means of the principle of **generalizations and details.** The verse begins with a generalization: “And you will make a Candelabrum,” followed by a detail: “Of pure gold,” which is then followed by a generalization: “Will the Candelabrum be made.” According to the hermeneutic principle of generalizations and details, this teaches that any item that is similar to the detail is also deemed fit."
+  },
+  {
+   "ref": "Menachot 28b:6",
+   "he": "מיהו מר סבר מה הפרט מפורש של מתכת אף כל של מתכת ומר סבר מה הפרט מפורש דבר חשוב אף כל דבר חשוב אמר ליה סמי דידך מקמי דידי",
+   "en": "**But** one **Sage,** Rabbi Yosei, son of Rabbi Yehuda, **holds** that **just as** the item mentioned in **the detail** is clearly **defined** as a type **of metal, so too, all** other types **of metal** may be used in fashioning the Candelabrum. **And** one **Sage,** Rabbi Yehuda HaNasi, **holds** that **just as** the item mentioned in **the detail** is clearly **defined** as **an item of substantial value, so too, all items of substantial value** may be used in fashioning the Candelabrum. Rav Yosef **said to him: Remove your** baraita **in light of my** baraita."
+  },
+  {
+   "ref": "Menachot 28b:7",
+   "he": "דתניא כלי שרת שעשאן של עץ רבי פוסל ורבי יוסי ברבי יהודה מכשיר במאי קא מיפלגי רבי דריש כללי ופרטי ורבי יוסי בר' יהודה דריש ריבויי ומיעוטי",
+   "en": "Rav Yosef continued: **As it is taught** in a baraita: With regard to Temple **service vessels that** one **fashioned from wood, Rabbi** Yehuda HaNasi **deems** them **unfit and Rabbi Yosei, son of Rabbi Yehuda, deems** them **fit.** According to this baraita, their dispute was with regard to a Candelabrum fashioned from wood, not from metal. Rav Yosef explains: **With regard to what** principle **do they disagree? Rabbi** Yehuda HaNasi **interprets** verses by means of the principle of **generalizations and details, and Rabbi Yosei, son of Rabbi Yehuda, interprets** verses by means of the principle of **amplifications and restrictions.**"
+  },
+  {
+   "ref": "Menachot 28b:8",
+   "he": "רבי דריש כללי ופרטי (שמות כה, לא) ועשית מנורת כלל זהב טהור פרט מקשה תיעשה המנורה חזר וכלל כלל ופרט וכלל אי אתה דן אלא כעין הפרט מה הפרט מפורש של מתכת אף כל של מתכת",
+   "en": "**Rabbi** Yehuda HaNasi **interprets** the verse: “And you will make a Candelabrum of pure gold; of beaten work will the Candelabrum be made” (Exodus 25:31), by means of the principle of **generalizations and details. “And you will make a Candelabrum of”** is **a generalization,** as the material of the Candelabrum is not specified; **“pure gold”** is **a detail,** limiting the material exclusively to gold; and by then stating: **“Of beaten work will the Candelabrum be made,”** the verse **then makes a generalization.** The result is **a generalization and a detail and a generalization,** from which **you may deduce** that the verse is referring **only** to items **similar to the detail,** leading to this conclusion: **Just as** the item mentioned in **the detail** is clearly **defined** as a type **of metal, so too, all** other types **of metal** may be used in fashioning the Candelabrum."
+  },
+  {
+   "ref": "Menachot 28b:9",
+   "he": "ר' יוסי בר' יהודה דריש ריבויי ומיעוטי ועשית מנורת ריבה זהב טהור מיעט מקשה תיעשה המנורה חזר וריבה ריבה ומיעט וריבה ריבה הכל ומאי רבי רבי כל מילי ומאי מיעט מיעט של חרס",
+   "en": "By contrast, **Rabbi Yosei, son of Rabbi Yehuda, interprets** the verse by means of the principle of **amplifications and restrictions. “And you will make a Candelabrum of”** is **an amplification,** as the material of the Candelabrum is not specified; **“pure gold”** is **a restriction,** limiting the material exclusively to gold; and by then stating: **“Of beaten work will the Candelabrum be made,”** the verse **repeated and amplified.** There is a hermeneutical principle that when a verse **amplified and** then **restricted and** then **amplified, it amplified** the relevant category to include **everything** except the specific matter excluded in the restriction. **And what did** the verse **include? It includes all materials,** even wood. **And what did** the verse **exclude** with this restriction? **It excluded** a Candelabrum fashioned **from earthenware,** which is furthest in quality from gold."
+  },
+  {
+   "ref": "Menachot 28b:10",
+   "he": "אדרבה סמי דידך מקמי דידי לא ס\"ד דתניא אין לו זהב מביא אף של כסף של נחשת של ברזל ושל בדיל ושל עופרת רבי יוסי ברבי יהודה מכשיר אף בשל עץ",
+   "en": "Rav Pappa, son of Rav Ḥanin, said to him: **On the contrary, remove your** baraita **in light of my** baraita. Rav Yosef responded: That **cannot enter your mind, as it is taught** in another baraita: If the one who is fashioning the Candelabrum **has no gold, he may bring even** a Candelabrum made **of silver, of copper, of iron, of tin, or of lead. Rabbi Yosei, son of Rabbi Yehuda, deems** it **fit even** if it was fashioned **from wood.** It is evident from this baraita that the dispute pertains only to a Candelabrum fashioned from wood, and Rabbi Yehuda HaNasi agrees that it may be fashioned from other types of metal."
+  },
+  {
+   "ref": "Menachot 28b:11",
+   "he": "ותניא אידך לא יעשה אדם בית תבנית היכל אכסדרה כנגד אולם חצר כנגד עזרה שלחן כנגד שלחן מנורה כנגד מנורה אבל עושה הוא של חמשה ושל ששה ושל שמנה ושל שבעה לא יעשה ואפילו משאר מיני מתכות",
+   "en": "**And it is taught** in **another** baraita: **A person may not construct a house** in the exact **form of** the **Sanctuary,** nor **a portico [akhsadra] corresponding to** the **Entrance Hall** of the Sanctuary, nor **a courtyard corresponding to** the Temple **courtyard,** nor **a table corresponding to** the **Table** in the Temple, nor **a candelabrum corresponding to** the **Candelabrum** in the Temple. **But one may fashion** a candelabrum **of five or of six or of eight** branches. **And** one **may not fashion** a candelabrum **of seven** branches, **and** this is the halakha **even** if he constructs it **from other kinds of metal** rather than gold, since the Candelabrum used in the Temple may be fashioned from other metals."
+  },
+  {
+   "ref": "Menachot 28b:12",
+   "he": "ר' יוסי בר רבי יהודה אומר אף של עץ לא יעשה כדרך שעשו מלכי בית חשמונאי אמרו לו משם ראיה שפודים של ברזל היו וחיפום בבעץ העשירו עשאום של כסף חזרו והעשירו עשאום של זהב",
+   "en": "The baraita continues: **Rabbi Yosei, son of Rabbi Yehuda, says:** One **may not even fashion** a candelabrum **from wood, in the manner that the kings of the Hasmonean monarchy did** in the Temple. The Candelabrum used in the Temple in the time of the Hasmonean kings was fashioned from wood. The Rabbis **said to** Rabbi Yosei, son of Rabbi Yehuda: You seek to bring **a proof from there?** In the time of the Hasmoneans the Candelabrum was not fashioned from wood but from **spits [shappudim] of iron, and they covered them with tin.** Later, when **they grew richer** and could afford to fashion a Candelabrum of higher-quality material, **they fashioned** the Candelabrum **from silver.** When **they again grew richer, they fashioned** the Candelabrum **from gold.**"
+  },
+  {
+   "ref": "Menachot 28b:13",
+   "he": "אמר שמואל משמיה דסבא גובהה של מנורה שמנה עשר טפחים הרגלים והפרח ג' טפחים וטפחיים חלק וטפח שבו גביע וכפתור ופרח וטפחיים חלק וטפח כפתור",
+   "en": "§ **Shmuel says in the name of** a certain **elder: The height of** the **Candelabrum** was **eighteen handbreadths. The base and the flower** that was upon the base were a height of **three handbreadths; and two handbreadths** above that were **bare; and** there was above that **one handbreadth, which** had **a goblet, knob, and flower on it. And two handbreadths** above that were **bare, and** there was above that **one handbreadth** that had **a knob.**"
+  },
+  {
+   "ref": "Menachot 28b:14",
+   "he": "ושני קנים יוצאין ממנו אחד אילך ואחד אילך ונמשכין ועולין כנגד גובהה של מנורה וטפח חלק וטפח כפתור ושני קנים יוצאין ממנו אחד אילך ואחד אילך נמשכין ועולין כנגד גובהה של מנורה וטפח חלק וטפח כפתור ושני קנים יוצאין ממנו אחד אילך ואחד אילך ונמשכין ועולין כנגד גובהה של מנורה וטפחיים חלק נשתיירו שם ג' טפחים שבהן ג' גביעין וכפתור ופרח",
+   "en": "**And two branches emerge from** the knob, **one toward this** direction **and one toward that** direction, **and they extend and rise up to the height of the Candelabrum. And one handbreadth** above that was **bare, and** there was above that **one handbreadth** that had **a knob. And two branches emerge from** the knob, **one toward this** direction **and one toward that** direction, **and they extend and rise up to the height of** the **Candelabrum. And** one **handbreadth** above that was **bare, and** there was above that one **handbreadth** that had **a knob. And two branches emerge from** the knob, **one toward this** direction **and one toward that** direction, **and they extend and rise up to the height of** the **Candelabrum. And two handbreadths** above that were **bare.** There then **remained there three handbreadths in which** there were **three goblets, and a knob, and a flower.**"
+  },
+  {
+   "ref": "Menachot 28b:15",
+   "he": "וגביעין למה הן דומין כמין כוסות אלכסנדריים כפתורים למה הן דומין כמין תפוחי הכרתיים פרחים למה הן דומין כמין פרחי העמודין ונמצאו גביעין עשרים ושנים כפתורים אחד עשר פרחים תשעה",
+   "en": "**And** the **goblets** of the Candelabrum, **to what are they similar?** They were **like Alexandrian goblets,** which are long and narrow. The **knobs, to what are they similar?** They were **like** the shape of **the apples of the Cherethites.** The **flowers, to what are they similar?** They were **like the ornaments** that are etched in **columns. And** there **are found to be** a total of **twenty-two goblets, eleven knobs,** and **nine flowers** on the Candelabrum."
+  },
+  {
+   "ref": "Menachot 28b:16",
+   "he": "גביעים מעכבין זה את זה כפתורים מעכבין זה את זה פרחים מעכבין זה את זה גביעים כפתורים ופרחים מעכבין זה את זה",
+   "en": "With regard to the **goblets,** the absence of **each prevents fulfillment of the mitzva with the others;** with regard to the **knobs,** the absence of **each prevents fulfillment of the mitzva with the others;** with regard to the **flowers,** the absence of **each prevents fulfillment of the mitzva with the others.** With regard to the **goblets, knobs, and flowers,** the absence of **each prevents fulfillment of the mitzva with the others.**"
+  },
+  {
+   "ref": "Menachot 28b:17",
+   "he": "בשלמא גביעים עשרים ושנים דכתיב (שמות כה, לד) ובמנורה ארבעה גביעים וגו' וכתיב (שמות כה, לג) שלשה גביעים משוקדים בקנה האחד כפתור ופרח וגו' ארבעה דידה",
+   "en": "The Gemara asks: **Granted,** there were **twenty-two goblets** on the Candelabrum, **as it is written: “And in the Candelabrum four goblets** made like almond blossoms” (Exodus 25:34), **and it is written: “Three goblets made like almond blossoms in one branch, a knob, and a flower;** and three goblets made like almond blossoms in the other branch, a knob, and a flower; so for the six branches going out of the Candelabrum” (Exodus 25:33). Therefore, the Candelabrum contains the **four** goblets **of its** main shaft,"
+  }
+ ]
+}

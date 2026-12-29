@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Middos 1:6",
+ "refs": [
+  "Mishnah Middot 1:6"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Middot_1%3A6",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Middot 1:6",
+   "he": "וארבע לשכות היו בבית המוקד. כקיטונות פתוחות לטרקלין. שתים בקדש ושתים בחול. וראשי פיספסין מבדילין בין קדש לחול. ומה היו משמשות. מערבית דרומית. היא היתה לשכת טלאי קרבן. דרומית מזרחית היא היתה לשכת עושי לחם הפנים. מזרחית צפונית. בה גנזו בני חשמונאי את אבני המזבח ששקצום מלכי יון. צפונית מערבית בה יורדים לבית הטבילה:",
+   "en": "There were four chambers inside the fire chamber, like sleeping chambers opening into a hall, two in sacred ground and two in non-holy, and there was a row of mosaic stones separating the holy from the non-holy. For what were they used? The one on the southwest was the chamber of sacrificial lambs, The one on the southeast was the chamber of the showbread. In the one to the northeast the Hasmoneans deposited the stones of the altar which the kings of Greece had defiled. Through the one on the northwest they used to go down to the bathing place."
+  }
+ ]
+}

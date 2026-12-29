@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Sotah 9:10",
+ "refs": [
+  "Mishnah Sotah 9:10"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Sotah_9%3A10",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Sotah 9:10",
+   "he": "יוחנן כהן גדול העביר הודיית המעשר. אף הוא בטל את המעוררין ואת הנוקפין. עד ימיו היה פטיש מכה בירושלים. ובימיו אין אדם צריך לשאול על הדמאי:",
+   "en": "Yohanan the high priest brought to an end the confession made at the presentation of the tithe. He also discontinued the wakers and the knockers Up to his days the hammer used to strike in Jerusalem, And in his days there was no need to inquire about doubtfully tithed produce."
+  }
+ ]
+}
