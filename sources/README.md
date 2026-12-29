@@ -47,6 +47,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/rashi-on-daniel-11.json](scripture/rashi-on-daniel-11.json) | Rashi on Daniel 11 | 1:1-62 | Rashi reads vv. 2-20 as the Persian and Greek kings (Alexander at v. 3, the fourfold division at v. 4, “Antiochus the wicked, king of Greece” at v. 17, Mattisyahu at v. 20), and vv. 21 onward as Rome. He cites Sefer Yosippon (“the book of Yosef ben Gurion”). | he: CC0; en: CC-BY |
 | [scripture/verses-cited-in-chapter-1.json](scripture/verses-cited-in-chapter-1.json) | Verses cited in the notes to chapter 1 | 1:1-62 | Every Scripture verse the chapter 1 notes quote or cite, outside Daniel, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-2.json](scripture/verses-cited-in-chapter-2.json) | Verses cited in the notes to chapter 2 | 2:1-73 | Every Scripture verse the chapter 2 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/verses-cited-in-chapter-3.json](scripture/verses-cited-in-chapter-3.json) | Verses cited in the notes to chapter 3 | 3:1-60 | Every Scripture verse the chapter 3 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
@@ -62,6 +63,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [mishnah/pesachim-9-2.json](mishnah/pesachim-9-2.json) | Mishnah Pesachim 9:2 | 2:1 | The “distant journey” that puts off the pesach offering is, for Rabbi Akiva, “from Modiin outward” (מן המודיעים ולחוץ): Modiin as a measure of distance from Jerusalem. | he: Public Domain; en: CC-BY |
 | [mishnah/chagigah-3-5.json](mishnah/chagigah-3-5.json) | Mishnah Chagigah 3:5 | 2:1 | Potters are believed about the purity of earthenware “from Modiin inward” (מן המודיעית ולפנים), but not beyond it. | he: Public Domain; en: CC-BY |
 | [mishnah/sanhedrin-9-6.json](mishnah/sanhedrin-9-6.json) | Mishnah Sanhedrin 9:6 | 2:24-27 | One who cohabits with a gentile woman: “zealots may strike him” (קנאין פוגעין בו), the law of Pinchas and Zimri. | he: Public Domain; en: CC-BY |
+| [mishnah/sotah-8.json](mishnah/sotah-8.json) | Mishnah Sotah 8 | 3:54-58 | The kohen anointed for war and the exemptions of Devarim 20: who built a house, planted a vineyard, betrothed a wife, or is fearful returns home; but in a war of mitzvah all go out, “even a bridegroom from his chamber” (8:7). | he: Public Domain; en: CC-BY |
 | [tosefta/sukkah-4-28.json](tosefta/sukkah-4-28.json) | Tosefta Sukkah 4:28 (ed. Lieberman) | 1:14-17, 21-23 | Miriam of the watch of Bilgah, who apostatized and married an officer of the Greek kings; when the gentiles entered the Heichal she struck the roof of the Altar: “Lukos, lukos!” Also another reason for Bilgah's penalty. | he: CC-BY |
 | [yerushalmi/sukkah-5-8.json](yerushalmi/sukkah-5-8.json) | Yerushalmi Sukkah 5:8 (Guggenheimer's numbering) | 1:14-17, 21-23 | The Yerushalmi's account of Bilgah's watch and Miriam bas Bilgah. | he: CC-BY; en: CC-BY |
 | [bavli/shabbat-21b.json](bavli/shabbat-21b.json) | Bavli Shabbos 21b | 1:23 (the Menorah); 1:53-57; 4:36-57 | מאי חנוכה: the Greeks defiled the oils of the Heichal; the one cruse sealed by the Kohen Gadol; the eight days. | he: CC-BY-SA; en: CC-BY-NC |
@@ -81,6 +83,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [bavli/eruvin-45a.json](bavli/eruvin-45a.json) | Bavli Eruvin 45a | 2:32-44 | Gentiles besieging Jewish towns: for money, one does not take up arms on Shabbos; for lives, or at a town near the border even for straw, one goes out armed and desecrates Shabbos. David at Keilah. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/yoma-85b.json](bavli/yoma-85b.json) | Bavli Yoma 85b | 2:32-44 | Why saving life overrides Shabbos: “desecrate one Shabbos for him, that he may keep many” (R. Shimon ben Menasya), and Shmuel's “live by them (Vayikra 18:5), and not die by them.” | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sanhedrin-82a-82b.json](bavli/sanhedrin-82a-82b.json) | Bavli Sanhedrin 82a-82b | 2:24-27, 56 | Pinchas and Zimri: one who comes to ask whether he may strike is not told to (הבא לימלך אין מורין לו); Zimri's names; the miracles done for Pinchas. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/sotah-44b.json](bavli/sotah-44b.json) | Bavli Sotah 44b | 3:54-58 | The exemptions from war apply to a discretionary war, not to a war of mitzvah; Rabbi Yehudah's “obligatory war”; the “fearful” as one afraid because of his sins. | he: CC-BY-SA; en: CC-BY-NC |
 | [midrash/bereshit-rabbah-2-4.json](midrash/bereshit-rabbah-2-4.json) | Bereishis Rabbah 2:4 | 1:42-52 | “Darkness” (Bereishis 1:2) is the exile of Greece, “which darkened the eyes of Israel with its decrees, saying: Write on the horn of the ox that you have no portion in the God of Israel.” | he: CC-BY-NC; en: CC-BY |
 | [midrash/bereshit-rabbah-44-17.json](midrash/bereshit-rabbah-44-17.json) | Bereishis Rabbah 44:17 | 1:1-13 | The four kingdoms read into Avraham's vision (Bereishis 15:12); Greece among them. | he: CC-BY-NC; en: CC-BY |
 | [midrash/bereshit-rabbah-65-22.json](midrash/bereshit-rabbah-65-22.json) | Bereishis Rabbah 65:22 | 1:44, 51-52; chapter 7 | Yosef Meshisa, who entered the Temple Mount for the enemies and brought out the golden Menorah; and Yakum of Tzeroros, who mocked his uncle Yose ben Yoezer of Tzereda on the way to his execution. The Midrash does not name the enemies; Yose ben Yoezer places the story in the Hasmonean era. | he: CC-BY-NC; en: CC-BY |
@@ -90,6 +93,8 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [megillot/megillat-taanit.json](megillot/megillat-taanit.json) | Megillas Taanis, with the scholion (Warsaw, 1874) | 1:35-36 (23 Iyar); 1:53-57 (3 and 25 Kislev); chapters 4-16 | The Aramaic list of the Second Temple's days of victory, on which fasting and eulogy are forbidden, with its Hebrew scholion. Many entries are Hasmonean; the scholion is much later than the list, and its explanations are not always reliable. | he: Public Domain; en: CC-BY |
 | [megillot/megillat-antiochus.json](megillot/megillat-antiochus.json) | Megillas Antiochus (Aramaic; Hebrew; English) | 1:1-62; chapters 2-6 | A post-Talmudic Aramaic scroll of the Chanukah story, read in some communities on Chanukah. It is legendary and confuses persons and events; use it for how the story was told, not as history. | arc: CC-BY-SA; he: CC-BY-SA; en: CC-BY-SA |
 | [halachah/rambam-chanukah-3.json](halachah/rambam-chanukah-3.json) | Rambam, Hilchos Megillah VaChanukah 3:1-3 | 1:22-62; 4:36-57 | The Rambam's summary: the kings of Greece decreed against Israel, abolished their religion, seized their property and daughters, entered the Heichal, breached it and defiled what was pure; then the Hasmoneans prevailed. | he: CC-BY-SA; en: CC-BY-NC |
+| [halachah/rambam-fasts-1.json](halachah/rambam-fasts-1.json) | Rambam, Hilchos Taaniyos 1:1-4 | 3:46-54 | It is a positive commandment to cry out and sound the trumpets over every trouble that comes upon the community (Bamidbar 10:9); this is a way of repentance. | he: CC-BY-SA; en: CC-BY-NC |
+| [halachah/rambam-kings-5-1.json](halachah/rambam-kings-5-1.json) | Rambam, Hilchos Melachim 5:1 | 3:54-58 | A war of mitzvah: against the seven nations, against Amalek, and “to help Israel against an enemy that has come upon them” (ועזרת ישראל מיד צר שבא עליהם). | he: CC-BY-SA; en: CC-BY-NC |
 | [liturgy/al-hanisim.json](liturgy/al-hanisim.json) | Al HaNissim for Chanukah (Siddur Ashkenaz) | 1:42-52, 60-62 | “When the wicked Greek kingdom rose against Your people Israel, to make them forget Your Torah and to remove them from the statutes of Your will.” | he: Public Domain |
 
 ## Using these sources in the book
@@ -155,6 +160,18 @@ Sefaria numbers 73 verses; Rahlfs and most English Bibles number 70.
 | | | | 34b-35 | 33 | | | |
 | | | | 36-39 | 34-37 | | | |
 | | | | 40-41 | 38 | | | |
+
+## Verse map, I Maccabees 3
+
+Sefaria and Rahlfs both number 60 verses, but divide them differently in places.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-14 | 1-14 | | 26-28 | 27-29 | | 46-54 | 46-54 |
+| 15 | 15-16a | | 29 | 30-31a | | 55 | 55-56 |
+| 16 | 16b | | 30 | 31b | | 56 | 57 |
+| 17-24 | 17-24 | | 31-43 | 32-44 | | 57-58 | 58 |
+| 25 | 25-26 | | 44-45 | 45 | | 59-60 | 59-60 |
 
 ## Not here yet
 

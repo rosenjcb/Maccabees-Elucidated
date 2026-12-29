@@ -1,0 +1,29 @@
+{
+ "title": "Rambam, Hilchos Melachim 5:1",
+ "refs": [
+  "Mishneh Torah, Kings and Wars 5:1"
+ ],
+ "url": "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars_5%3A1",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Wikisource Mishneh Torah",
+   "license": "CC-BY-SA",
+   "source": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007",
+   "license": "CC-BY-NC",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001020101/NLI",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishneh Torah, Kings and Wars 5:1",
+   "he": "אין המלך נלחם תחלה אלא מלחמת מצוה ואי זו היא מלחמת מצוה זו מלחמת שבעה עממים ומלחמת עמלק ועזרת ישראל מיד צר שבא עליהם ואחר כך נלחם במלחמת הרשות והיא המלחמה שנלחם עם שאר העמים כדי להרחיב גבול ישראל ולהרבות בגדולתו ושמעו.",
+   "en": "A king should not wage other wars before a milchemet mitzvah. What is considered as milchemet mitzvah? The war against the seven nations who occupied Eretz Yisrael, the war against Amalek, and a war fought to assist Israel from an enemy which attacks them.\nAfterwards, he may wage a milchemet hareshut, i.e. a war fought with other nations in order to expand the borders of Israel or magnify its greatness and reputation."
+  }
+ ]
+}

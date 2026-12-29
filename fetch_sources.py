@@ -150,6 +150,18 @@ CATALOGUE = [
          bears_on="2:1-73",
          about="Every Scripture verse the chapter 2 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-3", versions=TANAKH,
+         title="Verses cited in the notes to chapter 3",
+         refs=["Genesis 49:9", "Micah 5:7", "Psalms 104:21", "Job 38:3", "Proverbs 10:7", "Numbers 25:4",
+               "Deuteronomy 28:33", "I Samuel 21:10", "Leviticus 26:25", "Exodus 14:4", "Exodus 14:17-18",
+               "Joshua 10:10-11", "Numbers 11:23", "I Samuel 14:6", "Proverbs 21:31", "Psalms 33:16-17",
+               "Psalms 83:5", "Ezekiel 22:30", "Psalms 106:23", "I Samuel 7:5-12", "Numbers 6:13-20",
+               "Psalms 132:9", "Psalms 132:16-18", "Numbers 10:9", "Exodus 18:21", "Deuteronomy 20:1-9",
+               "Esther 8:6", "II Samuel 10:12", "Ezekiel 26:13", "I Samuel 17:45-47", "Deuteronomy 25:19",
+               "I Samuel 4:21-22", "Deuteronomy 12:5-6", "Deuteronomy 26:2"],
+         bears_on="3:1-60",
+         about="Every Scripture verse the chapter 3 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11"],
          versions={"he": ("hebrew", [])},
@@ -212,6 +224,12 @@ CATALOGUE = [
          title="Mishnah Sanhedrin 9:6", bears_on="2:24-27",
          about="One who cohabits with a gentile woman: “zealots may strike him” (קנאין פוגעין בו), the law "
                "of Pinchas and Zimri."),
+
+    dict(path="mishnah/sotah-8", refs=["Mishnah Sotah 8"], versions=MISHNAH, title="Mishnah Sotah 8",
+         bears_on="3:54-58",
+         about="The kohen anointed for war and the exemptions of Devarim 20: who built a house, planted a "
+               "vineyard, betrothed a wife, or is fearful returns home; but in a war of mitzvah all go out, "
+               "“even a bridegroom from his chamber” (8:7)."),
 
     # --- Tosefta and Yerushalmi -----------------------------------------------------------------------
     dict(path="tosefta/sukkah-4-28", refs=["Tosefta Sukkah (Lieberman) 4:28"],
@@ -298,6 +316,11 @@ CATALOGUE = [
          about="Pinchas and Zimri: one who comes to ask whether he may strike is not told to (הבא לימלך "
                "אין מורין לו); Zimri's names; the miracles done for Pinchas."),
 
+    dict(path="bavli/sotah-44b", refs=["Sotah 44b"], versions=TALMUD, title="Bavli Sotah 44b",
+         bears_on="3:54-58",
+         about="The exemptions from war apply to a discretionary war, not to a war of mitzvah; Rabbi Yehudah's "
+               "“obligatory war”; the “fearful” as one afraid because of his sins."),
+
     # --- Midrash and chronology -----------------------------------------------------------------------
     dict(path="midrash/bereshit-rabbah-2-4", refs=["Bereshit Rabbah 2:4"],
          versions={"he": ("hebrew", ["Midrash Rabbah -- TE"]), "en": ("english", ["The Sefaria Midrash Rabbah, 2022"])},
@@ -356,6 +379,18 @@ CATALOGUE = [
          about="The Rambam's summary: the kings of Greece decreed against Israel, abolished their religion, "
                "seized their property and daughters, entered the Heichal, breached it and defiled what was "
                "pure; then the Hasmoneans prevailed."),
+    dict(path="halachah/rambam-fasts-1", refs=["Mishneh Torah, Fasts 1:1-4"],
+         versions={"he": ("hebrew", ["Wikisource Mishneh Torah", "Torat Emet 363"]),
+                   "en": ("english", ["Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007"])},
+         title="Rambam, Hilchos Taaniyos 1:1-4", bears_on="3:46-54",
+         about="It is a positive commandment to cry out and sound the trumpets over every trouble that comes "
+               "upon the community (Bamidbar 10:9); this is a way of repentance."),
+    dict(path="halachah/rambam-kings-5-1", refs=["Mishneh Torah, Kings and Wars 5:1"],
+         versions={"he": ("hebrew", ["Wikisource Mishneh Torah", "Torat Emet 363"]),
+                   "en": ("english", ["Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007"])},
+         title="Rambam, Hilchos Melachim 5:1", bears_on="3:54-58",
+         about="A war of mitzvah: against the seven nations, against Amalek, and “to help Israel against an "
+               "enemy that has come upon them” (ועזרת ישראל מיד צר שבא עליהם)."),
     dict(path="liturgy/al-hanisim",
          refs=["Siddur Ashkenaz, Shabbat, Minchah, Amidah, Thanksgiving, Al Hanisim for Chanukkah"],
          versions={"he": ("hebrew", ["Daat Siddur Ashkenaz"])},
@@ -633,6 +668,18 @@ Sefaria numbers 73 verses; Rahlfs and most English Bibles number 70.
 | | | | 34b-35 | 33 | | | |
 | | | | 36-39 | 34-37 | | | |
 | | | | 40-41 | 38 | | | |
+
+## Verse map, I Maccabees 3
+
+Sefaria and Rahlfs both number 60 verses, but divide them differently in places.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-14 | 1-14 | | 26-28 | 27-29 | | 46-54 | 46-54 |
+| 15 | 15-16a | | 29 | 30-31a | | 55 | 55-56 |
+| 16 | 16b | | 30 | 31b | | 56 | 57 |
+| 17-24 | 17-24 | | 31-43 | 32-44 | | 57-58 | 58 |
+| 25 | 25-26 | | 44-45 | 45 | | 59-60 | 59-60 |
 
 ## Not here yet
 
