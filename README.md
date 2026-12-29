@@ -37,15 +37,42 @@ python render.py                  # build/index.html -> the PDF, plus build/page
 expected line: a single "And" in verse 10 isn't used. `render.py` prints the page count, any
 page whose content overflows, and the blank space left above the footnotes on each page.
 
+## LaTeX prototype
+
+[`latex/`](latex/) typesets the same content with LuaLaTeX instead of Chrome. The result is
+[`latex/prototype.pdf`](latex/prototype.pdf) (11 pages). TeX breaks the lines of each paragraph
+together and hyphenates the English, so the spacing is more even and the pages are fuller: no
+page except the last leaves more than 28pt unused above the footnotes. It has no title page yet.
+
+You need a TeX distribution with LuaLaTeX. On Windows:
+
+```sh
+winget install --id MiKTeX.MiKTeX --scope user
+initexmf --set-config-value=[MPM]AutoInstall=1   # fetch missing LaTeX packages without asking
+cd latex
+python make_pdf.py   # fonts (first run), content -> build/units.lua -> lualatex -> prototype.pdf -> previews
+```
+
+`make_pdf.py` prints the unused height on each page, and any overfull line. The page previews go
+to `latex/build/pages/`.
+
 ## Files
 
 | File | What it does |
 |------|--------------|
-| `build.py` | Holds the content (phrase alignment, notes, section introductions, diagrams), checks it against the source texts, and writes `build/index.html`. The pagination code runs inside that page. |
+| `content.py` | The content: sections, phrase alignment, notes, section introductions, diagrams. |
+| `texts.py` | Loads and normalizes the Sefaria texts, numbers the footnotes, and checks the alignment against the texts. |
+| `build.py` | Writes `build/index.html` from the content. The pagination code runs inside that page. |
 | `render.py` | Opens the page in Chrome with print styles, waits for pagination to finish, and saves the PDF and page previews. |
 | `fetch_texts.py` | Downloads the two texts from Sefaria's public export. |
+| `latex/make_pdf.py` | Builds the LaTeX prototype from start to finish. |
+| `latex/make_tex.py` | Converts the content to LaTeX strings in `latex/build/units.lua`. |
+| `latex/prototype.tex` | Fonts, sizes, running heads and the page blocks (Hebrew, elucidation, footnotes). |
+| `latex/paginate.lua` | Fills the pages, the same way the browser version does. |
+| `latex/fetch_fonts.py` | Downloads Frank Ruhl Libre and STIX Two Text from Google Fonts into `latex/fonts/`. |
+| `latex/preview.py` | Renders a PDF's pages to PNG with pdf.js in Chrome. |
 | `data/` | The Sefaria text files (the whole book in each language). |
-| `build/` | Generated output, not committed. |
+| `build/`, `latex/build/`, `latex/fonts/` | Generated or downloaded, not committed. |
 
 ## Sources and licenses
 

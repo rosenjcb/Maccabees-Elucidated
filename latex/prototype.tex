@@ -1,0 +1,88 @@
+% LuaLaTeX prototype of the elucidated I Maccabees 1 layout.
+% Build (from this folder): python make_pdf.py  (make_tex.py, then lualatex, then page previews)
+% The pages are assembled by paginate.lua; this file sets up fonts, sizes and the building blocks.
+\documentclass[twoside]{article}
+\usepackage[paperwidth=6.5in,paperheight=9.75in,top=0.5in,bottom=0.6in,inner=0.8in,outer=0.62in,
+  includehead,headheight=14pt,headsep=10pt]{geometry}
+\usepackage[english,bidi=basic]{babel}
+\babelprovide[import]{hebrew}
+\babelfont{rm}[Path=fonts/,Extension=.ttf,UprightFont=*-400,BoldFont=*-700,
+  ItalicFont=*-400italic,BoldItalicFont=*-700italic]{STIXTwoText}
+\babelfont[hebrew]{rm}[Path=fonts/,Extension=.ttf,UprightFont=*-500,BoldFont=*-700,
+  Renderer=HarfBuzz]{FrankRuhlLibre}
+\newfontfamily\hebsemi{FrankRuhlLibre-600}[Path=fonts/,Extension=.ttf,Script=Hebrew,
+  Renderer=HarfBuzz,Scale=1.08]
+\newfontfamily\hebxbold{FrankRuhlLibre-800}[Path=fonts/,Extension=.ttf,Script=Hebrew,Renderer=HarfBuzz]
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+
+% ---- running heads: page number + ornament + book title on the outer edge, chapter on the inner
+\newcommand\orn{\raisebox{1.2pt}{\rotatebox{45}{\rule{3.6pt}{3.6pt}}}}
+\newcommand\booktitle{\foreignlanguage{hebrew}{\bfseries ספר מקבים א}}
+\newcommand\chaptitle{\foreignlanguage{hebrew}{פרק ראשון}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand\headrulewidth{0pt}
+\fancyhead[LE]{\textbf{\thepage}\enspace\orn\enspace\booktitle}
+\fancyhead[RE]{\chaptitle}
+\fancyhead[LO]{\chaptitle}
+\fancyhead[RO]{\booktitle\enspace\orn\enspace\textbf{\thepage}}
+
+% ---- inline pieces
+\newcommand\heb[1]{\foreignlanguage{hebrew}{#1}}
+\newcommand\hp[1]{\foreignlanguage{hebrew}{\hebsemi #1}}      % Hebrew phrase in the elucidation
+\newcommand\vn[1]{\textsuperscript{\textbf{#1}}}               % verse number in the elucidation
+\newcommand\fnref[1]{\textsuperscript{[#1]}}                    % footnote mark in the elucidation
+\makeatletter % these TTFs have no small caps: fake them with capitals at 80% of the current size
+\newcommand\fakesc[1]{{\fontsize{\fpeval{0.8*\f@size}}{0}\selectfont #1}}
+\makeatother
+\newcommand\Hashem{H\fakesc{ASHEM}}
+\newcommand\hv[1]{\raisebox{4pt}{\fontsize{8.5}{8.5}\selectfont #1}\,} % verse letter, Hebrew text
+\newcommand\hsup[1]{\textsuperscript{#1}}                       % footnote mark, Hebrew text
+\newcommand\open[1]{{\hebxbold\fontsize{20}{20}\selectfont #1}} % first word of a section
+
+% ---- page blocks (paginate.lua puts these into one box per page)
+\newbox\trialbox \newbox\pagebox
+\newbox\fnall \newbox\fncolA \newbox\fncolB \newdimen\fnh \newdimen\fncolw
+\newcommand\pagesetup{\parskip=0pt\relax\hsize=\textwidth\relax\linewidth=\textwidth}
+\newcommand\opener{%
+  \vbox{\centering
+    \rule{0.55\textwidth}{1.6pt}\par\vskip-1.6pt\rule{0.55\textwidth}{0pt}\par
+    \vskip6pt{\foreignlanguage{hebrew}{\fontsize{27}{30}\selectfont\bfseries פרק ראשון}}\par
+    \vskip2pt{\fontsize{10.5}{12}\selectfont\addfontfeatures{LetterSpace=6}C\fakesc{HAPTER} O\fakesc{NE}}\par
+    \vskip5pt\rule{0.55\textwidth}{.5pt}\par}\vskip10pt}
+\newcommand\hebblock[1]{%
+  \begin{otherlanguage}{hebrew}\fontsize{15}{22.5}\selectfont
+    \parindent=0pt\parskip=2pt\tolerance=4000\emergencystretch=2em\noindent #1\par
+  \end{otherlanguage}%
+  \vskip6pt\hrule height .9pt\vskip7pt}
+\newcommand\elublock[1]{{\fontsize{10.2}{14.3}\selectfont\parindent=1.5em\emergencystretch=1em #1\par}}
+\newcommand\elintro[1]{\par\vskip3pt\indent #1\par\vskip4pt}
+\newcommand\colophon[1]{\par\vskip14pt\hrule height .5pt\vskip5pt
+  {\fontsize{8.3}{11}\selectfont\noindent #1\par}}
+\newcommand\fnitem[2]{\par\indent\textbf{#1.}\ #2\par\vskip2.5pt}
+\newcommand\fnfig[3]{\par\vskip3pt\noindent
+  \fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\centering
+    {\fontsize{7.4}{9}\selectfont\bfseries #1}\par\vskip3pt #2\par
+    \ifx&#3&\else\vskip2pt{\fontsize{7.2}{8.6}\selectfont\itshape #3}\par\fi}}\par\vskip4pt}
+% Footnotes: typeset in one column, then split into two columns of (nearly) equal height.
+\newcommand\fnblock[1]{%
+  \fncolw=\dimexpr(\textwidth-0.24in)/2\relax
+  \setbox\fnall=\vbox{\hsize=\fncolw\linewidth=\fncolw\parskip=0pt\parindent=1em
+    \fontsize{8.3}{11}\selectfont\tolerance=1000\emergencystretch=3em #1}%
+  \fnh=\dimexpr(\ht\fnall+\dp\fnall)/2\relax
+  {\vbadness=10000 \splittopskip=8pt \splitmaxdepth=3pt
+   \loop
+     \setbox\fncolB=\copy\fnall
+     \setbox\fncolA=\vsplit\fncolB to \fnh
+     \ifdim\dimexpr\ht\fncolB+\dp\fncolB>\fnh \advance\fnh by 1pt \repeat
+   \global\setbox\fncolA=\box\fncolA \global\setbox\fncolB=\box\fncolB}%
+  \vskip8pt\hrule height .6pt\vskip5pt
+  \hbox to\textwidth{\vtop to\fnh{\unvbox\fncolA\vss}\hfil\vtop to\fnh{\unvbox\fncolB\vss}}}
+
+\begin{document}
+\directlua{dofile("paginate.lua")}
+\end{document}
