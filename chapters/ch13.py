@@ -94,10 +94,11 @@ A = {
     18: [("ויהי אחרי שלחו את הילדים ואת מאת הכיכר", "«So he sent them the children and the hundred talents:»"),
          ("ויחל טריפון את דברו", "«howbeit Tryphon dissembled»{fn:yachel}"),
          ("ולא שלח את יונתן.", "«neither would he let Jonathan go.»")],
-    19: [("ויסע הלוך וקרב אל ארץ יהודה לשחתה,", "«And after this came Tryphon to invade the land, and destroy it,»"),
+    19: [("ויסע הלוך וקרב אל ארץ יהודה לשחתה,", "«And after this came ‹Tryphon› to invade the land, and "
+                                                "destroy it,»"),
          ("ויתהלך מנגד לארץ דרך אדר,", "«going round about by the way that leadeth unto Adora:»{fn:adora}"),
          ("ושמעון הלך למולו אל כל מקום אשר פנה שם.",
-          "«but Simon and his host marched against him in every place, wheresoever he went.»")],
+          "«but Simon ‹and his host› marched against him in every place, wheresoever he went.»")],
     20: [("ואנשי המצודה שלחו אל טריפון לאמור.", "«Now they that were in the tower sent messengers unto Tryphon,»")],
     21: [("מהר ובא בסתר דרך המדבר אלינו",
           "«to the end that he should hasten his coming unto them by the wilderness,» [lit., Hurry, and come to "
@@ -108,10 +109,11 @@ A = {
          ("ויעצרו מלכת כי ירד בלילה ההוא שלג רב מן השמים.",
           "«but there fell a very great snow, by reason whereof he came not.»{fn:snow}")],
     23: [("ויפן משם וישם את פניו גלעדה.", "«So he departed, and came into the country of Galaad.»")],
-    24: [("ויהי בבואו לפני בית שאן,", "«And when he came near to Bascama» [lit., Beis Shean,]{fn:baskama}"),
+    24: [("ויהי בבואו לפני בית שאן,", "«And when he came near to» [Beis Shean] (‹Bascama›),{fn:baskama}"),
          ("ויהרוג את יונתן ויקבר שם,", "«he slew Jonathan, who was buried there.»"),
-         ("ואחרי כן שב אל ארצו.", "«Afterward Tryphon returned and went into his own land.»")],
-    25: [("וישלח שמעון לקחת את עצמות אחיו,", "«Then sent Simon, and took the bones of Jonathan his brother,»{fn:atzamos}"),
+         ("ואחרי כן שב אל ארצו.", "«Afterward ‹Tryphon› returned and went into his own land.»")],
+    25: [("וישלח שמעון לקחת את עצמות אחיו,", "«Then sent Simon, and took the bones of ‹Jonathan› his "
+                                             "brother,»{fn:atzamos}"),
          ("ויקבור אותם אל קבורת אבותיו במודעית.", "«and buried them in Modin, the city of his fathers.»")],
     26: [("ויספדו לו כל בית ישראל,", "«And all Israel made great lamentation for him,»{fn:hesped}"),
          ("ויבכו אותו ימים רבים.", "«and bewailed him many days.»")],
@@ -132,7 +134,7 @@ A = {
     30: [("וטריפון ארב במרמה לנפש אנטיוכוס הנער", "«Now Tryphon dealt deceitfully with the young king Antiochus,»"),
          ("ויהי בהיותם בדרך ויקם עליו וימיתהו.",
           "«and slew him.» [lit., when they were on the way, he rose up against him and killed him.]{fn:kayin}")],
-    31: [("וישם את כתר אסיא בראשו,", "«And he reigned in his stead, and crowned himself king of Asia,»"),
+    31: [("וישם את כתר אסיא בראשו,", "«‹And he reigned in his stead,› and crowned himself king of Asia,»"),
          ("וירוצץ את העם במאוד מאוד.", "«and brought a great calamity upon the land.»")],
     32: [("ושמעון החזיק את מבצרי ארץ יהודה,", "«Then Simon built up the strong holds in Judea,»"),
          ("ויסובב אותם חומות בצורות ומגדלים גבוהים דלתיים ובריח,",
@@ -140,9 +142,10 @@ A = {
          ("וימלא את מסכנותיהם בר ואוכל.", "«and laid up victuals therein.»")],
     33: [("ויבחר שמעון אנשים,", "«Moreover Simon chose men,»"),
          ("וישלח אותם אל דימיטריוס ויבקש ממנו להסיר את המשאות מעל הארץ,",
-          "«and sent to king Demetrius, to the end he should give the land an immunity,»"),
+          "«and sent to ‹king› Demetrius, to the end he should give the land an immunity,»"),
          ("כי כל מעשי טריפון רק שוד וחמס.", "«because all that Tryphon did was to spoil.»")],
-    34: [("ויען דימיטריוס ויכתוב לו כדברים האלה.", "«Unto whom king Demetrius answered and wrote after this manner:»")],
+    34: [("ויען דימיטריוס ויכתוב לו כדברים האלה.", "«Unto whom ‹king› Demetrius answered and wrote after this "
+                                                   "manner:»")],
     35: [("המלך דימיטריוס לשמעון הכהן הגדול ואוהב המלך,", "«King Demetrius unto Simon the high priest, and friend of kings,»"),
          ("ולזקני העם, ולכל בית יהודה שלום.", "«as also unto the elders and nation of the Jews, sendeth greeting:»")],
     36: [("הנה לקחתי את עטרת הזהב ואת אדרת הארגמן אשר שלחתם אלי,",
@@ -169,7 +172,7 @@ A = {
          ("בשנה הראשונה לשמעון הכהן הגדול שר ונשיא ליהודים.",
           "«In the first year of Simon the high priest, the governor and leader of the Jews.»{fn:shetaros}")],
     43: [("ויהי בימים ההם וייחן שמעון על גזר ויקף את העיר,",
-          "«In those days Simon camped against Gaza and besieged it round about;»{fn:gezer}"),
+          "«In those days Simon camped against» [Gezer] (‹Gaza›) «and besieged it round about;»{fn:gezer}"),
          ("ואחרי הגישו כלי מפץ לקראתה", "«he made also an engine of war, and set it by the city,»"),
          ("וילכוד המגדל.", "«and battered a certain tower, and took it.»")],
     44: [("ויהי כי ירדו אנשי המגדל אל תוך העיר,", "«And they that were in the engine leaped into the city;»"),
@@ -203,7 +206,8 @@ A = {
           "«And entered into it the three and twentieth day of the second month in the hundred seventy and first "
           "year,»{fn:iyar}"),
          ("ויבואו אל המצודה בזמירות ובכפות תמרים", "«with thanksgiving, and branches of palm trees,»{fn:lulav}"),
-         ("בכינורות ובעוגבים ובנבלים,", "«and with harps, and cymbals, and with viols, and hymns, and songs:»"),
+         ("בכינורות ובעוגבים ובנבלים,", "«and with harps, and cymbals, and with viols, ‹and hymns, and "
+                                        "songs:›»"),
          ("ויהללו את ה׳ אשר פדם מיד הצר הצורר אותם.",
           "«because there was destroyed a great enemy out of Israel.» [lit., and they praised %H%, Who redeemed "
           "them from the hand of the oppressor.]")],
@@ -212,7 +216,8 @@ A = {
     55: [("ויקם חומות על הר הבית אשר על יד המצודה,",
           "«Moreover the hill of the temple that was by the tower he made stronger than it was,»{fn:raze}"),
          ("וישב שם הוא וכל האנשים אשר אתו.", "«and there he dwelt himself with his company.»")],
-    56: [("וירא את יוחנן בנו כי איש חיל הוא,", "«And when Simon saw that John his son was a valiant man,»{fn:yochanan}"),
+    56: [("וירא את יוחנן בנו כי איש חיל הוא,", "«And when ‹Simon› saw that John his son was a valiant "
+                                               "man,»{fn:yochanan}"),
          ("ויפקד אותו לפקיד על כל אנשי הצבא", "«he made him captain of all the hosts;»"),
          ("וישב בגזר.", "«and he dwelt in Gazera.»")],
 }

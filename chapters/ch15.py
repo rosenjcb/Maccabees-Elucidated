@@ -27,8 +27,8 @@ A = {
         ("שלח ספרים מאיי הים", "«sent letters from the isles of the sea»"),
         ("אל שמעון הכהן נשיא ישראל", "«unto Simon the priest and prince of the Jews,»{fn:prince}"),
         ("ואל כל העם לאמור.", "«and to all the people;»")],
-    2: [("המלך אנטיוכוס", "«The contents whereof were these: King Antiochus»"),
-        ("לשמעון הכהן הגדול", "«to Simon the high priest and prince of his nation,»"),
+    2: [("המלך אנטיוכוס", "«‹The contents whereof were these:› King Antiochus»"),
+        ("לשמעון הכהן הגדול", "«to Simon the high priest ‹and prince of his nation,›»"),
         ("ולעם יהודה שלום.", "«and to the people of the Jews, greeting:»")],
     3: [("הנה יצאו אנשים בני בלייעל", "«Forasmuch as certain pestilent men»{fn:beliyaal}"),
         ("ויאחזו באחוזת אבותי,", "«have usurped the kingdom of our fathers,»"),
@@ -36,7 +36,7 @@ A = {
         ("ולהשיבה אל מכונה הראשון.", "«that I may restore it to the old estate,»")],
     4: [("לכן אספתי לי חיל,", "«and to that end have gathered a multitude of foreign soldiers together,»"),
         ("והכינותי אניות לצאת למלחמה לקראתם,",
-         "«and prepared ships of war; My meaning also being to go through the country,»"),
+         "«and prepared ships of war; ‹My meaning also being to go through the country,›»"),
         ("ולהינקם בפשעים אשר שמו שמות בארצי", "«that I may be avenged of them that have destroyed it,»{fn:shamos}"),
         ("וישחיתו ערים רבות בקרבה.", "«and made many cities in the kingdom desolate:»")],
     5: [("ועתה הנה הניחותי לך כל אשר הניחו המלכים לפני,",
@@ -60,7 +60,7 @@ A = {
         ("וישוב אנטיוכוס אל ארץ אבותיו,", "«went Antiochus into the land of his fathers:»"),
         ("וכל אנשי המלחמה הלכו אחריו,", "«at which time all the forces came together unto him,»"),
         ("ולא נותרו עם טריפון בלתי מתי מספר.", "«so that few were left with Tryphon.»{fn:desert}")],
-    10: [("וירדוף אנטיוכוס אחריו,", "«Wherefore being pursued by king Antiochus,»"),
+    10: [("וירדוף אנטיוכוס אחריו,", "«Wherefore being pursued by ‹king› Antiochus,»"),
          ("וינס טריפון אל דואר אשר על שפת הים,", "«he fled unto Dora, which lieth by the sea side:»{fn:dor}"),
          ("כי ראה כי כלתה אליו הרעה", "«For he saw that troubles came upon him all at once,»{fn:kalsa}"),
          ("וכל גדודיו סרו מעליו.", "«and that his forces had forsaken him.»")],
@@ -69,7 +69,7 @@ A = {
          ("וסוסים שמונת אלפים.", "«and eight thousand horsemen.»")],
     12: [("ויקף בחילו את העיר", "«And when he had compassed the city round about,»"),
          ("ואת האניות הקריב מפאת הים,",
-          "«and joined ships close to the town on the sea side, he vexed the city by land and by sea,»"),
+          "«and joined ships close to the town on the sea side, ‹he vexed the city by land and by sea,›»"),
          ("ותהי העיר מסוגרת אין יוצא ואין בא.", "«neither suffered he any to go out or in.»{fn:yericho}")],
     13: [("ויהי בעת ההיא", "«In the mean season»"),
          ("וישב נומיניוס ואשר הלכו אתו מרומא", "«came Numenius and his company from Rome,»{fn:numenius}"),
@@ -77,11 +77,10 @@ A = {
           "«having letters to the kings and countries; wherein were written these things:»")],
     14: [("לוקיאש זקן אנשי רומא,", "«Lucius, consul of the Romans»{fn:lucius}"),
          ("למלך תלמי שלום.", "«unto king Ptolemee, greeting:»")],
-    15: [("שמעון ראש הכוהנים ועם היהודים", "[Shimon, chief of the Kohanim, and the people of the Jews,]"),
+    15: [("שמעון ראש הכוהנים ועם היהודים", "«from Simon the high priest, and from the people of the Jews:»"),
          ("בעלי בריתנו,", "«our friends and confederates,»{fn:baalei}"),
          ("שלחו מלאכים אלינו",
-          "«The Jews’ ambassadors,» «being sent from Simon the high priest, and from the people of the Jews:» "
-          "«came unto us»"),
+          "«The Jews’ ambassadors,» «being sent» «came unto us»"),
          ("לחדש את ברית שלומם אתנו,", "«to renew the old friendship and league,»"),
          ("ויגישו לנו מנחה מגן זהב אחד", "«And they brought a shield of gold» [as a gift,]"),
          ("אלף שקל משקלו.", "«of a thousand pound.»")],
@@ -107,14 +106,14 @@ A = {
     22: [("ולאנשי זידוש הרדון קורתינא גנידוס קיפרי וקירני.",
           "«and Side, and Aradus, and Gortyna, and Cnidus, and Cyprus, and Cyrene.»")],
     23: [("ואת משנה הספרים האלה שלח לשמעון ראש הכוהנים.", "«And the copy hereof they wrote to Simon the high priest.»")],
-    24: [("ואנטיוכוס חנה על דאר,", "«So Antiochus the king camped against Dora»"),
+    24: [("ואנטיוכוס חנה על דאר,", "«So Antiochus ‹the king› camped against Dora»"),
          ("ויערוך ביום השני כלי תותח ומפץ לקראתה", "«the second day,» «and making engines,»"),
          ("וירעש אותה בלי חשך", "«assaulting it continually,»"),
-         ("לבלתי תת יוצא ובא,", "«by which means he shut up Tryphon, that he could neither go out nor in.»"),
-         ("וטריפון סגור בתוכה.", "[and Tryphon was shut up within it.]")],
+         ("לבלתי תת יוצא ובא,", "«that he could neither go out nor in»;"),
+         ("וטריפון סגור בתוכה.", "«by which means he shut up Tryphon».")],
     25: [("ושמעון שלח לאנטיוכוס אלפים איש בחור לעזרו,",
-          "«At that time Simon sent him two thousand chosen men to aid him;»"),
-         ("וגם כסף וזהב לרוב.", "«silver also, and gold, and much armour.»")],
+          "«‹At that time› Simon sent him two thousand chosen men to aid him;»"),
+         ("וגם כסף וזהב לרוב.", "«silver also, and gold, ‹and much armour.›»")],
     26: [("ולא שעה אליהם אנטיוכוס,", "«Nevertheless he would not receive them,»"),
          ("ולא זכר את בריתו אתו,", "«but brake all the covenants which he had made with him afore,»{fn:shaah}"),
          ("ויפן ממנו.", "«and became strange unto him.»{fn:josephus}")],
@@ -143,12 +142,13 @@ A = {
          ("ויגד לשמעון את אשר ציוהו המלך.", "«and told him the king’s message.»")],
     34: [("ויען שמעון ויאמר:", "«Then answered Simon, and said unto him,»"),
          ("הארץ אשר שבנו לרשתה",
-          "«We have neither taken other men’s land, nor holden that which appertaineth to others,»"),
+          "[The land that we have returned to possess] ‹We have neither taken other men’s land, nor holden "
+          "that which appertaineth to others,›"),
          ("אחוזת אבותינו היא,", "«but the inheritance of our fathers,»{fn:yiftach}"),
          ("ואין לאיש זר חלק ונחלה בתוכה.",
           "[and no stranger has portion or inheritance in it.]{fn:canaan}")],
     35: [("כי אויבינו שדדו נחלתנו ויאחזו בה באון ובעוול,",
-          "«which our enemies had wrongfully in possession a certain time.»"),
+          "«which our enemies had wrongfully in possession ‹a certain time.›»"),
          ("ועתה כי הצליח ה׳ את דרכנו",
           "«Wherefore we, having opportunity,» [lit., now that %H% has prospered our way,]"),
          ("לקחנו את נחלת אבותינו וישבנו בה.", "«hold the inheritance of our fathers.»")],
@@ -164,8 +164,8 @@ A = {
          ("ויקצוף המלך מאוד וחמתו בערה בו.", "«whereupon the king was exceeding wroth.»{fn:esther}")],
     39: [("וטריפון ירד באוניה", "«In the mean time fled Tryphon by ship»"),
          ("וימלט דרך הים לארתושה.", "«unto Orthosias.»{fn:tryphon}")],
-    40: [("וישם המלך את קנדיביוש לפקיד על כל חבל הים", "«Then the king made Cendebeus captain of the sea coast,»{fn:cendebeus}"),
-         ("ויתן על ידו חיל גדול רגלי ופרשים.", "«and gave him an host of footmen and horsemen,»")],
+    40: [("וישם המלך את קנדיביוש לפקיד על כל חבל הים", "«Then the king made Cendebeus captain of the sea coast,»"),
+         ("ויתן על ידו חיל גדול רגלי ופרשים.", "«and gave him an host of footmen and horsemen,»{fn:cendebeus}")],
     41: [("ויפקידהו לחנות את צבאו על גבולי ארץ יהודה,", "«And commanded him to remove his host toward Judea;»"),
          ("ולבנות את קדרון ולחזק את שעריה,", "«also he commanded him to build up Cedron, and to fortify the gates,»"),
          ("ולצאת למלחמה לקראת העם.", "«and to war against the people;»"),
@@ -222,7 +222,7 @@ FN = {
                 "sent to Antiochus great sums of money and provisions for those that besieged Dora”; only "
                 "afterward did the king forget “the kind assistance that Simon had afforded him in his "
                 "necessity” (<i>Antiquities</i> 13.7.2–3).",
-    "nachalasi": "The king’s charges are in Scripture’s words: God’s against Israel, "
+    "nachalasi": "The king’s charges echo Scripture: God’s against Israel, "
                  f"{he('ונחלתי שמתם לתועבה')} (<i>Yirmiyahu</i> 2:7), and Dasan and Aviram’s against Moshe, "
                  f"{he('כי תשתרר עלינו גם השתרר')} (<i>Bamidbar</i> 16:13).",
     "temaanu": f"Yeshayahu’s warning, {he('ואם תמאנו ומריתם חרב תאכלו')} (<i>Yeshayahu</i> 1:20), and Edom’s "
@@ -231,7 +231,7 @@ FN = {
              f"court, {he('ולא היה בה עוד רוח')} (<i>I Melachim</i> 10:5).",
     "yiftach": "Like Yiftach’s answer to the king of Ammon: "
                f"{he('לא לקח ישראל את ארץ מואב ואת ארץ בני עמון')} (<i>Shoftim</i> 11:15). Rashi opens his "
-               f"commentary on the Torah with this claim: if the nations say to Israel, "
+               f"Torah commentary with this claim: if the nations say to Israel, "
                f"{he('לסטים אתם')}, “You are robbers,” for taking the land of the seven nations, Israel answers "
                "that the whole earth is God’s, to give to whom He sees fit (Rashi on <i>Bereishis</i> 1:1).",
     "canaan": "The Talmud tells that the people of Africa claimed before Alexander of Macedon, "

@@ -11,8 +11,7 @@ INTROS = [
     "which is made a festival for every year.]",
     "[Alcimus and the renegades accuse Yehudah; Bacchides is sent, with Alcimus as Kohen Gadol.]",
     "[The Chasidim trust Alcimus, and sixty of them are killed in one day.]",
-    "[Alcimus goes to the king again. Nicanor comes, tries to take Yehudah by deceit, and is beaten at Kfar "
-    "Shalom.]",
+    "[Alcimus goes to the king again; Nicanor’s deceit, and his defeat at Kfar Shalom.]",
     "[Nicanor threatens the Temple, and the Kohanim pray.]",
     "[Yehudah’s prayer, and Nicanor’s defeat at Adasa on the thirteenth of Adar.]",
 ]
@@ -66,7 +65,7 @@ A = {
     14: [("וידבר אליקים להם לשלום", "«So he spake unto them, peaceably,»"),
          ("וישבע לאמור,", "«and sware unto them, saying,»"),
          ("חי ה׳ אם אשקר לכם לעשות עמכם כל רע.",
-          "[As %H% lives,] «we will procure the harm neither of you nor your friends.»")],
+          "[As %H% lives,] «we will procure the harm neither of you ‹nor your friends.›»")],
     15: [("ויהי כי האמינו לשבועתו,", "«Whereupon they believed him:»"),
          ("ויאחז ששים איש מהם", "«howbeit he took of them threescore men,»{fn:sixty}"),
          ("וישחטם ביום אחד.", "«and slew them in one day,»")],
@@ -80,13 +79,13 @@ A = {
          ("כי הפרו את הברית ואת השבועה אשר נשבעו לנו.",
           "«for they have broken the covenant and oath that they made.»")],
     18: [("ויפן בכחידס מירושלים", "«After this, removed Bacchides from Jerusalem,»"),
-         ("ויחן על בית סוכו", "«and pitched his tents in Bezeth,»"),
+         ("ויחן על בית סוכו", "«and pitched his tents in» [Beis Socho] (‹Bezeth›),"),
          ("וישלח בכל הארץ מסביב לאחוז את האנשים אשר נמלטו מידו",
-          "«where he sent and took many of the men that had forsaken him, and certain of the people also,»"),
+          "«where he sent and took many of the men that had forsaken him, ‹and certain of the people also,›»"),
          ("וישחטם וישליכם אל הפחת.", "«and when he had slain them, he cast them into the great pit.»{fn:pit}")],
     19: [("ואחרי כן הפקיד את אליקים על הארץ", "«Then committed he the country to Alcimus,»"),
          ("ויעזוב אנשים אתו לעזור לו", "«and left with him a power to aid him:»"),
-         ("וישב אל המלך.", "«so Bacchides went to the king.»")],
+         ("וישב אל המלך.", "«so ‹Bacchides› went to the king.»")],
     20: [("ואליקים נלחם בעד הכהונה הגדולה,", "«But Alcimus contended for the high priesthood.»"),
          ("ויתקבצו אליו כל עוכרי ישראל", "«And unto him resorted all such as troubled the people,»"),
          ("ותכבד ידם על ארץ יהודה וירושלים.",
@@ -114,7 +113,7 @@ A = {
          ("ונדברה יחד.", "«that I may see you in peace.»")],
     27: [("ויבוא אל יהודה", "«He came therefore to Judas,»"),
          ("וישאלו איש את אחיו לשלום,", "«and they saluted one another peaceably.»{fn:friends}"),
-         ("והאויב ארב במארב לתפשו.", "«Howbeit the enemies were prepared to take away Judas by violence.»")],
+         ("והאויב ארב במארב לתפשו.", "«Howbeit the enemies were prepared to take away ‹Judas› by violence.»")],
     28: [("ויוגד ליהודה כי בא אליו נקנור בצדיה,",
           "«Which thing after it was known to Judas, to wit, that he came unto him with deceit,»"),
          ("ויירא מפניו וימאן לראותו עוד.", "«he was sore afraid of him, and would see his face no more.»")],
@@ -132,13 +131,13 @@ A = {
     32: [("ויתעלל בהם נקנור ויצחק", "«But he mocked them, and laughed at them,»"),
          ("ויגאל אותם", "«and abused them shamefully,»"),
          ("וידבר אתם קשות.", "«and spake proudly,»")],
-    33: [("וישבע שבועה לאמור:", "«And sware in his wrath, saying,»"),
+    33: [("וישבע שבועה לאמור:", "«And sware ‹in his wrath,› saying,»"),
          ("אם לא תסגירו את יהודה ואת אנשיו בידי", "«Unless Judas and his host be now delivered into my hands,»"),
          ("שרוף אשרוף את הבית הזה בשובי בשלום", "«if ever I come again in safety, I will burn up this house:»"
           "{fn:dionysus}"),
          ("וילך בחרי אף.", "«and with that he went out in a great rage.»")],
     34: [("וישובו הכוהנים ויגשו אל מזבח ה׳",
-          "«Then the priests entered in, and stood before the altar and the temple,»"),
+          "«Then the priests entered in, and stood before the altar ‹and the temple,›»"),
          ("וישאו את קולם בבכי ויאמרו.", "«weeping, and saying,»{fn:yoel}")],
     35: [("ה׳ אלוהים", "«Thou, O Lord,»"),
          ("יען אשר רצית בבית הזה להיקרא בו שמך הגדול", "«didst choose this house to be called by thy name,»"),
@@ -210,12 +209,12 @@ FN = {
               "their hearts” (<i>Tehillim</i> 28:3).",
     "army": "Josephus: “he saw that he came with so great an army as men do not bring when they come to make "
             "peace, but to make war” (<i>Antiquities</i> 12.10.2).",
-    "chasidim": "The Chasidim who had joined Mattisyahu (2:45). Josephus: some of the people went over, "
+    "chasidim": "The Chasidim who had joined Mattisyahu (2:45). Josephus: some went over to them, "
                 "“supposing they should undergo no considerable harm from Alcimus, who was their countryman” "
                 "(<i>Antiquities</i> 12.10.2).",
     "sixty": "Josephus says it was Bacchides who broke the oaths and slew the sixty (<i>Antiquities</i> 12.10.2).",
-    "psalm": f"<i>Tehillim</i> 79:2–3, Asaf’s psalm that begins {he('באו גוים בנחלתך טמאו את היכל קדשך')}, “the "
-             "heathen are come into Your inheritance; they have defiled Your holy Temple.”",
+    "psalm": f"<i>Tehillim</i> 79:2–3, in Asaf’s psalm that begins {he('באו גוים בנחלתך')}, “the nations have "
+             "come into Your inheritance.”",
     "pit": f"Fränkel’s {he('בית סוכו')} is Bezeth, {he('בית זית')} in Kahana’s Hebrew; Josephus calls it “the "
            "village called Bethzetho” (<i>Antiquities</i> 12.10.2). So Yishmael ben Nesanyah went out weeping to "
            f"meet the men who came to Gedalyahu, {he('וישחטם ישמעאל בן נתניה אל תוך הבור')}, “and slew them into "
@@ -255,8 +254,8 @@ FN = {
                  f"prayed, {he('וידעו כל ממלכות הארץ')}, “that all the kingdoms of the earth may know” (19:19), "
                  "as Yehudah prays in the next verse. In <i>II Maccabees</i> too Yehudah recalls Sancheriv’s "
                  "army before this battle (15:22).",
-    "adar": "The day Haman had set for the destruction of the Jews, "
-            f"{he('בשלושה עשר לחדש שנים עשר הוא חדש אדר')} (<i>Esther</i> 3:13), which was turned about, "
+    "adar": "The day Haman set for destroying the Jews, "
+            f"{he('בשלושה עשר לחדש שנים עשר הוא חדש אדר')} (<i>Esther</i> 3:13), a day turned about, "
             f"{he('ונהפוך הוא')} (9:1). <i>II Maccabees</i> calls it “the day before Mordechai’s day” (15:36).",
     "golyas": f"As at the fall of Golyas: {he('ויראו הפלשתים כי מת גבורם וינסו')} (<i>I Shmuel</i> 17:51). "
               "David too brought his enemy’s head to Jerusalem (17:54).",

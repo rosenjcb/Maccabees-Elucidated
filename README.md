@@ -14,9 +14,12 @@ The book is [`I Maccabees - elucidated.pdf`](I%20Maccabees%20-%20elucidated.pdf)
 - **Hebrew text at the top:** each page shows only the Hebrew phrases explained on that page, so a
   page can begin or end partway through a verse.
 - **Elucidation below a rule:** each Hebrew phrase is followed by "—" and its English.
-  - **Bold** is Brenton's English, word for word, reordered by clause to follow the Hebrew.
-  - [Brackets] render Hebrew words that the English version has no equivalent for.
-  - Plain type is explanation.
+  - **Bold** is Brenton's English, word for word, reordered by clause to follow the Hebrew, and only
+    where it renders words that the Hebrew phrase has.
+  - [Brackets] render Hebrew words that the English version has no equivalent for. Where the English
+    names another place or number, its reading follows in parentheses.
+  - Plain type is explanation, and Brenton's words that the Hebrew lacks: a name the Hebrew leaves to
+    the verb, an added "king" or "that day", a clause the Greek has and Fränkel does not.
 - **Section introductions:** each section opens with a bracketed paragraph.
 - **Footnotes:** two columns, numbered from 1 in each chapter, with Hebrew quotations and the
   occasional diagram (a chart of the Seleucid dates, a plan of the Heichal, the sons of Mattisyahu).

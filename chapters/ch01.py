@@ -3,8 +3,9 @@ from chapters import he
 
 SECTIONS = [(1, 9), (10, 17), (18, 21), (22, 29), (30, 41), (42, 52), (53, 62)]
 
-# Markup in the English column: «...» = Brenton's words (bold, verbatim); [..] = Frankel's Hebrew where the
-# English has nothing; other plain text = explanation; {fn:key} = footnote; %H% = HASHEM in small caps.
+# Markup in the English column: «...» = Brenton's words (bold, verbatim); ‹...›, inside «» or alone = Brenton's
+# words that the Hebrew phrase lacks (regular type); [..] = Frankel's Hebrew where the English has nothing;
+# other plain text = explanation; {fn:key} = footnote; %H% = HASHEM in small caps.
 INTROS = [
     "[The book opens with a rapid survey of how the Jews of Eretz Yisrael came under the rule of the Greek "
     "kings: Alexander’s conquests, the division of his empire, and the rise of Antiochus IV Epiphanes. It then "
@@ -28,14 +29,14 @@ INTROS = [
 A = {
     1: [("ויהי אחרי הכות", "«And it came to pass, after the triumph of»"),
         ("אלכסנדרוס מלך מקדוניא", "«Alexandros the Makedonian,» i.e., Alexander the Great, king of Macedon,{fn:alex}"),
-        ("את דריוש מלך פרס,", "when he «had defeated Dareios king of the Persians and the Medes:»"),
+        ("את דריוש מלך פרס,", "when he «had defeated Dareios king of the Persians ‹and the Medes:›»"),
         ("וימלוך תחתיו.", "[and he reigned in his stead].")],
     2: [("הוא אלכסנדרוס בן פוליפוס", "[He was Alexandros,] «son of Philippos,»"),
         ("אשר יצא מארץ כיתים,", "«who came out of the land of Khettiim,»{fn:kittim}"),
         ("וימלוך בארץ יון לראשונה.", "«who first reigned in Hellas,» i.e., Greece.")],
     3: [("ויוסף להלחם מלחמות רבות,", "«And He fought a lot of battles,»"),
-        ("וילכד ערים בצורות,", "«and took almost all the strong holds,»"),
-        ("ויך את מלכי הארץ לפי חרב.", "«and slew almost all the kings of the earth,» [by the sword].")],
+        ("וילכד ערים בצורות,", "«and took ‹almost all› the strong holds,»"),
+        ("ויך את מלכי הארץ לפי חרב.", "«and slew ‹almost all› the kings of the earth,» [by the sword].")],
     4: [("וילך הלוך ונסוע עד קצווי ארץ,", "«And went through to the ends of the earth,»{fn:tamid}"),
         ("וייקח שלל גויים רבים.", "«and took spoils of many nations,»")],
     5: [("ויהי כי נכבשו כל הארצות לפניו,", "«insomuch that the earth was quiet before him;»"),
@@ -59,7 +60,7 @@ A = {
          ("והרעות גברו מאוד בארץ.", "«and evils were multiplied in the earth.»")],
     12: [("מהם יצא שורש רע על הארץ,", "«And there came out of them a wicked root,» [upon the earth:]"),
          ("הוא אנטיוכוס המפואר", "«Antiochus surnamed Epiphanes,»{fn:epiphanes}"),
-         ("בן־אנטיוכוס,", "«son of Antiochus the king,»"),
+         ("בן־אנטיוכוס,", "«son of Antiochus ‹the king,›»"),
          ("אשר היה בן ערובה ברומא.", "«who had been an hostage at Rome,»")],
     13: [("ותהי ראשית מלכותו", "«and he reigned»"),
          ("בשנת שבע ושלושים ומאה למלכות יון.", "«in the hundred and thirty and seventh year of the kingdom of the Greeks.»{fn:era}")],
@@ -70,10 +71,10 @@ A = {
          ("כי מאז אשר סרנו מאחריהם", "«for since we departed from them»"),
          ("מצאונו צרות רבות ורעות.", "«we have had much sorrow.”»")],
     16: [("וייטב הדבר בעיני העם,", "«So this device pleased them well.»"),
-         ("וישלחו מלאכים אל המלך,", "«Then certain of the people were so forward herein, that they went to the king,» [sending messengers to him,]"),
+         ("וישלחו מלאכים אל המלך,", "«‹Then certain of the people were so forward herein, that› they went to the king,» [sending messengers to him,]"),
          ("ויצווה המלך בידם ללכת בדרכי הגויים ובחוקותיהם.", "«who gave them a license to do after the ordinances of the heathen,»")],
     17: [("ויקימו בית משחק בירושלים במשפט הגויים,", "«whereupon they built a place of exercise» — a gymnasium{fn:gym} — «at Jerusalem according to the customs of the heathen»"),
-         ("ולא מלו עוד את בניהם,", "«and made themselves uncircumcised,»{fn:uncirc}"),
+         ("ולא מלו עוד את בניהם,", "[and they no longer circumcised their sons;] ‹and made themselves uncircumcised,›{fn:uncirc}"),
          ("ויעזבו את ברית הקודש ללכת בחקותם,", "«and forsook the holy covenant, and joined themselves to the heathen,»{fn:bilgah}"),
          ("ויתמכרו לעשות הרע בעיני ה׳.", "«and were sold to do mischief» [in the eyes of %H%].{fn:sold}")],
     18: [("ויהי כשבת אנטיוכוס בטח על כסא מלכותו,", "«Now when the kingdom was established before Antiochus,»"),
@@ -88,7 +89,7 @@ A = {
          ("והעם נפלו חללים חללים.", "«and many were wounded to death.»")],
     21: [("וילכוד כל עיר מבצר במצרים,", "«Thus they got the strong cities in the land of Egypt»"),
          ("ויבוז שלל רב מאוד.", "«and he took the spoils thereof.»")],
-    22: [("ויהי אחרי שובו מהכות את מצרים,", "«And after that Antiochus had smitten Egypt, he returned again»{fn:dan28}"),
+    22: [("ויהי אחרי שובו מהכות את מצרים,", "«And after that ‹Antiochus› had smitten Egypt, he returned again»{fn:dan28}"),
          ("בשנת שלוש וארבעים ומאה,", "«in the hundred forty and third year,»{fn:y143}"),
          ("ויעל על ישראל למלחמה,", "«and went up against Israel»"),
          ("ויבוא בחיל כבד ועצום ירושלימה.", "«and Jerusalem with a great multitude,»")],
@@ -96,7 +97,7 @@ A = {
          ("ויקח את מזבח הזהב", "«and took away the golden altar,»{fn:heichal}"),
          ("ואת המנורה ואת כל כליה,", "«and the candlestick of light, and all the vessels thereof,»"),
          ("ואת שולחן הפנים ואת קערותיו ואת כפותיו,", "«And the table of the shewbread, and the pouring vessels, and the vials,»"),
-         ("ואת המזרקות", "«and the censers of gold,»"),
+         ("ואת המזרקות", "«and the censers ‹of gold,›»"),
          ("ואת פרוכת המסך", "«and the veil,»"),
          ("ואת הכותרות,", "«and the crown,»"),
          ("וכל עדי הזהב אשר לפני ההיכל,", "«and the golden ornaments that were before the temple,»"),
@@ -112,8 +113,8 @@ A = {
     27: [("שרים וזקנים נאנחו,", "«so that the princes and elders mourned,»"),
          ("בחורים ובתולות אומללו,", "«the virgins and young men were made feeble,»"),
          ("ופני נשים יפות חמרמרו.", "«and the beauty of women was changed.»")],
-    28: [("חתן וכלה בחופתם", "«Every bridegroom» [and bride, under their chuppah,]"),
-         ("ספדו ויילילו", "«took up lamentation, and she that sat in the marriage chamber was in heaviness,»")],
+    28: [("חתן וכלה בחופתם", "«Every bridegroom» «and she that sat in the marriage chamber»"),
+         ("ספדו ויילילו", "«took up lamentation,» and «was in heaviness,»")],
     29: [("אבלה נבלה הארץ על יושביה,", "«and the land also was moved for the inhabitants thereof,»{fn:avlah}"),
          ("ובכל בית יעקב תאניה ואנייה.", "«and all the house of Jacob was covered with confusion.»")],
     30: [("ויהי מקץ שנתיים ימים,", "«And after two years fully expired»"),
@@ -123,7 +124,7 @@ A = {
          ("אך תוך ומרמה היו בלבבו.", "«but all was deceit:»{fn:deceit}")],
     32: [("כי כאשר האמינו לחלקת שפתיו,", "«for when they had given him credence,»"),
          ("ויאספוהו העירה,", "[and had brought him into the city,]"),
-         ("וייפול עליה באגרוף רשע,", "«he fell suddenly upon the city, and smote it very sore,»"),
+         ("וייפול עליה באגרוף רשע,", "«he fell ‹suddenly› upon the city, and smote it very sore,»"),
          ("ויהרוג עם רב מישראל.", "«and destroyed much people of Israel.»")],
     33: [("ויבוז את העיר,", "«And when he had taken the spoils of the city,»"),
          ("ויצת אש בקרבה,", "«he set it on fire,»"),
@@ -148,23 +149,23 @@ A = {
          ("ומועדיה נהפכו לאבל.", "«her feasts were turned into mourning,»{fn:amos}")],
     40: [("שבתו שבתותיה", "«her sabbaths into reproach»"),
          ("וכל כבודה לאין,", "«her honour into contempt.»")],
-    41: [("ותרב חרפתה וקלונה", "«As had been her glory, so was her dishonour increased,»"),
-         ("מתפארתה והדריה.", "«and her excellency was turned into mourning.»")],
+    41: [("ותרב חרפתה וקלונה", "«so was her dishonour increased,»"),
+         ("מתפארתה והדריה.", "«As had been her glory,» «and her excellency ‹was turned into mourning.›»")],
     42: [("ויכתוב המלך אנטיוכוס אל כל מדינות מלכותו לאמור:", "«Moreover king Antiochus wrote to his whole kingdom,»"),
-         ("אך תורה אחת וחוקה אחת לכל יושבי ארצנו.", "«that all should be one people,»{fn:onelaw}")],
+         ("אך תורה אחת וחוקה אחת לכל יושבי ארצנו.", "[Only one law and one statute for all the inhabitants of our land:] ‹that all should be one people,›{fn:onelaw}")],
     43: [("ויעזבו כל עמי הארץ את חוקותיהם", "«And every one should leave his laws:»"),
          ("ויעשו כאשר ציוה אותם המלך.", "«so all the heathen agreed according to the commandment of the king.»")],
-    44: [("ויאותו גם רבים מבני ישראל", "«Yea, many also of the Israelites consented to his religion,»"),
+    44: [("ויאותו גם רבים מבני ישראל", "«Yea, many also of the Israelites consented ‹to his religion,›»"),
          ("ויזבחו לאלילים", "«and sacrificed unto idols,»"),
          ("ויחללו את השבת.", "«and profaned the sabbath.»")],
     45: [("וישלח המלך ספרים ביד הרצים", "«For the king had sent letters by messengers»{fn:decrees}"),
          ("אל ירושלים ולכל ערי יהודה,", "«unto Jerusalem and the cities of Juda»"),
          ("ויצוום ללכת בדרכי גויי הארץ.", "«that they should follow the strange laws of the land,»")],
-    46: [("לבלתי הקריב עוד עולה ומנחה בקודש,", "«And forbid burnt offerings, and sacrifice,»"),
-         ("ולבלתי הסך נסך לה׳,", "«and drink offerings,» [poured to %H%,] «in the temple;»"),
+    46: [("לבלתי הקריב עוד עולה ומנחה בקודש,", "«And forbid burnt offerings, and sacrifice,» «in the temple;»"),
+         ("ולבלתי הסך נסך לה׳,", "«and drink offerings,» [poured to %H%,]"),
          ("ולהפר את השבתות ואת המועדים.", "«and that they should profane the sabbaths and festival days:»")],
     47: [("לחלל את המקדש ואת הכוהנים,", "«And pollute the sanctuary and holy people:» the Kohanim;"),
-         ("ולהקים במות ובתים לאלילים,", "«Set up altars, and groves, and chapels of idols,»"),
+         ("ולהקים במות ובתים לאלילים,", "«Set up altars, ‹and groves,› and chapels of idols,»"),
          ("ולהקריב בשר חזיר וכל בהמה טמאה.", "«and sacrifice swine’s flesh, and unclean beasts:»")],
     48: [("ויצווה לבלתי המול להם כל זכר,", "«That they should also leave their children uncircumcised,»"),
          ("ולשקץ את נפשותם בכל דבר פיגול,", "«and make their souls abominable with all manner of uncleanness and profanation:»{fn:piggul}"),
@@ -185,12 +186,12 @@ A = {
          ("ויקימו שיקוץ משומם על מזבח ה׳,", "«they set up the abomination of desolation upon the altar,» [of %H%,]{fn:abom}"),
          ("ויבנו במות בכל ערי יהודה מסביב.", "«and builded idol altars throughout the cities of Juda on every side;»")],
     54: [("ויזבחו ויקטרו בחוצות העיר ולפני פתחי ביתם,", "«And burnt incense at the doors of their houses, and in the streets.»"),
-         ("ויקרעו את ספרי תורת ה׳ לקרעים,", "«And when they had rent in pieces the books of the law which they found,»"),
+         ("ויקרעו את ספרי תורת ה׳ לקרעים,", "«And when they had rent in pieces the books of the law ‹which they found,›»"),
          ("וישרפו אותם באש.", "«they burnt them with fire.»")],
     55: [("וכל אשר נמצא אתו ספר ברית ה׳,", "«And whosoever was found with any the book of the testament,»"),
          ("וכל השומר את פי ה׳,", "«or if any committed to the law,»"),
          ("היכו לפי חרב כאשר ציוה המלך.", "«the king’s commandment was, that they should put him to death.»")],
-    56: [("כמשפט הזה עשו לבני ישראל", "«Thus did they by their authority unto the Israelites»"),
+    56: [("כמשפט הזה עשו לבני ישראל", "«Thus did they ‹by their authority› unto the Israelites»"),
          ("מדי חודש בחודשו", "«every month,»"),
          ("בהיקבץ העם אל הערים.", "«to as many as were found in the cities.»")],
     57: [("ובחמישה ועשרים יום לחודש", "«Now the five and twentieth day of the month»{fn:kislev25}"),
@@ -200,10 +201,10 @@ A = {
     59: [("את העוללים תלו בצווארם,", "«And they hanged the infants about their necks,»"),
          ("ואת המלים אותם הרגו בחרב", "«and slew them that had circumcised them.»"),
          ("ויבוזו את בתיהם.", "«and rifled their houses,»")],
-    60: [("ורבים מבני ישראל דבקו בתורת ה׳", "«Howbeit many in Israel were fully resolved and confirmed in themselves»"),
-         ("ויישמרו מאכול כל דבר טמא.", "«not to eat any unclean thing.»{fn:martyrs}")],
+    60: [("ורבים מבני ישראל דבקו בתורת ה׳", "«Howbeit many in Israel» [clung to the Torah of %H%,]"),
+         ("ויישמרו מאכול כל דבר טמא.", "«were fully resolved and confirmed in themselves» «not to eat any unclean thing.»{fn:martyrs}")],
     61: [("ויבחרו את המוות", "«Wherefore» [they chose] «the rather to die,»"),
-         ("משקץ את נפשותם,", "«that they might not be defiled with meats,»"),
+         ("משקץ את נפשותם,", "«that they might not be defiled ‹with meats,›»"),
          ("ומחלל את ברית ה׳,", "«and that they might not profane the holy covenant:»"),
          ("וימותו.", "«so then they died»")],
     62: [("ויהי קצף גדול על כל ישראל.", "«And there was very great wrath upon Israel.»{fn:wrath}")],
@@ -246,8 +247,10 @@ FN = {
               "<i>Kesuvim Acharonim</i> (Leipzig, 1830); the English is the version that Sefaria publishes as "
               "“Brenton’s Septuagint.” The original Hebrew of I Maccabees is lost, and both are translations of the "
               "Greek, so they do not always agree. In the elucidation, words in <b>bold</b> are the English "
-              "version, at times rearranged to follow the order of the Hebrew; words in brackets render Fränkel’s "
-              "Hebrew where the English has no counterpart; other words in regular type are explanatory. The "
+              "version where it renders the Hebrew, at times rearranged to follow the order of the Hebrew; words "
+              "in brackets render Fränkel’s Hebrew where the English has no counterpart, and where the English "
+              "names another place or number, its reading follows in parentheses; other words in regular type are "
+              "explanatory, or are words of the English that have no counterpart in the Hebrew. The "
               "notes, introductions and diagrams were written for this edition. Verse numbers, here and in "
               "references to other chapters of I Maccabees, follow Sefaria’s text; most English Bibles divide "
               "this chapter into 64 verses.",
@@ -363,10 +366,10 @@ FN = {
     "amos": f"From <i>Amos</i> 8:10, {he('והפכתי חגיכם לאבל')}, quoted almost word for word in the Greek as "
             "well. Chapter 4 will reverse it: at the rededication “there was very great gladness among the "
             "people” (4:56).",
-    "onelaw": f"The Hebrew reads {he('אך תורה אחת וחוקה אחת')}, “only one law and one statute,” an ironic "
-              f"inversion of the Torah’s own formula, {he('תורה אחת ומשפט אחד')} (<i>Bamidbar</i> 15:16; cf. "
-              "9:14). Historians find no evidence of such an empire-wide decree; the persecution seems to have "
-              "fallen on Judea alone. The Samaritans, Josephus relates, petitioned the king to exempt them as no "
+    "onelaw": f"The Hebrew reads {he('אך תורה אחת וחוקה אחת')}, “only one law and one statute,” inverting "
+              f"the Torah’s own formula, {he('תורה אחת ומשפט אחד')} (<i>Bamidbar</i> 15:16; cf. "
+              "9:14). No such empire-wide decree is known to history; the persecution seems to have fallen on "
+              "Judea alone. The Samaritans, Josephus relates, petitioned the king to exempt them as no "
               "kin of the Jews, and to name their temple on Mount Gerizim for Zeus (<i>Antiquities</i> 12.5.5; cf. "
               "<i>II Maccabees</i> 6:2).",
     "decrees": "The decrees strike at each pillar of Jewish life in turn: the Temple service, Shabbos and the "

@@ -50,6 +50,25 @@ def fn_order(SECTIONS, INTROS, A):
     return order
 
 
+def brenton_chunks(e):
+    """The pieces of Brenton's text in one unit's English markup: each «...» chunk, read whole (the
+    ‹...› inside it are Brenton's words too, printed in regular type), and each ‹...› outside them."""
+    chunks = [c.replace("‹", "").replace("›", "") for c in re.findall(r"«(.*?)»", e)]
+    return chunks + re.findall(r"‹(.*?)›", re.sub(r"«.*?»", "", e))
+
+
+def markup_problems(e):
+    """Unbalanced «» or ‹› in one unit's English markup."""
+    out = []
+    rest = re.sub(r"«[^«»]*»", "", e)
+    if "«" in rest or "»" in rest:
+        out.append(f"unbalanced «»: {e!r}")
+    for c in re.findall(r"«([^«»]*)»", e) + [rest]:
+        if re.sub(r"‹[^‹›]*›", "", c).count("‹") or re.sub(r"‹[^‹›]*›", "", c).count("›"):
+            out.append(f"unbalanced ‹›: {e!r}")
+    return out
+
+
 def check(EN, HE, SECTIONS, INTROS, A, FN):
     """Return a list of problems: Hebrew that doesn't match Fränkel, bold text that isn't Brenton's,
     Brenton words left unused, and footnotes that are undefined or never cited."""
@@ -64,7 +83,8 @@ def check(EN, HE, SECTIONS, INTROS, A, FN):
             if " ".join(h for h, _ in A[v]) != HE[v - 1]:
                 problems.append(f"Hebrew mismatch v{v}")
             for _, e in A[v]:
-                for chunk in re.findall(r"«(.*?)»", e):
+                problems += [f"v{v}: {p}" for p in markup_problems(e)]
+                for chunk in brenton_chunks(e):
                     start = 0
                     while True:
                         j = sec_text.find(chunk, start)

@@ -21,7 +21,7 @@ INTROS = [
 ]
 
 A = {
-    1: [("בימים ההם", "«In those days arose»"),
+    1: [("בימים ההם", "«In those days ‹arose›»"),
         ("היה כהן בישראל", "[there was] «a priest» [in Israel,]"),
         ("ושמו מתתיהו", "[whose name was] «Mattathias»,{fn:hasmonean}"),
         ("בן יוחנן בן שמעון", "«the son of John, the son of Simeon,»"),
@@ -41,7 +41,7 @@ A = {
     6: [("אוי לי", "«Woe is me!»"),
         ("כי נולדתי לחזות את שבר עמי", "«wherefore was I born to see this misery of my people,»{fn:lament}"),
         ("וקריה הקדושה בידי בני נכר.",
-         "«and of the holy city, and to dwell there, when it was delivered into the hand of the enemy,»")],
+         "«and of the holy city, ‹and to dwell there,› when it was delivered into the hand of the enemy,»")],
     7: [("מקדש אלוה בכף זרים,", "«and the sanctuary into the hand of strangers?»"),
         ("והיכלו לזרא כאיש חרם.", "«Her temple is become as a man without glory.»")],
     8: [("כל מחמודיו נהלכו,", "«Her glorious vessels are carried away into captivity,»"),
@@ -49,18 +49,18 @@ A = {
         ("ומבחר בחורים לטבח הובלו.", "«her young men with the sword of the enemy.»")],
     9: [("צבי תפארתנו לחבל שוסים,", "[The pride of our glory is given to a band of plunderers,]"),
         ("ורכושנו שלל גויים.",
-         "[and our wealth is the spoil of nations:] «What nation hath not had a part in her kingdom and "
+         "[and our wealth is the spoil of nations:] «What nation hath not ‹had a part in her kingdom and› "
          "gotten of her spoils?»")],
     10: [("חלפה כלתה כל הדרה,", "«All her ornaments are taken away;»"),
          ("שרתי במדינות נהפכה לשפחה.", "«of a free woman she is become a bondslave.»")],
     11: [("מקדש ה׳ לשמה,", "«And, behold, our sanctuary,» [the Sanctuary of %H%,] «is laid waste,»"),
          ("ותפארתנו למשיסה.", "«even our beauty and our glory,» [is given over to plunder;]"),
          ("שדוד ושמם בכף עם לועז.",
-          "[it is robbed and desolate in the hand of a people of foreign speech:] «and the Gentiles have "
-          "profaned it.»")],
+          "[it is robbed and desolate in the hand of a people of foreign speech:] «and the Gentiles ‹have "
+          "profaned it.›»")],
     12: [("ועתה", "[And now,]"),
          ("איככה לא אקוץ בחיי.",
-          "[how shall I not loathe my life?] «To what end therefore shall we live any longer?»")],
+          "[how shall I not loathe my life?] ‹To what end therefore shall we live any longer?›")],
     13: [("ויקרעו מתתיהו ובניו את בגדיהם", "«Then Mattathias and his sons rent their clothes,»"),
          ("וילבשו שק", "«and put on sackcloth,»"),
          ("ויתאבלו מאוד.", "«and mourned very sore.»")],
@@ -71,7 +71,7 @@ A = {
           "of idols,]"),
          ("ולזבוח להם.", "«to make them sacrifice.»")],
     15: [("וילוו אליהם רבים מבני ישראל,", "«And when many of Israel came unto them,»"),
-         ("ומתתיהו ובניו התחזקו.", "«Mattathias also and his sons came together» [and stood firm].")],
+         ("ומתתיהו ובניו התחזקו.", "«Mattathias also and his sons ‹came together›» [and stood firm].")],
     16: [("ויאמרו שרי המלך אל מתתיהו לאמור.",
           "«Then answered the king’s officers, and said to Mattathias on this wise,»")],
     17: [("הן איש נגיד ונכבד אתה בקרב עמך,",
@@ -110,18 +110,19 @@ A = {
     25: [("וירא מתתיהו,", "«Which thing when Mattathias saw,»"),
          ("ויחם לבבו", "«and his reins trembled,»"),
          ("ותבער קנאתו על תורת אלוהיו.",
-          "«he was inflamed with zeal,» [for the Torah of his God;] «neither could he forbear to shew his "
-          "anger according to judgment:»")],
+          "«he was inflamed with zeal,» [for the Torah of his God;] ‹neither could he forbear to shew his "
+          "anger according to judgment:›")],
     26: [("וירוץ בחמתו אל האיש,", "«wherefore he ran,» [in his fury, at the man,]"),
          ("וימיתהו אצל הבמה,", "«and slew him upon the altar.»"),
          ("וגם את הפקיד המית,",
-          "«Also the king’s commissioner, who compelled men to sacrifice, he killed at that time,»{fn:apelles}"),
+          "«Also the king’s commissioner, ‹who compelled men to sacrifice,› he killed ‹at that "
+          "time,›»{fn:apelles}"),
          ("ויתוץ את הבמה.", "«and the altar he pulled down.»")],
     27: [("ויקנא לתורת אלוהיו", "«Thus dealt he zealously for the law of God»"),
          ("כאשר עשה פנחס לזמרי בן סלוא.",
           "«like as Phinees did unto Zambri the son of Salom», i.e., Pinchas to Zimri ben Salu.{fn:pinchas}")],
-    28: [("וירץ אחרי כן בתוך העיר", "[Then he ran through the city,]"),
-         ("ויקרא בקול גדול ויאמר:", "«And Mattathias cried throughout the city with a loud voice, saying,»"),
+    28: [("וירץ אחרי כן בתוך העיר", "[Then he ran] «throughout the city»"),
+         ("ויקרא בקול גדול ויאמר:", "«And ‹Mattathias› cried» «with a loud voice, saying,»"),
          ("מי האיש החרד לתורת אלוהיו", "«Whosoever is zealous of the law,»{fn:milashem}"),
          ("ומחזיק בבריתו —", "«and maintaineth the covenant,»"),
          ("יבא אחרי.", "«let him follow me.»")],
@@ -129,26 +130,27 @@ A = {
           "«So he and his sons fled into the mountains,» [of the wilderness,]{fn:flight}"),
          ("ויעזבו כל אשר להם בתוך העיר.", "«and left all that ever they had in the city.»")],
     30: [("וכל האנשים אשר נגעה תורת ה׳ בלבבם",
-          "«Then many that sought after justice and judgment», [all whose hearts the Torah of %H% had "
+          "«Then many ‹that sought after justice and judgment›», [all whose hearts the Torah of %H% had "
           "touched,]"),
          ("הלכו אחריהם וינוסו המדברה.", "[followed them, and] «went down into the wilderness,»")],
     31: [("וישבו שם", "«to dwell there:»"),
          ("הם ונשיהם וטפם ומקניהם,", "«Both they, and their children, and their wives; and their cattle;»"),
          ("כי גבר הקצף מאוד מאוד.", "«because afflictions increased sore upon them.»")],
-    32: [("וישמעו אנשי המלך", "«Now when it was told the king’s servants, and the host»"),
+    32: [("וישמעו אנשי המלך", "«Now when it was told the king’s servants, ‹and the host›»"),
          ("בעיר דוד אשר בירושלים", "«that was at Jerusalem, in the city of David,»"),
          ("כי רבים הכבידו את לבם לבלתי עשות את מצות המלך.",
           "«that certain men, who had broken the king’s commandment,» [had hardened their hearts against "
           "it,]")],
     33: [("וכי גם עזבו את הערים", "[and that they had left the towns,]"),
          ("להסתתר במדבר", "«were gone down into the secret places in the wilderness,»"),
-         ("ונקבצו אליהם עם רב.", "«They pursued after them a great number,»")],
-    34: [("ויקומו פתאום", "[they rose up suddenly,] «and having overtaken them, they camped against them,»"),
+         ("ונקבצו אליהם עם רב.", "[and many people gathered to them.] ‹They pursued after them a "
+                                 "great number,›")],
+    34: [("ויקומו פתאום", "[They rose up suddenly,] ‹and having overtaken them, they camped against them,›"),
          ("להתגולל עליהם ביום השבת.", "«and made war against them on the sabbath day.»"),
          ("ויאמר להם:", "«And they said unto them,»")],
     35: [("עד אנה מיאנתם לשמוע בקול המלך,",
-          "[How long have you refused to obey the king?]{fn:manna} «Let that which ye have done hitherto "
-          "suffice;»"),
+          "[How long have you refused to obey the king?]{fn:manna} ‹Let that which ye have done hitherto "
+          "suffice;›"),
          ("קומו נא וצאו מזה", "«come forth,»"),
          ("ועשו את מצוותיו", "«and do according to the commandment of the king,»"),
          ("וישבתם בטח.", "«and ye shall live» [in safety].")],
@@ -157,9 +159,9 @@ A = {
          ("כי את דבר המלך לא נעשה,", "«neither will we do the king’s commandment,»"),
          ("ואת השבת לא נחלל.", "[nor will we consent] «to profane the sabbath day».")],
     37: [("וייגשו אל המערה", "[They drew near to the cave,]"),
-         ("ויערכו כלי מלחמה לקראתה.", "«So then they gave them the battle with all speed.»")],
+         ("ויערכו כלי מלחמה לקראתה.", "«So then they gave them the battle ‹with all speed.›»")],
     38: [("והאנשים אשר בקרבה לא הרימו את ידיהם",
-          "«Howbeit they answered them not,» [the men within it did not lift a hand,]"),
+          "‹Howbeit they answered them not,› [the men inside did not lift a hand,]"),
          ("לירות אבן", "«neither cast they a stone at them,»"),
          ("או לסכור את פיה.", "«nor stopped the places where they lay hid;»")],
     39: [("ויאמרו אליהם:", "«But said,»"),
@@ -185,9 +187,9 @@ A = {
          ("ולא נמות כמות אחינו במערות.",
           "«neither will we die all, as our brethren that were murdered in the secret places.»{fn:pikuach}")],
     45: [("ויתקבצו אליהם רבים מחסידי בני ישראל",
-          "«Then came there unto him a company of Assideans who were mighty men of Israel,»{fn:hasidim}"),
+          "«Then came there unto him a company of Assideans ‹who were mighty men› of Israel,»{fn:hasidim}"),
          ("אשר יראת ה׳ בלבבם,",
-          "[in whose hearts was the fear of %H%,] «even all such as were voluntarily devoted unto the law.»"),
+          "[in whose hearts was the fear of %H%,] ‹even all such as were voluntarily devoted unto the law.›"),
          ("וכל הממלטים את נפשם מפני עוכריהם", "«Also all they that fled for persecution joined themselves unto them,»"),
          ("ויתחזקו בם.", "«and were a stay unto them.»")],
     46: [("ויהי כי חזקו וגם גברו חיל,", "«So they joined their forces,»"),
@@ -195,26 +197,27 @@ A = {
           "«and smote sinful men in their anger, and wicked men in their wrath:»"),
          ("והנמלטים נסו אל הגויים.", "«but the rest fled to the heathen for succour.»")],
     47: [("ומתתיהו ורעיו עברו בכל גבולי ישראל,",
-          "«Then Mattathias and his friends went round about,» [through all the borders of Israel,]"),
+          "«Then Mattathias and his friends went round about,» «within the coast of Israel»"),
          ("ויתצו את הבמות,", "«and pulled down the altars:»"),
          ("וימולו את הילדים אשר לא נמול בשר ערלתם.",
-          "«And what children soever they found within the coast of Israel uncircumcised, those they "
-          "circumcised valiantly.»{fn:milah}")],
+          "«And what children soever they found» «uncircumcised, those they circumcised "
+          "‹valiantly.›»{fn:milah}")],
     48: [("ותצלח המלאכה בידם,", "«and the work prospered in their hand.»"),
          ("וירדפו ביד רמה אחרי רודפיהם.",
-          "«They pursued also after the proud men,» [with a high hand, after their pursuers.]")],
+          "«They pursued also after ‹the proud men,›» [with a high hand, after their pursuers.]")],
     49: [("ויצילו את תורת ה׳ מיד הגויים ומלכיהם,",
           "«So they recovered the law out of the hand of the Gentiles, and out of the hand of kings,»"),
          ("ולא נתנום עוד הרים את קרנם.", "«neither suffered they the sinner to triumph.»")],
     50: [("ויהי כי זקן מתתיהו", "[When Mattisyahu grew old]"),
-         ("וקרבו ימיו למות", "«Now when the time drew near that Mattathias should die,»"),
+         ("וקרבו ימיו למות", "«Now when the time drew near that ‹Mattathias› should die,»"),
          ("ויקרא אל בניו ויאמר אליהם.", "[he called] «he said unto his sons,»")],
-    51: [("הנה עת רעה וזוועה", "«Now hath pride and rebuke gotten strength, and the time of destruction,»"),
-         ("עת צרה ותוכחה לישראל.", "[a time of trouble and rebuke for Israel,] «and the wrath of indignation:»")],
+    51: [("הנה עת רעה וזוועה", "«Now ‹hath pride and rebuke gotten strength,› and the time of destruction,»"),
+         ("עת צרה ותוכחה לישראל.", "[a time of trouble and rebuke for Israel,] ‹and the wrath of "
+                                   "indignation:›")],
     52: [("לכן קומו בני", "«Now therefore, my sons,» [arise,]"),
          ("וקנאו לתורת אלוהינו,", "«be ye zealous for the law,»"),
          ("שימו נפשכם בכפיכם", "«and give your lives»"),
-         ("על ברית אלוהינו.", "«for the covenant of your fathers.»")],
+         ("על ברית אלוהינו.", "«for the covenant» [of our God,] ‹of your fathers.›")],
     53: [("זכרו את המעשים אשר עשו אבותינו בימי קדם,",
           "«Call to remembrance what acts our fathers did in their time;»{fn:fathers}"),
          ("והיו לכם לשם ולתפארת לדורות עולם.", "«so shall ye receive great honour and an everlasting name.»")],
@@ -229,9 +232,11 @@ A = {
          ("ויהי לראש ולנגיד על ישראל.", "«was made a judge in Israel.»")],
     58: [("כלב ענה עדות אמת בקהל עם,", "«Caleb for bearing witness before the congregation»"),
          ("ותהי לו נחלת סגולה.", "«received the heritage of the land.»")],
-    59: [("דוד הלך בדרך תמים,", "«David for being merciful»{fn:david}"),
+    59: [("דוד הלך בדרך תמים,", "«David» [for walking in the way of integrity,] or ‹for being "
+                                "merciful›{fn:david}"),
          ("ותהי לו המלוכה לירושת עולם.", "«possessed the throne of an everlasting kingdom»")],
-    60: [("אליהו קנא לאלוהיו,", "«Elias for being zealous and fervent for the law»{fn:eliyahu}"),
+    60: [("אליהו קנא לאלוהיו,", "«Elias for being zealous and fervent» [for his God,] ‹for the "
+                                "law›{fn:eliyahu}"),
          ("ויעל השמיימה.", "«was taken up into heaven.»")],
     61: [("חנניה מישאל ועזריה בטחו בה׳,", "«Ananias, Azarias, and Misael, by believing»{fn:furnace}"),
          ("וינצלו מתוך כבשן האש.", "«were saved out of the flame.»")],
@@ -248,9 +253,10 @@ A = {
           "«because he is returned into his dust, and his thought is come to nothing.»{fn:eshtonos}")],
     66: [("לכן התאוששו בני", "«Wherefore, ye my sons, be valiant and shew yourselves men»"),
          ("וחזקו לבבכם בתורת ה׳,", "[strengthen your hearts] «in the behalf of the law;»"),
-         ("וירם אלוהים קרנכם.", "[and God will raise up your horn:] «for by it shall ye obtain glory.»")],
+         ("וירם אלוהים קרנכם.", "[and God will raise up your horn:] ‹for by it shall ye obtain glory.›")],
     67: [("שמעו לקול שמעון אחיכם,",
-          "«And behold, I know that your brother Simon is a man of counsel, give ear unto him alway:»{fn:shimon}"),
+          "«‹And behold, I know that› your brother Simon ‹is a man of counsel,› give ear unto him "
+          "alway:»{fn:shimon}"),
          ("כי איש חכם ונבון הוא", "[for he is a wise and understanding man;]"),
          ("ויהי לכם לאב.", "«he shall be a father unto you.»")],
     68: [("יהודה המכבי", "«As for Judas Maccabeus,»"),
@@ -267,7 +273,7 @@ A = {
          ("ויקברו בניו אותו אל קבר אבותיו בעיר מודעית.",
           "«and his sons buried him in the sepulchres of his fathers at Modin,»{fn:tomb}")],
     73: [("ויבכו אתו כל בית ישראל,", "[All the house of Israel wept for him,]"),
-         ("ויעשו לו אבל כבד מאוד.", "«and all Israel made great lamentation for him.»")],
+         ("ויעשו לו אבל כבד מאוד.", "«and ‹all Israel› made great lamentation for him.»")],
 }
 
 SONS = r"""\fnfig{THE FIVE SONS OF MATTISYAHU}{%
@@ -335,18 +341,17 @@ FN = {
     "manna": "Fränkel puts in the officers’ mouths %H%’s words to Israel when some went out to gather manna on "
              f"Shabbos: {he('עד אנה מאנתם לשמר מצותי ותורתי')}, “How long will you refuse to keep My commandments "
              "and My teachings?” (<i>Shemos</i> 16:28).",
-    "caves": "<i>II Maccabees</i> tells of others who had gathered in caves nearby to keep the seventh day in "
-             "secret; they were betrayed to Philip, the king’s governor in Jerusalem (5:22), and burned together, for their "
-             "reverence for the holy day kept them from defending themselves (6:11). Josephus too says that they "
-             "were burned in the caves, about a thousand with their wives and children (<i>Antiquities</i> "
-             "12.6.2).",
-    "pikuach": "Josephus says that Mattisyahu taught them to fight on Shabbos, “and this rule continues among us to "
-               "this day, that if there be a necessity, we may fight on sabbath days” (<i>Antiquities</i> 12.6.2). "
-               "The Talmud rules that if gentiles besiege a Jewish town to take lives, or a town near the border for "
-               f"any cause, {he('יוצאין עליהן בכלי זיינן ומחללין עליהן את השבת')}, “one goes out against them "
-               "with weapons and desecrates Shabbos” (<i>Eruvin</i> 45a). Of the commandments Scripture says, “which "
-               f"a man shall do, and live by them” (<i>Vayikra</i> 18:5): {he('וחי בהם ולא שימות בהם')}, “live "
-               "by them, and not die by them” (<i>Yoma</i> 85b).",
+    "caves": "In <i>II Maccabees</i>, others who kept the seventh day in secret in caves nearby were betrayed to "
+             "Philip, the king’s governor, and burned together, for their reverence for the holy day kept them "
+             "from defending themselves (6:11). Josephus says that the thousand here were burned in the caves "
+             "with their wives and children (<i>Antiquities</i> 12.6.2).",
+    "pikuach": "Josephus says that Mattisyahu taught them to fight on Shabbos, a rule that “continues among us to "
+               "this day” (<i>Antiquities</i> 12.6.2). "
+               "The Talmud rules that if gentiles besiege a Jewish town to take lives, or a border town for any "
+               f"cause, {he('יוצאין עליהן בכלי זיינן ומחללין עליהן את השבת')}, “one goes out against them "
+               "with weapons and desecrates Shabbos” (<i>Eruvin</i> 45a). Of the commandments, “live by them” "
+               f"(<i>Vayikra</i> 18:5) means {he('וחי בהם ולא שימות בהם')}, “live by them, and not die by "
+               "them” (<i>Yoma</i> 85b).",
     "hasidim": f"Brenton’s “Assideans” is the Greek form of {he('חסידים')}, “the pious,” Fränkel’s word. They "
                "were the first to seek peace with Alcimus, trusting him as a Kohen (7:12–13); in <i>II "
                "Maccabees</i> Alcimus calls Yehudah their leader (14:6).",

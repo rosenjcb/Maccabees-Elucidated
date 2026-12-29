@@ -24,7 +24,7 @@ INTROS = [
 
 A = {
     1: [("ויהי בשנת שתים ושבעים ומאה", "«Now in the hundred threescore and twelfth year»{fn:year}"),
-        ("ויאסוף דימיטריוס את חילו", "«king Demetrius gathered his forces together,»"),
+        ("ויאסוף דימיטריוס את חילו", "«‹king› Demetrius gathered his forces together,»"),
         ("למלחמה על טריפון", "«to fight against Tryphon»,"),
         ("וילך אל ארץ מדי לבקש עזרה.", "«and went into Media to get him help».")],
     2: [("וישמע ארשקה מלך פרס ומדי", "«But when Arsaces, the king of Persia and Media, heard»{fn:arsaces}"),
@@ -41,7 +41,7 @@ A = {
         ("ויהי רצוי ונכבד בממשלתו כל ימיו.",
          "«in such wise, as that evermore his authority and honour pleased them well.»{fn:ratzui}")],
     5: [("וילכוד את יפו ביד חזקה",
-         "«And as he was honourable in all his acts, so in this, that he took Joppa» [by a strong hand]"),
+         "«‹And as he was honourable in all his acts, so in this, that› he took Joppa» [by a strong hand]"),
         ("ותהי לו לחוף אניות", "«for an haven,»{fn:chof}"),
         ("לעבור ממנה אל איי הים.", "«and made an entrance to the isles of the sea,»")],
     6: [("וירחב את גבולי הארץ לעמו", "«And enlarged the bounds of his nation,»"),
@@ -131,8 +131,9 @@ A = {
          ("בשנת מאה ושבעים ושתים.", "«in the hundred threescore and twelfth year,»{fn:elul}")],
     31: [("בשנה השלישית לשמעון הכהן הגדול,", "«being the third year of Simon the high priest,»"),
          ("בהתאסף ראשי העם יחד",
-          "«At Saramel in the great congregation of the priests, and people, and rulers of the nation,»{fn:saramel}"),
-         ("והכוהנים והזקנים בירושלים.", "«and elders of the country, were these things notified unto us.»")],
+          "«‹At Saramel› in the great congregation of the priests, and people, and rulers of the "
+          "nation,»{fn:saramel}"),
+         ("והכוהנים והזקנים בירושלים.", "«and elders of the country, ‹were these things notified unto us.›»")],
     32: [("מודעת זאת בכל הארץ", "[Be this known in all the land,]"),
          ("כי מלחמות רבות היו בארצנו.", "«Forasmuch as oftentimes there have been wars in the country,»")],
     33: [("ויקם שמעון בן מתתיהו ממשפחת יהויריב ואחיו,",
@@ -163,8 +164,8 @@ A = {
          ("ויכלכל אותה בכל אשר חסרה.",
           "«and furnished them with all things convenient for the reparation thereof.»")],
     39: [("וירא העם את שמעון כי כל מעשהו באמונה,",
-          "«The people therefore sang the acts of Simon, and unto what glory he thought to bring his nation,» "
-          "[lit., the people saw that all his deeds were done in faithfulness,]{fn:sang}"),
+          "«The people therefore ‹sang› the acts of Simon, ‹and unto what glory he thought to bring his "
+          "nation,›» [lit., the people saw that all his deeds were done in faithfulness,]{fn:sang}"),
          ("ודורש אך טוב לעמו,", "«and for that he sought by all means to exalt his people»,"),
          ("ויגמלו לו כצדקתו וכיושר לבבו",
           "«because he had done all these things, and for the justice and faith which he kept to his nation,»"),
@@ -183,7 +184,8 @@ A = {
          ("להגן על הארץ ועל הקריה,", "«and fortified it for the safety of the country and the city,»"),
          ("ויגביה את חומותיה.", "«and raised up the walls of Jerusalem.»")],
     43: [("וגם המלך דימיטריוס הקימו על משמרת הכהונה,",
-          "«King Demetrius also confirmed him in the high priesthood according to those things,»{fn:demetrius}"),
+          "«King Demetrius also confirmed him in the high priesthood ‹according to those "
+          "things,›»{fn:demetrius}"),
          ("ויכבדהו ויהי לו לאוהב.", "«And made him one of his friends, and honoured him with great honour.»")],
     44: [("כי שמע את הברית אשר כרת הרומאים את היהודים,",
           "«For he had heard say, that the Romans had called the Jews their friends and confederates»"),
@@ -198,8 +200,8 @@ A = {
          ("לשמור את מקדש ה׳", "«and should take charge of the sanctuary,»"),
          ("ולהפקיד פקידים על העבודה", "«to set them over their works,»"),
          ("ועל הארץ ועל החלוץ ועל כל עיר מבצר.",
-          "«and over the country, and over the armour, and over the fortresses, that, I say, he should take "
-          "charge of the sanctuary;»")],
+          "«and over the country, and over the armour, and over the fortresses, ‹that, I say, he should take "
+          "charge of the sanctuary;›»")],
     47: [("וכל העם ישמעו לקולו", "«Beside this, that he should be obeyed of every man,»"),
          ("וכל הספרים יכתבו בשמו,", "«and that all the writings in the country should be made in his name,»{fn:bishmo}"),
          ("והוא ילבש ארגמן ובגדי זהב.", "«and that he should be clothed in purple, and wear gold:»{fn:argaman}")],
@@ -215,7 +217,7 @@ A = {
          ("לעשות כדבר שמעון.", "«to deal with Simon, and to do as hath been said.»"),
          ("ושמעון הואיל להיות ראש הכוהנים", "«Then Simon accepted hereof, and was well pleased to be high priest,»"),
          ("ונשיא על כל קהל ישראל.",
-          "«and captain and governor of the Jews and priests, and to defend them all.»{fn:ethnarch}")],
+          "«and captain and governor of the Jews and priests, ‹and to defend them all.›»{fn:ethnarch}")],
     51: [("ויצו העם לחרות את דברי הכתב הזה על לוחות נחושת",
           "«So they commanded that this writing should be put in tables of brass,»"),
          ("ולחברם ביציע הבית", "«and that they should be set up within the compass of the sanctuary»{fn:yatzia}"),

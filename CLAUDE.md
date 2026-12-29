@@ -41,6 +41,15 @@ pitfalls already hit.
   be reordered within a section, so a chunk may come from another verse of the same section.
   The check confirms that every chunk occurs in that section's English, and lists any Brenton words
   left over. Leave only trivial words unused, such as the one "And" in verse 10, and say which ones.
+- **Bold only what the Hebrew phrase says.** As in an elucidated edition, bold is the translation of
+  the words printed above it. Brenton translates the Greek and Fränkel translated it again, so Brenton
+  often has words the Hebrew phrase lacks: a name where the Hebrew has only a verb ("And after that
+  Antiochus had smitten Egypt" for ויהי אחרי שובו מהכות את מצרים), a title ("king Demetrius"), "that
+  day", "almost all", a whole clause. Mark these `‹...›`, inside a bold chunk or alone: they print in
+  regular type and the check still holds them to Brenton's text. A synonym or a looser rendering of the
+  same words stays bold. Where Brenton says something else, translate the Hebrew in brackets and set
+  Brenton's words in `‹...›` after it. Where the two name a different place or number, write
+  `«...unto» [Chetzron] (‹Gazera›)`; note 1 of chapter 1 explains the parentheses.
 - Words the Hebrew has and Brenton lacks go in `[brackets]` in regular type. Other glosses are
   plain text, such as "i.e., Alexander the Great". Never put your own words in bold.
 - **Mark your own work as yours.** Footnote 1 and the closing "Sources" paragraph tell the reader
@@ -104,7 +113,8 @@ prints once, after the last chapter. A chapter module defines:
 | `FN` | Footnote text by key. Keys belong to the chapter, and notes are numbered from 1 in each chapter. Cite a note in the markup with `{fn:key}`; numbers are assigned in order of first citation. Write `{ref:key}` inside a note to print another note's number. |
 | `FIGS` | Diagrams attached to a footnote key, written in LaTeX (a `tabular` and a TikZ picture). They are placed separately from the note's text, so a diagram can move to the next page. |
 
-English markup: `«...»` is bold Brenton text, `{fn:key}` is a footnote marker, `%H%` is HASHEM (in
+English markup: `«...»` is bold Brenton text, `‹...›` (inside `«»` or alone) is Brenton text in regular
+type, for words the Hebrew phrase lacks, `{fn:key}` is a footnote marker, `%H%` is HASHEM (in
 notes too). Everything else is escaped as plain text. Notes (`FN`, `INTROS`, `END`) use a small HTML subset:
 `<i>`, `<b>` and `<span lang="he" dir="rtl">` (from `he()`). `make_tex.py` converts exactly these
 and stops on any other tag, so add a conversion there before you use a new one.

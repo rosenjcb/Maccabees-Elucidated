@@ -30,18 +30,25 @@ def X(s):
     return "".join(SPECIAL.get(c, c) for c in s)
 
 
-TOK = re.compile(r"«(.*?)»|\{fn:(\w+)\}|%H%")
+TOK = re.compile(r"«(.*?)»|‹(.*?)›|\{fn:(\w+)\}|%H%")
 
 
 def conv(s, fn_num, ch):
-    """Alignment markup -> LaTeX, plus the footnotes it cites (as global ids, chapter * 1000 + number)."""
+    """Alignment markup -> LaTeX, plus the footnotes it cites (as global ids, chapter * 1000 + number).
+    «...» is Brenton's text in bold; ‹...›, inside it or alone, is Brenton's text in regular type: words of
+    the English that have no counterpart in the Hebrew phrase."""
     out, fns, pos = [], [], 0
     for m in TOK.finditer(s):
         out.append(X(s[pos:m.start()]))
         if m.group(1) is not None:
-            out.append(r"\textbf{" + X(m.group(1)) + "}")
-        elif m.group(2):
-            n = fn_num[m.group(2)]
+            # Brenton's words in bold, except those marked ‹...›, which the Hebrew lacks.
+            for i, part in enumerate(re.split(r"‹(.*?)›", m.group(1))):
+                if part:
+                    out.append(X(part) if i % 2 else r"\textbf{" + X(part) + "}")
+        elif m.group(2) is not None:
+            out.append(X(m.group(2)))
+        elif m.group(3):
+            n = fn_num[m.group(3)]
             fns.append(ch * 1000 + n)
             out.append(rf"\fnref{{{n}}}")
         else:
