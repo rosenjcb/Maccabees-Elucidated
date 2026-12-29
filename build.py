@@ -1,7 +1,9 @@
-"""Build the book: content -> build/units.lua -> LuaLaTeX -> "I Maccabees 1 - elucidated.pdf" -> page previews.
+"""Build the book: content -> build/units.lua -> LuaLaTeX -> "I Maccabees - elucidated.pdf" -> page previews.
 
 usage: python build.py               (not with -I: preview.py needs Playwright from the user site-packages)
        python build.py --no-preview  (skip the PNG previews; then Playwright isn't needed)
+       python build.py --chapters 2  (or 2-4: only those chapters, into build/book.pdf, for a quick look;
+                                      the book's PDF is left alone)
 """
 import os
 import pathlib
@@ -13,7 +15,8 @@ import sys
 sys.stdout.reconfigure(line_buffering=True)  # keep our lines in order with the subprocesses' output
 ROOT = pathlib.Path(__file__).resolve().parent
 BUILD = ROOT / "build"
-PDF = ROOT / "I Maccabees 1 - elucidated.pdf"
+PDF = ROOT / "I Maccabees - elucidated.pdf"
+CHAPTERS = sys.argv[sys.argv.index("--chapters") + 1] if "--chapters" in sys.argv else None
 
 
 def lualatex():
@@ -29,7 +32,7 @@ def lualatex():
 
 if not (ROOT / "fonts").is_dir():
     subprocess.run([sys.executable, "-I", "fetch_fonts.py"], cwd=ROOT, check=True)
-subprocess.run([sys.executable, "-I", "make_tex.py"], cwd=ROOT, check=True)
+subprocess.run([sys.executable, "-I", "make_tex.py"] + ([CHAPTERS] if CHAPTERS else []), cwd=ROOT, check=True)
 subprocess.run([sys.executable, "-I", "check_quotes.py"], cwd=ROOT, check=True)  # quotations vs. sources/
 
 BUILD.mkdir(exist_ok=True)
@@ -45,7 +48,10 @@ if r.returncode:
 for shape in sorted(set(re.findall(r"Font shape `([^']+)' undefined", log))):
     print("font shape missing:", shape)
 
-shutil.copyfile(BUILD / "book.pdf", PDF)
-print("wrote", PDF.name)
+if CHAPTERS:
+    print("wrote build/book.pdf (chapters", CHAPTERS + ")")
+else:
+    shutil.copyfile(BUILD / "book.pdf", PDF)
+    print("wrote", PDF.name)
 if "--no-preview" not in sys.argv:
-    subprocess.run([sys.executable, "preview.py"], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "preview.py", str(BUILD / "book.pdf")], cwd=ROOT, check=True)

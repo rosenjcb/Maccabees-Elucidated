@@ -23,6 +23,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 TERMS = {
     "מנין שטרות",  # the later name of the Seleucid era (note "era")
     "מדיחים",  # "those who lead astray", the term of Devarim 13 (note "belial")
+    "חסידים",  # "the pious", Fränkel's word for the Assideans (2:45)
 }
 PREFIXES = "ושדהבכלמ"
 
@@ -46,7 +47,10 @@ def corpus():
 
 def main():
     hay = corpus()
-    strings = list(content.FN.items()) + [(f"intro {i + 1}", t) for i, t in enumerate(content.INTROS)]
+    strings = []
+    for ch, C in content.CHAPTERS.items():
+        strings += [(f"{ch}:{k}", t) for k, t in C.FN.items()]
+        strings += [(f"{ch}:intro {i + 1}", t) for i, t in enumerate(C.INTROS)]
     missing = 0
     for key, text in strings:
         for q in re.findall(r'<span lang="he" dir="rtl">(.*?)</span>', text):

@@ -1,0 +1,89 @@
+{
+ "title": "Bavli Shabbos 19a",
+ "refs": [
+  "Shabbat 19a"
+ ],
+ "url": "https://www.sefaria.org/Shabbat_19a",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Wikisource Talmud Bavli",
+   "license": "CC-BY-SA",
+   "source": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "William Davidson Edition - English",
+   "license": "CC-BY-NC",
+   "source": "https://korenpub.com/collections/the-noe-edition-koren-talmud-bavli-1",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Shabbat 19a:1",
+   "he": "כותח הבבלי וכל מיני כותח אסור למכור ל' יום קודם הפסח:",
+   "en": "With regard to **Babylonian kutaḥ,** a spice that contains leavened bread crumbs, and **all kinds of kutaḥ, it is prohibited to sell** it to a gentile **thirty days before Passover.** Because kutaḥ is used exclusively as a spice, it lasts longer than other foods."
+  },
+  {
+   "ref": "Shabbat 19a:2",
+   "he": "ת\"ר נותנין מזונות לפני הכלב בחצר נטלו ויצא אין נזקקין לו",
+   "en": "**The Sages taught** in a different baraita: **One may,** ab initio, **put food before the dog in the courtyard** on Shabbat, and we are not concerned that the dog may lift it and carry it out to the public domain. If the dog **lifted it and exited** the courtyard, one need **not attend to him**, as he is not required to ensure that the dog will eat it specifically in that courtyard."
+  },
+  {
+   "ref": "Shabbat 19a:3",
+   "he": "כיוצא בו נותנין מזונות. לפני הנכרי בחצר נטלו ויצא אין נזקקין לו הא תו למה לי היינו הך מהו דתימא האי רמי עליה והאי לא רמי עליה קמ\"ל:",
+   "en": "**On a similar note,** the baraita continued: **One may place food before the gentile in the courtyard** on Shabbat. If the gentile **lifted it and exited, one need not attend to him.** The Gemara asks: **Why do I need this as well? This** case **is the same as that** case. The halakhot with regard to the dog and the gentile are identical, as Shabbat prohibitions do not apply to either of them. The Gemara answers: There is a distinction. **Lest you say** that in **this** case, the case of the dog, responsibility for its food **is incumbent upon** the owner of the courtyard who owns the dog. **And** in **this** case, the case of the gentile, responsibility for his food **is not incumbent upon** the owner of the courtyard. Therefore, in a situation where there is concern that Shabbat will be desecrated, there is room to say that one may not give the gentile his food. Therefore, the baraita **teaches us** that in that case, it is also permitted."
+  },
+  {
+   "ref": "Shabbat 19a:4",
+   "he": "ת\"ר לא ישכיר אדם כליו לנכרי בע\"ש בד' ובה' מותר כיוצא בו אין משלחין איגרות ביד נכרי בע\"ש בד' ובה' מותר אמרו עליו על ר' יוסי הכהן ואמרי לה על ר' יוסי החסיד שלא נמצא כתב ידו ביד נכרי מעולם",
+   "en": "**The Sages taught** in a Tosefta: **A person may not rent his utensils to a gentile on Shabbat eve,** as it appears that the Jew is receiving payment for work performed on Shabbat. However, **on the fourth and on the fifth** days of the week **it is permitted. On a similar note, one may not send letters in the hand of a gentile on Shabbat eve.** However, **on the fourth and on the fifth** days of the week **it is permitted.** Nevertheless, **they said about Rabbi Yosei the priest, and some say** that they said this **about Rabbi Yosei the Ḥasid, that** a document in **his handwriting was never found in the hand of a gentile,** so that a gentile would not carry his letter on Shabbat."
+  },
+  {
+   "ref": "Shabbat 19a:5",
+   "he": "ת\"ר אין משלחין איגרת ביד נכרי ע\"ש אא\"כ קוצץ לו דמים ב\"ש אומרים כדי שיגיע לביתו וב\"ה אומרים כדי שיגיע לבית הסמוך לחומה",
+   "en": "**The Sages taught** in a baraita: **One may not send a letter in the hand of a gentile** on **Shabbat eve unless he stipulates a set sum of money for him.** In that case, anything the gentile does with this letter is not in service of the Jew, but rather on his own, since his payment is stipulated in advance. **Beit Shammai say:** One may only give a letter to a gentile on Shabbat eve if there is sufficient time **for** the gentile **to reach his house** before dark. **And Beit Hillel say:** If there is sufficient time **for him to reach the house adjacent to the wall** of the city to which he was sent."
+  },
+  {
+   "ref": "Shabbat 19a:6",
+   "he": "והלא קצץ אמר רב ששת ה\"ק ואם לא קצץ בית שמאי אומרים עד שיגיע לביתו ובית הלל אומרים עד שיגיע לבית הסמוך לחומה",
+   "en": "The Gemara asks: **Didn’t he stipulate a set** price? What difference does it make whether he reaches the city on Shabbat eve or on Shabbat? **Rav Sheshet said,** the baraita **is saying as follows: And if he did not stipulate a set** price for the task, **Beit Shammai say:** One may only give a letter to a gentile on Shabbat eve if there is sufficient time **for** the gentile **to reach his house** before dark. **And Beit Hillel say:** If there is sufficient time **for him to reach the house adjacent to the wall** of the city to which he was sent."
+  },
+  {
+   "ref": "Shabbat 19a:7",
+   "he": "והאמרת רישא אין משלחין לא קשיא הא דקביע בי דואר במתא והא דלא קביע בי דואר במתא:",
+   "en": "The Gemara asks: **Didn’t you say in the first clause** of the baraita, that **one may not send** a letter unless he stipulated a set price? Without stipulating a set price, one may not send a letter at all. The Gemara answers: This is **not difficult,** as it is possible to explain that **this,** where we learned that one is permitted to give a letter to a gentile on Shabbat eve even if he did not stipulate a set price, is in a case **where the house of the mail carrier [bei doar] is permanently located in the city. And this,** where it is permitted to give a letter to a gentile only if he stipulated a set price, is in a case **where the house of the mail carrier is not permanently located in the city.**"
+  },
+  {
+   "ref": "Shabbat 19a:8",
+   "he": "ת\"ר אין מפליגין בספינה פחות מג' ימים קודם לשבת במה דברים אמורים לדבר הרשות אבל לדבר מצוה שפיר דמי ופוסק עמו על מנת לשבות ואינו שובת דברי רבי רשב\"ג אומר אינו צריך ומצור לצידן אפילו בע\"ש מותר:",
+   "en": "**The Sages taught: One may not set sail on a ship fewer than three days before Shabbat,** to avoid appearances that the Jew is performing a prohibited labor on Shabbat. **In what case is this** statement **said?** In a case where he set sail **for a voluntary matter; however,** if he sailed **for a matter** involving a **mitzva,** he may **well** do so. **And,** even then, **he** must **stipulate with** the gentile ship captain that this is **on the condition that he rests,** i.e., stops the ship, **and** even if the gentile **does not rest. Rabban Shimon ben Gamliel says: He need not** stipulate. **And** sailing on a ship that is traveling **from Tyre to Sidon,** a short journey by sea, **is permitted even on Shabbat eve.**"
+  },
+  {
+   "ref": "Shabbat 19a:9",
+   "he": "ת\"ר אין צרין על עיירות של נכרים פחות מג' ימים קודם לשבת ואם התחילו אין מפסיקין וכן היה שמאי אומר (דברים כ, כ) עד רדתה אפי' בשבת:",
+   "en": "**The Sages taught** in a Tosefta: **One may not lay siege to cities of gentiles fewer than three days before Shabbat,** to avoid the need to desecrate Shabbat in establishing the siege. **And if they** already **began** establishing the siege fewer than three days before Shabbat, **they need not stop** all war-related actions even on Shabbat. **And so Shammai would say:** From that which is written: “And you should build a siege against the city that is waging war with you **until it falls”** (Deuteronomy 20:20), it is derived that the siege should be sustained “until it falls.” Consequently, the siege must continue **even on Shabbat.**"
+  },
+  {
+   "ref": "Shabbat 19a:10",
+   "he": "אמר רבן שמעון בן גמליאל נוהגין היו וכו': תניא א\"ר צדוק כך היה מנהגו של בית רבן גמליאל שהיו נותנין כלי לבן לכובס ג' ימים קודם לשבת וצבועים אפילו בע\"ש ומדבריהם למדנו שהלבנים קשים לכבסן יותר מן הצבועין",
+   "en": "We learned in the mishna that **Rabban Shimon ben Gamliel said:** The ancestral house of my father, the dynasty of Nesi’im from the house of Hillel, **was accustomed** to give its white clothes to a gentile launderer no fewer than three days before Shabbat. **It was taught** in the Tosefta that **Rabbi Tzadok said: This was the custom of the house of Rabban Gamliel: They would give white clothes to the** gentile **launderer three days before Shabbat, and** they would give him **colored** clothes **even on Shabbat eve.** The Gemara comments: **And from their statement we learned that white** garments **are more difficult to launder than colored ones,** as in white garments every stain is more conspicuous."
+  },
+  {
+   "ref": "Shabbat 19a:11",
+   "he": "אביי הוה יהיב ליה ההוא מנא דצביעא לקצרא אמר ליה כמה בעית עילויה א\"ל כדחיורא אמר ליה כבר קדמוך רבנן אמר אביי האי מאן דיהיב מנא לקצרא במשחא ניתיב ליה ובמשחא נשקול מיניה דאי טפי אפסדיה דמתחיה ואי בציר אפסדיה דכווציה:",
+   "en": "On a related note, the Gemara relates that **Abaye gave this dyed garment to the launderer.** Abaye **said to** the launderer: **How much do you want** as payment **to** wash **it?** The launderer **said to** Abaye: **Same as for a white** garment. Abaye **said to him:** You cannot deceive me in this matter, **as the Sages already preceded you,** as it was taught in the baraita which garment is more difficult to wash. On this topic, **Abaye said: One who gives clothing to the launderer, he should give** it to **him by measure and he should take** it back **from him by measure.** In **that** way, **if it is longer,** it is an indication that the launderer **caused him a loss** because **he stretched** the garment. **And if it is shorter, he** certainly **caused him a loss** because **he shrunk it.**"
+  },
+  {
+   "ref": "Shabbat 19a:12",
+   "he": "ושוין אלו ואלו שטוענין כו': מאי שנא כולהו דגזרו בהו ב\"ש ומ\"ש קורות בית הבד ועיגולי הגת דלא גזרו הנך דאי עביד להו בשבת מיחייב חטאת גזרו בהו ב\"ש ע\"ש עם חשכה קורות בית הבד ועיגולי הגת דאי עביד להו בשבת לא מיחייב חטאת לא גזרו",
+   "en": "We learned in the mishna that **these,** Beit Shammai, **and those,** Beit Hillel, **agree** that **one may load** the beam of the olive press and the circular wine press. The Gemara asks: **What is different about all** of the cases in the mishna, **where Beit Shammai issued a decree** prohibiting **them, and what is different about the beams of the olive press and the circular wine press that** Beit Shammai **did not issue a decree** prohibiting them? The Gemara answers: **Those** cases, **where if he performed them on Shabbat he is rendered liable** to bring **a sin-offering, Beit Shammai issued a decree** prohibiting **them** on **Shabbat eve at nightfall.** However, in the cases of **the beams of the olive press and the circular wine press,** where even **if he performed them on Shabbat he is not rendered liable** to bring **a sin-offering,** Beit Shammai **did not issue a decree.**"
+  },
+  {
+   "ref": "Shabbat 19a:13",
+   "he": "מאן תנא דכל מידי דאתי ממילא שפיר דמי אמר רבי יוסי (בר) חנינא רבי ישמעאל היא דתנן השום והבוסר והמלילות שרסקן מבעוד יום רבי ישמעאל אומר יגמור משתחשך ורבי עקיבא אומר",
+   "en": "The Gemara asks: **Who is the tanna** who holds that **anything that comes on its own,** and not as the result of an action, it may **well** be done on Shabbat? **Rabbi Yosei bar Ḥanina said: It is** the opinion of **Rabbi Yishmael, as we learned** in a mishna: With regard to **the garlic and the unripe** grapes, **and the stalks** of wheat **that he crushed while it was still day, Rabbi Yishmael says: He may** continue tending to them and **finish after it gets dark,** as after the crushing is completed these items are placed beneath a weight, so that the liquids will continue to seep out. **And Rabbi Akiva says:**"
+  }
+ ]
+}

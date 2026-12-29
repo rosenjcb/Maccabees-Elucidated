@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Sanhedrin 9:6",
+ "refs": [
+  "Mishnah Sanhedrin 9:6"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Sanhedrin_9%3A6",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Sanhedrin 9:6",
+   "he": "הגונב את הקסוה. והמקלל בקוסם. והבועל ארמית. קנאין פוגעין בו. כהן ששמש בטומאה אין אחיו הכהנים מביאין אותו לבית דין. אלא פרחי כהונה מוציאין אותו חוץ לעזרה. ומפציעין את מוחו בגזירין. זר ששמש במקדש. רבי עקיבא אומר בחנק. וחכמים אומרים בידי שמים:",
+   "en": "If one steals the sacred vessel called a “kasvah” (Numbers 4:7), or cursed by the name of an idol, or has sexual relations with an Aramean (non-Jewish) woman, he is punished by zealots. If a priest performed the temple service while impure, his fellow priests do not bring him to the court, but rather the young priests take him out into the courtyard and split his skull with clubs. A layman who performed the service in the Temple: Rabbi Akiva says: “He is strangled.” But the Sages say: “[His death is] at the hands of heaven.”"
+  }
+ ]
+}

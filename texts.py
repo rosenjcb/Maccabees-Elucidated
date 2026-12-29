@@ -3,8 +3,8 @@ import json
 import re
 
 
-def load(p):
-    return json.load(open(p, encoding="utf-8"))["text"][0]
+def load(p, chapter):
+    return json.load(open(p, encoding="utf-8"))["text"][chapter - 1]
 
 
 def clean_en(s):
@@ -18,10 +18,11 @@ def clean_he(s):
     return s.replace(" - ", " \u2014 ")
 
 
-def load_texts(en_path, he_path):
-    EN = [clean_en(v) for v in load(en_path)]
-    HE = [clean_he(v) for v in load(he_path)]
-    assert len(EN) == len(HE) == 62
+def load_texts(en_path, he_path, chapter):
+    """The chapter's verses, English and Hebrew, as lists (verse v is index v - 1)."""
+    EN = [clean_en(v) for v in load(en_path, chapter)]
+    HE = [clean_he(v) for v in load(he_path, chapter)]
+    assert len(EN) == len(HE) > 0, (chapter, len(EN), len(HE))
     return EN, HE
 
 
@@ -57,6 +58,9 @@ def check(EN, HE, SECTIONS, INTROS, A, FN):
         sec_text = " ".join(EN[v - 1] for v in range(a, b + 1))
         used = [False] * len(sec_text)
         for v in range(a, b + 1):
+            if v not in A:
+                problems.append(f"verse {v} missing")
+                continue
             if " ".join(h for h, _ in A[v]) != HE[v - 1]:
                 problems.append(f"Hebrew mismatch v{v}")
             for _, e in A[v]:
@@ -75,6 +79,12 @@ def check(EN, HE, SECTIONS, INTROS, A, FN):
         words = [w for w in re.split(r"\0+", leftover) if re.search(r"\w", w)]
         if words:
             problems.append(f"section {a}-{b}: English not used: {words}")
+    covered = [v for a, b in SECTIONS for v in range(a, b + 1)]
+    if covered != list(range(1, len(HE) + 1)):
+        problems.append(f"sections cover verses {covered[0]}-{covered[-1]} with gaps or overlaps, "
+                        f"not 1-{len(HE)}")
+    if len(INTROS) != len(SECTIONS):
+        problems.append(f"{len(INTROS)} introductions for {len(SECTIONS)} sections")
     cited = fn_order(SECTIONS, INTROS, A)
     if set(cited) - set(FN):
         problems.append(f"footnotes cited but not defined: {sorted(set(cited) - set(FN))}")

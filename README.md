@@ -1,11 +1,11 @@
 # Maccabees, Elucidated
 
-A typeset Hebrew–English edition of **I Maccabees, chapter 1**. It is laid out like the classic
+A typeset Hebrew–English edition of **I Maccabees**, chapters 1–2 so far. It is laid out like the classic
 elucidated Jewish editions: Hebrew text at the top of each page, a phrase-by-phrase English
 elucidation below it, and footnotes in two columns at the bottom.
 
-The finished book is [`I Maccabees 1 - elucidated.pdf`](I%20Maccabees%201%20-%20elucidated.pdf)
-(a title page and 12 pages, 6.5 × 9.75 in), typeset with LuaLaTeX.
+The book is [`I Maccabees - elucidated.pdf`](I%20Maccabees%20-%20elucidated.pdf)
+(6.5 × 9.75 in), typeset with LuaLaTeX. Each chapter starts on a new page.
 
 ## What the page looks like
 
@@ -18,8 +18,9 @@ The finished book is [`I Maccabees 1 - elucidated.pdf`](I%20Maccabees%201%20-%20
   - [Brackets] render Hebrew words that the English version has no equivalent for.
   - Plain type is explanation.
 - **Section introductions:** each section opens with a bracketed paragraph.
-- **Footnotes:** two columns, with Hebrew quotations, a chart of the Seleucid dates and a plan of
-  the Heichal. A diagram that doesn't fit on its page moves to the next one.
+- **Footnotes:** two columns, numbered from 1 in each chapter, with Hebrew quotations and the
+  occasional diagram (a chart of the Seleucid dates, a plan of the Heichal, the sons of Mattisyahu).
+  A diagram that doesn't fit on its page moves to the next one.
 
 ## Building it
 
@@ -39,11 +40,12 @@ You need:
 ```sh
 python -I fetch_texts.py     # optional: download data/en.json and data/he.json again
 python -I fetch_sources.py   # optional: download the source library in sources/ again
-python build.py              # -> "I Maccabees 1 - elucidated.pdf", plus build/pages/pNN.png previews
+python build.py              # -> "I Maccabees - elucidated.pdf", plus build/pages/pNNN.png previews
+python build.py --chapters 2 # only chapter 2, into build/book.pdf, for a quick look
 ```
 
 `build.py` prints a `CHECK:` line for anything wrong with the alignment. Today it prints one
-expected line: a single "And" in verse 10 isn't used. It prints a `QUOTE:` line for any Hebrew
+expected line: a single "And" in 1:10 isn't used. It prints a `QUOTE:` line for any Hebrew
 quotation in the notes that it can't find in `data/` or `sources/`; today there are none. It also
 prints the unused height on each page, and any line too long for its column. Use `python build.py --no-preview` to skip the
 previews.
@@ -52,7 +54,8 @@ previews.
 
 | File | What it does |
 |------|--------------|
-| `content.py` | The content: sections, phrase alignment, notes, section introductions, diagrams. |
+| `chapters/chNN.py` | One chapter's content: sections, phrase alignment, notes, section introductions, diagrams. |
+| `content.py` | Loads the chapters, and holds the closing sources paragraph. |
 | `texts.py` | Loads and normalizes the Sefaria texts, numbers the footnotes, and checks the alignment against the texts. |
 | `build.py` | Builds the PDF from start to finish. |
 | `make_tex.py` | Converts the content to LaTeX strings in `build/units.lua`. |
@@ -72,8 +75,9 @@ previews.
 - **Hebrew:** Yitzchak Seckel Fränkel, *Kesuvim Acharonim* (Leipzig, 1830), a translation of the
   Apocrypha into Hebrew. Public domain; digitized by Da'at and published by
   [Sefaria](https://www.sefaria.org/The_Book_of_Maccabees_I.1).
-- **English:** "Brenton's Septuagint — updated", published by Sefaria under
-  **CC BY-SA**. `data/en.json` and the PDF carry that license.
+- **English:** the version Sefaria publishes as "Brenton's Septuagint" (from Wikisource), with one
+  verse (2:57) from its "Brenton's Septuagint — updated"; both **CC BY-SA**. `data/en.json` and the
+  PDF carry that license.
 - The texts come from [Sefaria-Export](https://github.com/Sefaria/Sefaria-Export). That repository
   is now only an index; the files are in the public bucket at
   `storage.googleapis.com/sefaria-export`.
@@ -88,8 +92,9 @@ previews.
 ## Limitations
 
 - The Hebrew has no vowels, because Fränkel's text on Sefaria has none.
-- Only chapter 1 is done. Each chapter needs its own hand-made phrase alignment and notes.
+- Chapters 1–2 are done. Each chapter needs its own hand-made phrase alignment and notes.
 - The original Hebrew of I Maccabees is lost. Fränkel and Brenton both translate the Greek, so they
   sometimes differ, for example in verse 17.
-- Sefaria's verse numbers run to 62 and split verses 1–2 mid-sentence. Most English Bibles
-  number this chapter to 64.
+- Sefaria's verse numbers differ from those of most English Bibles (62 verses in chapter 1, not 64;
+  73 in chapter 2, not 70), and it splits some verses mid-sentence. The book follows Sefaria;
+  `sources/README.md` maps the numbers.

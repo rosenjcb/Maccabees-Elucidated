@@ -1,7 +1,8 @@
 -- Fills the pages of book.tex. It places one unit (a Hebrew phrase, its elucidation and its new
 -- footnotes) at a time, typesets the whole candidate page into a box and measures it; if it is
--- taller than \textheight, it undoes the unit and starts a new page with it. A footnote stays on the page of its first marker; a diagram that
--- does not fit moves to a later page. TeX does the line breaking, hyphenation and columns.
+-- taller than \textheight, it undoes the unit and starts a new page with it. A footnote stays on the
+-- page of its first marker; a diagram that does not fit moves to a later page. Each chapter starts a new
+-- page. TeX does the line breaking, hyphenation and columns.
 
 maccabees = maccabees or {}
 local M = maccabees
@@ -12,7 +13,10 @@ local TH = tex.dimen.textheight
 
 local function page_tex(pg, final)
   local s = { "\\setbox", TB, "=\\vbox", final and " to\\textheight" or "", "{\\pagesetup " }
-  if pg.first then s[#s + 1] = "\\opener " end
+  if pg.first then
+    local c = D.chapters[pg.ch]
+    s[#s + 1] = "\\opener{" .. c.he .. "}{" .. c.en .. "}"
+  end
   local heb, elu = {}, {}
   local hebpar, elupar = false, false
   for _, i in ipairs(pg.units) do
@@ -39,7 +43,7 @@ local function page_tex(pg, final)
   if #pg.items > 0 then
     local f = {}
     for _, it in ipairs(pg.items) do
-      if it.fn then f[#f + 1] = "\\fnitem{" .. it.fn .. "}{" .. D.fns[it.fn] .. "}"
+      if it.fn then f[#f + 1] = "\\fnitem{" .. D.fns[it.fn].n .. "}{" .. D.fns[it.fn].tex .. "}"
       else f[#f + 1] = D.figs[it.fig] end
     end
     s[#s + 1] = "\\fnblock{" .. table.concat(f) .. "}"
@@ -55,7 +59,7 @@ local function measure(pg)
 end
 
 local pages, placed, pending = {}, {}, {}
-local function newpage(first) return { first = first, units = {}, items = {} } end
+local function newpage(first, ch) return { first = first, ch = ch, units = {}, items = {} } end
 
 local function try_figs(pg)
   while #pending > 0 do
@@ -92,11 +96,12 @@ local function place(pg, i, force)
   return true
 end
 
-local function finish(pg)
+local function finish(pg, last)
   local gap = (TH - measure(pg)) / 65536   -- unused height on the page, in pt (reported below)
-  texio.write_nl("term and log", string.format("[paginate] page %d: %.1fpt unused", #pages + 1, gap))
+  texio.write_nl("term and log", string.format("[paginate] page %d (chapter %d): %.1fpt unused%s",
+    #pages + 1, pg.ch, gap, last and ", end of chapter" or ""))
   tex.runtoks(function() tex.sprint(page_tex(pg, true)) end)
-  pages[#pages + 1] = node.copy(tex.box[TB])
+  pages[#pages + 1] = { box = node.copy(tex.box[TB]), ch = pg.ch, first = pg.first }
 end
 
 -- Take back everything placed on pg since the snapshot s (units, footnotes, deferred diagrams).
@@ -114,18 +119,26 @@ end
 -- the unit after it don't both fit, the introduction moves to the next page, unless that would leave
 -- more than KEEP unused here; then it stays, as any other unit would.
 local KEEP = 30 * 65536
-local cur = newpage(true)
+local cur = newpage(true, D.units[1].ch)
 local i = 1
 while i <= #D.units do
+  if D.units[i].ch ~= cur.ch then
+    -- A new chapter: set any diagrams still waiting, then start the chapter on a new page.
+    while #pending > 0 do
+      try_figs(cur)
+      if #pending > 0 then finish(cur); cur = newpage(false, cur.ch); try_figs(cur) end
+    end
+    finish(cur, true); cur = newpage(true, D.units[i].ch)
+  end
   try_figs(cur)
-  if D.units[i].t == "intro" and i < #D.units and #cur.units > 0 then
+  if D.units[i].t == "intro" and i < #D.units and D.units[i + 1].ch == cur.ch and #cur.units > 0 then
     local s = snapshot(cur)
     if place(cur, i, false) and place(cur, i + 1, false) then
       i = i + 2
     else
       restore(cur, s)
       if TH - measure(cur) <= KEEP or not place(cur, i, false) then
-        finish(cur); cur = newpage(false)
+        finish(cur); cur = newpage(false, cur.ch)
       else
         i = i + 1
       end
@@ -133,18 +146,18 @@ while i <= #D.units do
   elseif place(cur, i, #cur.units == 0) then
     i = i + 1
   else
-    finish(cur); cur = newpage(false); try_figs(cur); place(cur, i, true); i = i + 1
+    finish(cur); cur = newpage(false, cur.ch); try_figs(cur); place(cur, i, true); i = i + 1
   end
 end
 while #pending > 0 do
   try_figs(cur)
-  if #pending > 0 then finish(cur); cur = newpage(false); try_figs(cur) end
+  if #pending > 0 then finish(cur); cur = newpage(false, cur.ch); try_figs(cur) end
 end
-finish(cur)
+finish(cur, true)
 
-function M.put(i) tex.box[PB] = pages[i] end
+function M.put(i) tex.box[PB] = pages[i].box end
 texio.write_nl("term and log", "[paginate] " .. #pages .. " pages")
-tex.sprint("\\thispagestyle{empty}")
-for i = 1, #pages do
-  tex.sprint("\\directlua{maccabees.put(" .. i .. ")}\\box\\pagebox\\newpage")
+for i = 1, #pages do  -- a chapter's first page has no running head
+  tex.sprint((pages[i].first and "\\thispagestyle{empty}" or "") .. "\\setchap{" ..
+    D.chapters[pages[i].ch].he .. "}\\directlua{maccabees.put(" .. i .. ")}\\box\\pagebox\\newpage")
 end

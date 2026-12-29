@@ -137,12 +137,26 @@ CATALOGUE = [
          bears_on="1:1-62",
          about="Every Scripture verse the chapter 1 notes quote or cite, outside Daniel, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-2", versions=TANAKH,
+         title="Verses cited in the notes to chapter 2",
+         refs=["I Chronicles 24:7", "Judges 4:21", "Lamentations 1:1", "Lamentations 1:6", "Lamentations 2:11",
+               "Jeremiah 48:15", "Genesis 27:46", "Psalms 114:1", "Exodus 32:26", "Numbers 25:6-15",
+               "Esther 8:11", "Esther 9:16", "Genesis 15:6", "Genesis 22:1", "Genesis 45:9", "Numbers 13:30",
+               "Numbers 14:6-9", "Numbers 14:24", "Numbers 32:12", "Joshua 14:13-14", "Psalms 101:6",
+               "II Samuel 7:16", "I Kings 19:10", "II Kings 2:11", "Daniel 1:6", "Daniel 3:19-27",
+               "Daniel 6:17-24", "Psalms 32:10", "Jeremiah 9:21", "Isaiah 51:8", "Psalms 146:4",
+               "Deuteronomy 20:19-20", "Leviticus 18:5", "Judges 12:3", "Judges 2:10", "Exodus 16:27-28",
+               "Numbers 9:10", "II Kings 19:3"],
+         bears_on="2:1-73",
+         about="Every Scripture verse the chapter 2 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
-         refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22"],
+         refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11"],
          versions={"he": ("hebrew", [])},
-         title="Rashi and Radak on verses cited in chapter 1", bears_on="1:19 (elephants)",
+         title="Rashi and Radak on verses cited in the notes", bears_on="1:19 (elephants); 2:66-70",
          about="Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, "
-               "“elephant's tooth.”"),
+               "“elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting "
+               "the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them."),
 
     # --- Mishnah --------------------------------------------------------------------------------------
     dict(path="mishnah/middot-1-6", refs=["Mishnah Middot 1:6"], versions=MISHNAH, title="Mishnah Middos 1:6",
@@ -185,6 +199,19 @@ CATALOGUE = [
     dict(path="mishnah/sotah-9-10", refs=["Mishnah Sotah 9:10"], versions=MISHNAH, title="Mishnah Sotah 9:10",
          bears_on="chapters 13-16",
          about="The ordinances of Yochanan Kohen Gadol."),
+
+    dict(path="mishnah/pesachim-9-2", refs=["Mishnah Pesachim 9:2"], versions=MISHNAH,
+         title="Mishnah Pesachim 9:2", bears_on="2:1",
+         about="The “distant journey” that puts off the pesach offering is, for Rabbi Akiva, “from Modiin "
+               "outward” (מן המודיעים ולחוץ): Modiin as a measure of distance from Jerusalem."),
+    dict(path="mishnah/chagigah-3-5", refs=["Mishnah Chagigah 3:5"], versions=MISHNAH,
+         title="Mishnah Chagigah 3:5", bears_on="2:1",
+         about="Potters are believed about the purity of earthenware “from Modiin inward” (מן המודיעית "
+               "ולפנים), but not beyond it."),
+    dict(path="mishnah/sanhedrin-9-6", refs=["Mishnah Sanhedrin 9:6"], versions=MISHNAH,
+         title="Mishnah Sanhedrin 9:6", bears_on="2:24-27",
+         about="One who cohabits with a gentile woman: “zealots may strike him” (קנאין פוגעין בו), the law "
+               "of Pinchas and Zimri."),
 
     # --- Tosefta and Yerushalmi -----------------------------------------------------------------------
     dict(path="tosefta/sukkah-4-28", refs=["Tosefta Sukkah (Lieberman) 4:28"],
@@ -252,6 +279,24 @@ CATALOGUE = [
          bears_on="background to 1:14-17",
          about="“Cursed is one who teaches his son Greek wisdom,” said at the siege during the Hasmonean "
                "civil war, generations after our chapter; and Greek language as distinct from Greek wisdom."),
+
+    dict(path="bavli/shabbat-19a", refs=["Shabbat 19a"], versions=TALMUD, title="Bavli Shabbos 19a",
+         bears_on="2:32-44",
+         about="A siege of gentile towns is not begun less than three days before Shabbos, but once begun it "
+               "goes on; Shammai read “until it falls” (Devarim 20:20) as “even on Shabbos.”"),
+    dict(path="bavli/eruvin-45a", refs=["Eruvin 45a"], versions=TALMUD, title="Bavli Eruvin 45a",
+         bears_on="2:32-44",
+         about="Gentiles besieging Jewish towns: for money, one does not take up arms on Shabbos; for lives, "
+               "or at a town near the border even for straw, one goes out armed and desecrates Shabbos. David "
+               "at Keilah."),
+    dict(path="bavli/yoma-85b", refs=["Yoma 85b"], versions=TALMUD, title="Bavli Yoma 85b",
+         bears_on="2:32-44",
+         about="Why saving life overrides Shabbos: “desecrate one Shabbos for him, that he may keep many” "
+               "(R. Shimon ben Menasya), and Shmuel's “live by them (Vayikra 18:5), and not die by them.”"),
+    dict(path="bavli/sanhedrin-82a-82b", refs=["Sanhedrin 82a", "Sanhedrin 82b"], versions=TALMUD,
+         title="Bavli Sanhedrin 82a-82b", bears_on="2:24-27, 56",
+         about="Pinchas and Zimri: one who comes to ask whether he may strike is not told to (הבא לימלך "
+               "אין מורין לו); Zimri's names; the miracles done for Pinchas."),
 
     # --- Midrash and chronology -----------------------------------------------------------------------
     dict(path="midrash/bereshit-rabbah-2-4", refs=["Bereshit Rabbah 2:4"],
@@ -571,6 +616,23 @@ example, Fränkel's v. 8 begins with the end of Rahlfs v. 5, and Fränkel's vv. 
 | 16 | 12-13 | | | | | | |
 | 17 | 14-15 | | | | | | |
 | 18-22 | 16-20 | | | | | | |
+
+## Verse map, I Maccabees 2
+
+Sefaria numbers 73 verses; Rahlfs and most English Bibles number 70.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1-2 | | 25-26a | 24 | | 42-45 | 39-42 |
+| 3 | 3-4 | | 26b | 25 | | 46 | 43-44 |
+| 4-15 | 5-16 | | 27-29 | 26-28 | | 47 | 45-46 |
+| 16-17a | 17 | | 30-31a | 29 | | 48-49 | 47-48 |
+| 17b-18 | 18 | | 31b | 30 | | 50-51 | 49 |
+| 19-20 | 19 | | 32-33a | 31 | | 52-71 | 50-69 |
+| 21-24 | 20-23 | | 33b-34a | 32 | | 72-73 | 70 |
+| | | | 34b-35 | 33 | | | |
+| | | | 36-39 | 34-37 | | | |
+| | | | 40-41 | 38 | | | |
 
 ## Not here yet
 

@@ -1,0 +1,29 @@
+{
+ "title": "Mishnah Chagigah 3:5",
+ "refs": [
+  "Mishnah Chagigah 3:5"
+ ],
+ "url": "https://www.sefaria.org/Mishnah_Chagigah_3%3A5",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Mishnah, ed. Romm, Vilna 1913",
+   "license": "Public Domain",
+   "source": "https://www.nli.org.il/he/books/NNL_ALEPH001741739",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "Mishnah Yomit by Dr. Joshua Kulp",
+   "license": "CC-BY",
+   "source": "http://learn.conservativeyeshiva.org/mishnah/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Mishnah Chagigah 3:5",
+   "he": "מן המודיעית ולפנים. נאמנין על כלי חרס. מן המודיעית ולחוץ אין נאמנין. כיצד. הקדר שהוא מוכר הקדירות. נכנס לפנים מן המודיעית. הוא הקדר. והן הקדירות. והן הלוקחים נאמן. יצא. אינו נאמן:",
+   "en": "From Modi’im inwards [the potters] are trusted in regard to [the purity of] earthenware vessels; from Modi'im outwards they are not trusted. How so? A potter who sells the pots entered inwards of Modi'im, then the same potter, the same pots and the same buyers are trusted [to be pure]. But if he went out [from Modi’im outwards] he is not trusted."
+  }
+ ]
+}

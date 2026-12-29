@@ -1,7 +1,9 @@
-"""Write build/units.lua: the edition's content (from content.py) converted to LaTeX strings, for the
-page filler in paginate.lua. build.py runs this.
+"""Write build/units.lua: the edition's content (chapters/chNN.py, via content.py) converted to LaTeX
+strings, for the page filler in paginate.lua, and build/meta.tex, the title page's chapter line and the PDF
+title. build.py runs this.
 
-usage: python -I make_tex.py
+usage: python -I make_tex.py            (every chapter in chapters/)
+       python -I make_tex.py 2  /  2-4  (only those chapters, for a quick look at them)
 """
 import html
 import pathlib
@@ -10,13 +12,14 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))  # this repo's own modules (-I leaves the script folder off the path)
-from content import A, END, FIGS, FN, INTROS, SECTIONS  # noqa: E402
+from chapters import EN_ORDINAL, HE_ORDINAL  # noqa: E402
+from content import CHAPTERS, END  # noqa: E402
 from texts import check, fn_order, gem, load_texts  # noqa: E402
 
-EN, HE = load_texts(ROOT / "data" / "en.json", ROOT / "data" / "he.json")
-for p in check(EN, HE, SECTIONS, INTROS, A, FN):
-    print("CHECK:", p)
-fn_num = fn_order(SECTIONS, INTROS, A)
+if len(sys.argv) > 1:
+    a, _, b = sys.argv[1].partition("-")
+    CHAPTERS = {n: m for n, m in CHAPTERS.items() if int(a) <= n <= int(b or a)}
+    assert CHAPTERS, f"no chapters in {sys.argv[1]}"
 
 SPECIAL = {"\\": r"\textbackslash{}", "&": r"\&", "%": r"\%", "$": r"\$", "#": r"\#", "_": r"\_",
            "{": r"\{", "}": r"\}", "~": r"\textasciitilde{}", "^": r"\textasciicircum{}"}
@@ -30,8 +33,8 @@ def X(s):
 TOK = re.compile(r"«(.*?)»|\{fn:(\w+)\}|%H%")
 
 
-def conv(s):
-    """Alignment markup -> LaTeX, plus the footnote numbers it cites."""
+def conv(s, fn_num, ch):
+    """Alignment markup -> LaTeX, plus the footnotes it cites (as global ids, chapter * 1000 + number)."""
     out, fns, pos = [], [], 0
     for m in TOK.finditer(s):
         out.append(X(s[pos:m.start()]))
@@ -39,7 +42,7 @@ def conv(s):
             out.append(r"\textbf{" + X(m.group(1)) + "}")
         elif m.group(2):
             n = fn_num[m.group(2)]
-            fns.append(n)
+            fns.append(ch * 1000 + n)
             out.append(rf"\fnref{{{n}}}")
         else:
             out.append(r"\Hashem{}")
@@ -51,11 +54,16 @@ def conv(s):
 TAG = re.compile(r'<(/?)(i|b|span)((?:\s[^>]*)?)>')
 
 
+def XH(s):
+    """Escape note text for LaTeX; %H% is HASHEM, as in the alignment markup."""
+    return X(s).replace(r"\%H\%", r"\Hashem{}")
+
+
 def html2tex(s):
     """The small HTML subset used in content.py (<i>, <b>, Hebrew span) -> LaTeX."""
     out, pos = [], 0
     for m in TAG.finditer(s):
-        out.append(X(html.unescape(s[pos:m.start()])))
+        out.append(XH(html.unescape(s[pos:m.start()])))
         close, tag, attrs = m.groups()
         if close:
             out.append("}")
@@ -68,33 +76,42 @@ def html2tex(s):
         else:
             sys.exit(f"unsupported tag: {m.group(0)}")
         pos = m.end()
-    out.append(X(html.unescape(s[pos:])))
+    out.append(XH(html.unescape(s[pos:])))
     return "".join(out)
 
 
-# paginate.lua hands each page to TeX as one line, so a "%" would comment out the rest of the page:
-# drop the comment-style line ends and join the lines.
-FIG_TEX = {k: re.sub(r"%\n", "", v).replace("\n", " ") for k, v in FIGS.items()}
-assert not any("%" in v for v in FIG_TEX.values())
-
-units = []
-for si, (a, b) in enumerate(SECTIONS):
-    tex, fns = conv(INTROS[si])
-    units.append({"t": "intro", "en": tex, "he": "", "fns": fns, "sec": False})
-    first = True
-    for v in range(a, b + 1):
-        for i, (h, e) in enumerate(A[v]):
-            e_tex, fns = conv(e)
-            hp = re.sub(r"[\s,.:;—]+$", "", h)
-            en = (rf"\vn{{{v}}}" if i == 0 else "") + rf"\hp{{{X(hp)}}} — " + e_tex
-            words = X(h).split(" ", 1)
-            he = (rf"\open{{{words[0]}}} " + (words[1] if len(words) > 1 else "")) if first else X(h)
-            if i == 0:
-                he = rf"\hv{{{gem(v)}}}" + he
-            he += "".join(rf"\hsup{{{n}}}" for n in fns)
-            units.append({"t": "u", "en": en, "he": he, "fns": fns, "sec": first})
-            first = False
-units.append({"t": "end", "en": html2tex(END), "he": "", "fns": [], "sec": False})
+units, notes, figs = [], {}, {}
+for ch, C in CHAPTERS.items():
+    EN, HE = load_texts(ROOT / "data" / "en.json", ROOT / "data" / "he.json", ch)
+    for p in check(EN, HE, C.SECTIONS, C.INTROS, C.A, C.FN):
+        print(f"CHECK: chapter {ch}: {p}")
+    fn_num = fn_order(C.SECTIONS, C.INTROS, C.A)
+    for k, n in fn_num.items():
+        if k in C.FN:
+            text = re.sub(r"\{ref:(\w+)\}", lambda m: str(fn_num[m.group(1)]), C.FN[k])
+            notes[ch * 1000 + n] = (n, html2tex(text))
+    # paginate.lua hands each page to TeX as one line, so a "%" would comment out the rest of the page:
+    # drop the comment-style line ends and join the lines.
+    for k, v in C.FIGS.items():
+        figs[ch * 1000 + fn_num[k]] = re.sub(r"%\n", "", v).replace("\n", " ")
+    assert not any("%" in v for v in figs.values())
+    for si, (a, b) in enumerate(C.SECTIONS):
+        tex, fns = conv(C.INTROS[si], fn_num, ch)
+        units.append({"t": "intro", "ch": ch, "en": tex, "he": "", "fns": fns, "sec": False})
+        first = True
+        for v in range(a, b + 1):
+            for i, (h, e) in enumerate(C.A.get(v, [])):
+                e_tex, fns = conv(e, fn_num, ch)
+                hp = re.sub(r"[\s,.:;—]+$", "", h)
+                en = (rf"\vn{{{v}}}" if i == 0 else "") + rf"\hp{{{X(hp)}}} — " + e_tex
+                words = X(h).split(" ", 1)
+                he = (rf"\open{{{words[0]}}} " + (words[1] if len(words) > 1 else "")) if first else X(h)
+                if i == 0:
+                    he = rf"\hv{{{gem(v)}}}" + he
+                he += "".join(rf"\hsup{{{n % 1000}}}" for n in fns)
+                units.append({"t": "u", "ch": ch, "en": en, "he": he, "fns": fns, "sec": first})
+                first = False
+units.append({"t": "end", "ch": max(CHAPTERS), "en": html2tex(END), "he": "", "fns": [], "sec": False})
 
 
 def lua_str(s):
@@ -102,24 +119,37 @@ def lua_str(s):
     return "[==[" + s + "]==]"
 
 
-out = ["return {", "units = {"]
+out = ["return {", "chapters = {"]
+for ch in CHAPTERS:
+    w = EN_ORDINAL[ch]
+    en = w[0] + r"\fakesc{" + w[1:].upper() + "}"
+    out.append(f"  [{ch}] = {{he={lua_str(HE_ORDINAL[ch])}, en={lua_str(en)}}},")
+out.append("},")
+out.append("units = {")
 for u in units:
     fns = ", ".join(str(n) for n in u["fns"])
-    out.append(f'  {{t="{u["t"]}", sec={str(u["sec"]).lower()}, fns={{{fns}}}, '
+    out.append(f'  {{t="{u["t"]}", ch={u["ch"]}, sec={str(u["sec"]).lower()}, fns={{{fns}}}, '
                f'en={lua_str(u["en"])}, he={lua_str(u["he"])}}},')
 out.append("},")
 out.append("fns = {")
-for k, n in sorted(fn_num.items(), key=lambda kv: kv[1]):
-    text = re.sub(r"\{ref:(\w+)\}", lambda m: str(fn_num[m.group(1)]), FN[k])
-    out.append(f"  [{n}] = {lua_str(html2tex(text))},")
+for gid, (n, tex) in sorted(notes.items()):
+    out.append(f"  [{gid}] = {{n={n}, tex={lua_str(tex)}}},")
 out.append("},")
 out.append("figs = {")
-for k, tex in FIG_TEX.items():
-    out.append(f"  [{fn_num[k]}] = {lua_str(tex)},")
+for gid, tex in sorted(figs.items()):
+    out.append(f"  [{gid}] = {lua_str(tex)},")
 out.append("},")
 out.append("}")
 
 dest = ROOT / "build" / "units.lua"
 dest.parent.mkdir(exist_ok=True)
 dest.write_text("\n".join(out) + "\n", encoding="utf-8")
-print("wrote", dest, len(units), "units,", len(fn_num), "footnotes")
+# The title page names the chapters in the book until it has all sixteen.
+chs = sorted(CHAPTERS)
+span = "" if chs == list(range(1, 17)) else (
+    f"Chapter {EN_ORDINAL[chs[0]]}" if len(chs) == 1 else f"Chapters {chs[0]}–{chs[-1]}")
+title = "I Maccabees - elucidated" + (f", {span}" if span else "")
+(ROOT / "build" / "meta.tex").write_text(
+    f"\\newcommand\\chapspan{{{span}}}\n\\pdfextension info{{/Title ({title.replace('–', '-')})}}\n",
+    encoding="utf-8")
+print("wrote", dest, len(units), "units,", len(notes), "footnotes,", f"chapters {chs[0]}-{chs[-1]}")

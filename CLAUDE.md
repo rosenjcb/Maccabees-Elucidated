@@ -9,10 +9,13 @@ pitfalls already hit.
 - **The deliverable is a PDF** that closely copies the page structure of an ArtScroll elucidated
   edition (Schottenstein style). It is not a web page and not a Claude artifact. Don't publish
   artifacts for this project.
-- **One PDF in the repo:** `I Maccabees 1 - elucidated.pdf`, the finished book, typeset with
-  LuaLaTeX. Everything else in the repo is source or scripts. Don't commit other PDFs, previews or
-  build output. (An earlier version laid the pages out in Chrome; the owner chose LaTeX for its
-  better line breaking and fuller pages, and that version was removed.)
+- **One PDF in the repo:** `I Maccabees - elucidated.pdf`, the book, typeset with LuaLaTeX. It holds
+  every chapter written so far, each starting on a new page. Everything else in the repo is source
+  or scripts. Don't commit other PDFs, previews or build output. (An earlier version laid the pages
+  out in Chrome; the owner chose LaTeX for its better line breaking and fuller pages, and that
+  version was removed.)
+- **The owner wants every chapter done, one commit per chapter,** pushed to GitHub after each
+  (`git push origin main`): the chapter's content, any new sources, and the rebuilt PDF together.
 - The reference layout, from the owner's sample scans:
   - The running head: page number and an ornament with the Hebrew book title, and the section title.
   - Vocalized Hebrew at the top, containing exactly the phrases elucidated on that page.
@@ -87,25 +90,30 @@ notes**: it lists each file, the verses of I Maccabees it bears on, what it says
   (the Davidson Talmud English, the Touger Rambam, the Torat Emet Midrash Rabbah) are for study only:
   translate quotations yourself. The ancient texts themselves are not under copyright.
 
-## Where the content lives: `content.py`
+## Where the content lives: `chapters/`
+
+Each chapter is a module, `chapters/ch01.py`, `chapters/ch02.py`, ..., found by `chapters.load()`.
+`content.py` loads them all as `CHAPTERS` and holds `END`, the closing sources paragraph, which
+prints once, after the last chapter. A chapter module defines:
 
 | Name | Holds |
 |------|-------|
 | `SECTIONS` | Verse ranges. Each section begins a new paragraph and gets a large bold first word in the Hebrew. |
 | `INTROS` | One bracketed introduction per section; the first is the chapter introduction. |
 | `A` | Verse number → list of `(Hebrew phrase, English markup)` units, in Hebrew order. A unit is the smallest piece the paginator will move. |
-| `FN` | Footnote text by key. Cite a note in the markup with `{fn:key}`; numbers are assigned in order of first citation. Write `{ref:key}` inside a note to print another note's number. |
+| `FN` | Footnote text by key. Keys belong to the chapter, and notes are numbered from 1 in each chapter. Cite a note in the markup with `{fn:key}`; numbers are assigned in order of first citation. Write `{ref:key}` inside a note to print another note's number. |
 | `FIGS` | Diagrams attached to a footnote key, written in LaTeX (a `tabular` and a TikZ picture). They are placed separately from the note's text, so a diagram can move to the next page. |
-| `END` | The closing sources paragraph. |
 
-English markup: `«...»` is bold Brenton text, `{fn:key}` is a footnote marker, `%H%` is HASHEM.
-Everything else is escaped as plain text. Notes (`FN`, `INTROS`, `END`) use a small HTML subset:
+English markup: `«...»` is bold Brenton text, `{fn:key}` is a footnote marker, `%H%` is HASHEM (in
+notes too). Everything else is escaped as plain text. Notes (`FN`, `INTROS`, `END`) use a small HTML subset:
 `<i>`, `<b>` and `<span lang="he" dir="rtl">` (from `he()`). `make_tex.py` converts exactly these
 and stops on any other tag, so add a conversion there before you use a new one.
 
 ## How the book is built
 
-`python build.py` runs everything (not with `-I`: its last step, `preview.py`, needs Playwright):
+`python build.py` runs everything (not with `-I`: its last step, `preview.py`, needs Playwright).
+`python build.py --chapters 2` (or `2-4`) builds only those chapters into `build/book.pdf`, for a
+quick look while writing one; it leaves the book's PDF alone. The full book takes a few minutes.
 
 1. `fetch_fonts.py`, if `fonts/` is missing: Frank Ruhl Libre and STIX Two Text as static TTFs.
 2. `make_tex.py`: runs the text checks and turns each unit into two LaTeX strings, its Hebrew for
@@ -119,22 +127,23 @@ and stops on any other tag, so add a conversion there before you use a new one.
    `\textheight`. If the page is too tall, the unit is taken back and starts the next page. A
    footnote always stays on the page of its first marker; only diagrams move to a later page. A
    section introduction is kept with the unit after it, so that it doesn't end a page alone, unless
-   moving it would leave more than 30pt unused. The
-   footnotes are set in one column, then split into two columns of nearly equal height with
-   `\vsplit`.
-4. The PDF is copied to `I Maccabees 1 - elucidated.pdf`, the only PDF in the repo, and
-   `preview.py` renders its pages to `build/pages/pNN.png`.
+   moving it would leave more than 30pt unused. Each chapter starts a new page, with its opener
+   and no running head. The footnotes are set in one column, then split into two columns of nearly
+   equal height with `\vsplit`; a diagram taller than half the notes makes its column the longer.
+4. The PDF is copied to `I Maccabees - elucidated.pdf`, the only PDF in the repo, and
+   `preview.py` renders its pages to `build/pages/pNNN.png` (p001 is the title page).
 
 ## Checking your work
 
-1. Run `python build.py`. The only `CHECK:` line should be the known "And" in verse 10. There
+1. Run `python build.py`. The only `CHECK:` line should be the known "And" in 1:10. There
    should be no `QUOTE:`, `Overfull` or `font shape missing` lines.
-2. It prints the unused height on each page. More than about 30pt on any page but the last means
-   something needs fixing: usually a long footnote, or a diagram that should move on.
+2. It prints the unused height on each page. More than about 30pt on any page but the last of a
+   chapter means something needs fixing: usually a long footnote (shorten it, or move its marker),
+   a diagram that should move on, or a long unit that could be split in two.
 3. **Look at the previews** in `build/pages/` with the Read tool: at least the title page, the
    opener, any page with a diagram, and the last page. Check for overlapping labels in diagrams,
    and for Hebrew and English running into each other. For detail, render larger:
-   `python preview.py "I Maccabees 1 - elucidated.pdf" build/zoom 3`.
+   `python preview.py "I Maccabees - elucidated.pdf" build/zoom 3 5-7` (pages 5 to 7).
 4. Commit the rebuilt PDF together with the source changes.
 
 ## Pitfalls already hit
@@ -155,7 +164,7 @@ and stops on any other tag, so add a conversion there before you use a new one.
   `{\fontsize{54}{60}\selectfont ...\par}`. Otherwise the line keeps the surrounding line spacing,
   and big type overlaps the line above.
 - The `article` class in `twoside` mode doesn't reset the page number after the title page;
-  `book.tex` sets it to 1 so that the chapter opens on a right-hand page 1.
+  `book.tex` sets it to 1 so that chapter 1 opens on a right-hand page 1.
 - MiKTeX was installed per user with winget. A shell opened before the install doesn't have it on
   `PATH`, so `build.py` falls back to `%LOCALAPPDATA%\Programs\MiKTeX\miktex\bin\x64`.
 - `preview.py` loads pdf.js from cdnjs, so it needs internet access.
@@ -170,19 +179,28 @@ and stops on any other tag, so add a conversion there before you use a new one.
   `fetch_sources.py` does. Wikimedia also rate-limits bursts of API calls: fetch one page at a time.
 - Sefaria's I Maccabees numbering is not the standard one (see "The source library"). A reference
   remembered from an English Bible will often be a verse or two off here: look it up in `data/`.
-- The Sefaria "merged" English splits verse 1 mid-sentence ("…the Makedonian, son" / "of
-  Philippos…"). Align by sense across the two verses, as `A[1]` and `A[2]` do.
+- The Sefaria "merged" English splits verses mid-sentence (1:1-2: "…the Makedonian, son" / "of
+  Philippos…"). Align by sense across the two verses, as chapter 1's `A[1]` and `A[2]` do. Fränkel
+  and Brenton also often say different things in a verse: chunks of Brenton may move to another
+  verse of the same section, as in 2:6-7 and 2:21-23.
+- The English is the version Sefaria calls "Brenton's Septuagint" (from Wikisource), except 2:57,
+  which Sefaria's merged text takes from "Brenton's Septuagint -- updated". `END` says so. If a later
+  chapter mixes versions too, say so there.
+- Bold chunks must match Brenton exactly, punctuation included: put a comma that Brenton lacks
+  outside the `«»`. Brenton uses curly apostrophes (`king’s`).
 
 ## Adding another chapter
 
-`texts.load_texts` currently reads chapter index `[0]` and asserts that there are 62 verses. To
-add chapter N:
+1. Read the chapter in both texts side by side (`texts.load_texts(en, he, N)`), and the Greek in
+   `sources/maccabees/1-maccabees-greek-rahlfs.json`.
+2. Look up its parallels in `sources/` (Josephus, II Maccabees, the rabbinic texts) and fetch what's
+   missing: a `verses-cited-in-chapter-N` entry for the Scripture the notes cite, and the rabbinic
+   passages. Add the chapter's verse map (Sefaria to Rahlfs) to `README_TAIL` in `fetch_sources.py`.
+3. Write `chapters/chNN.py`: `SECTIONS`, `INTROS`, `A`, `FN` and any `FIGS`. The chapter's Hebrew
+   and English ordinals for the opener and running head are in `chapters/__init__.py`.
+4. `python build.py --chapters N` until there are no `CHECK:` or `QUOTE:` lines and no page but the
+   last has more than 30pt unused; look at the previews.
+5. Build the whole book with `python build.py`, then commit and push.
 
-1. Generalize `load()` and `load_texts()` to take the chapter number and drop the hard-coded 62.
-2. Write `SECTIONS`, `INTROS`, `A` and `FN` for that chapter, in their own module or file.
-3. Change the chapter's Hebrew ordinal, for example "פרק שני", and its English name in
-   `book.tex`: `\chaptitle` (running head), `\opener` and the title page.
-4. Get the build checks to pass, then look at the previews.
-5. Decide with the owner whether each chapter gets its own PDF or the chapters share one book.
-
-Keep each chapter's content separate, so that the checks can confirm every verse.
+The title page lists the chapters in the book ("Chapters 1–2") until all sixteen are done; the
+PDF's title says the same (`build/meta.tex`, written by `make_tex.py`).

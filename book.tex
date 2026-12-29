@@ -1,4 +1,4 @@
-% The elucidated I Maccabees 1. Build with: python build.py  (make_tex.py, then lualatex, then page previews)
+% The elucidated I Maccabees. Build with: python build.py  (make_tex.py, then lualatex, then page previews)
 % The pages are assembled by paginate.lua; this file sets up fonts, sizes and the building blocks.
 \documentclass[twoside]{article}
 \usepackage[paperwidth=6.5in,paperheight=9.75in,top=0.5in,bottom=0.6in,inner=0.8in,outer=0.62in,
@@ -21,7 +21,8 @@
 % ---- running heads: page number + ornament + book title on the outer edge, chapter on the inner
 \newcommand\orn{\raisebox{1.2pt}{\rotatebox{45}{\rule{3.6pt}{3.6pt}}}}
 \newcommand\booktitle{\foreignlanguage{hebrew}{\bfseries ספר מקבים א}}
-\newcommand\chaptitle{\foreignlanguage{hebrew}{פרק ראשון}}
+\newcommand\chaptitle{}% set for each page by paginate.lua: \setchap{<Hebrew ordinal>}
+\newcommand\setchap[1]{\gdef\chaptitle{\foreignlanguage{hebrew}{פרק #1}}}
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand\headrulewidth{0pt}
@@ -45,13 +46,13 @@
 
 % ---- page blocks (paginate.lua puts these into one box per page)
 \newbox\trialbox \newbox\pagebox
-\newbox\fnall \newbox\fncolA \newbox\fncolB \newdimen\fnh \newdimen\fncolw
+\newbox\fnall \newbox\fncolA \newbox\fncolB \newbox\fntmp \newdimen\fnh \newdimen\fncolw
 \newcommand\pagesetup{\parskip=0pt\relax\hsize=\textwidth\relax\linewidth=\textwidth}
-\newcommand\opener{%
+\newcommand\opener[2]{% #1 Hebrew ordinal, #2 English ordinal (first letter, then \fakesc{...})
   \vbox{\centering
     \rule{0.55\textwidth}{1.6pt}\par\vskip-1.6pt\rule{0.55\textwidth}{0pt}\par
-    \vskip6pt{\foreignlanguage{hebrew}{\fontsize{27}{30}\selectfont\bfseries פרק ראשון}}\par
-    \vskip2pt{\fontsize{10.5}{12}\selectfont\addfontfeatures{LetterSpace=6}C\fakesc{HAPTER} O\fakesc{NE}}\par
+    \vskip6pt{\foreignlanguage{hebrew}{\fontsize{27}{30}\selectfont\bfseries פרק #1}}\par
+    \vskip2pt{\fontsize{10.5}{12}\selectfont\addfontfeatures{LetterSpace=6}C\fakesc{HAPTER} #2}\par
     \vskip5pt\rule{0.55\textwidth}{.5pt}\par}\vskip10pt}
 \newcommand\hebblock[1]{%
   \begin{otherlanguage}{hebrew}\fontsize{15}{22.5}\selectfont
@@ -67,22 +68,25 @@
   \fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\centering
     {\fontsize{7.4}{9}\selectfont\bfseries #1}\par\vskip3pt #2\par
     \ifx&#3&\else\vskip2pt{\fontsize{7.2}{8.6}\selectfont\itshape #3}\par\fi}}\par\vskip4pt}
-% Footnotes: typeset in one column, then split into two columns of (nearly) equal height.
+% Footnotes: typeset in one column, then split into two columns of (nearly) equal height. A diagram taller
+% than half the notes can't be split, so its column is allowed to run longer than the other.
 \newcommand\fnblock[1]{%
   \fncolw=\dimexpr(\textwidth-0.24in)/2\relax
   \setbox\fnall=\vbox{\hsize=\fncolw\linewidth=\fncolw\parskip=0pt\parindent=1em
-    \fontsize{8.3}{11}\selectfont\tolerance=1000\emergencystretch=3em #1}%
+    \fontsize{8.3}{11}\selectfont\tolerance=1000\emergencystretch=3em
+    \prevdepth=0pt #1}% first baseline 11pt down, as in the second column (\splittopskip)
   \fnh=\dimexpr(\ht\fnall+\dp\fnall)/2\relax
-  {\vbadness=10000 \splittopskip=8pt \splitmaxdepth=3pt
+  {\vbadness=10000 \vfuzz=\maxdimen \splittopskip=11pt \splitmaxdepth=3pt
    \loop
      \setbox\fncolB=\copy\fnall
      \setbox\fncolA=\vsplit\fncolB to \fnh
      \ifdim\dimexpr\ht\fncolB+\dp\fncolB>\fnh \advance\fnh by 1pt \repeat
    \global\setbox\fncolA=\box\fncolA \global\setbox\fncolB=\box\fncolB}%
-  \vskip8pt\hrule height .6pt\vskip5pt
+  \setbox\fntmp=\vbox{\unvcopy\fncolA}\ifdim\ht\fntmp>\fnh \fnh=\ht\fntmp\fi
+  \vskip8pt\hrule height .6pt
   \hbox to\textwidth{\vtop to\fnh{\unvbox\fncolA\vss}\hfil\vtop to\fnh{\unvbox\fncolB\vss}}}
 
-\pdfextension info{/Title (I Maccabees 1 - elucidated)}
+\input{build/meta.tex}% \chapspan (the chapters in the book) and the PDF title, from make_tex.py
 
 \begin{document}
 \begin{titlepage}\centering
@@ -92,10 +96,10 @@
   \rule{1.9in}{.8pt}\par\vskip1.6pt\rule{1.9in}{.8pt}\par\vskip16pt
   {\fontsize{15}{18}\selectfont\addfontfeatures{LetterSpace=4}T\fakesc{HE} F\fakesc{IRST} B\fakesc{OOK OF}
     M\fakesc{ACCABEES}}\par\vskip7pt
-  {\fontsize{11.5}{14}\selectfont\itshape Chapter One}\par\vskip40pt
+  \ifx\chapspan\empty\else{\fontsize{11.5}{14}\selectfont\itshape \chapspan}\par\fi\vskip40pt
   {\fontsize{9.5}{15}\selectfont The Hebrew text of Yitzchak Seckel Fränkel\\
     with the English of Brenton’s version,\\ an elucidation, notes and diagrams\par}
 \end{titlepage}
-\setcounter{page}{1}% twoside article doesn't reset it; the chapter opens on page 1, a right-hand page
+\setcounter{page}{1}% twoside article doesn't reset it; chapter 1 opens on page 1, a right-hand page
 \directlua{dofile("paginate.lua")}
 \end{document}

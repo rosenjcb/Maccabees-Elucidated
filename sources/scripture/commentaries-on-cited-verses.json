@@ -2,7 +2,8 @@
  "title": "Rashi and Radak on verses cited in chapter 1",
  "refs": [
   "Rashi on I Kings 10:22",
-  "Radak on I Kings 10:22"
+  "Radak on I Kings 10:22",
+  "Rashi on Deuteronomy 33:11"
  ],
  "url": "https://www.sefaria.org/Rashi_on_I_Kings_10%3A22",
  "fetched": "2026-12-29",
@@ -17,6 +18,12 @@
      "version": "Radak on Nach",
      "license": "Public Domain",
      "source": "https://www.sefaria.org",
+     "via": "sefaria.org"
+    },
+    {
+     "version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+     "license": "Public Domain",
+     "source": "https://www.nli.org.il/he/books/NNL_ALEPH001969084",
      "via": "sefaria.org"
     }
    ]
@@ -45,6 +52,16 @@
    "ref": "Radak on I Kings 10:22:3",
    "he": "**שנהבים וקופים ותוכיים. **תרגם יונתן שן דפיל וקופין וטווסין שן הפיל ידוע והקוף גם כן שדומים פניו לפני אדם וטווס הוא העוף הנקרא בלע\"ז פאוו\"ן :",
    "he_version": "Radak on Nach"
+  },
+  {
+   "ref": "Rashi on Deuteronomy 33:11:1",
+   "he": "**מחץ מתנים קמיו.** מְחַץ קָמָיו מַכַּת מָתְנַיִם, כָּעִנְיָן שֶׁנֶּאֱמַר (תהילים ס\"ט) \"וּמָתְנֵיהֶם תָּמִיד הַמְעַד\", וְעַל הַמְּעוֹרְרִין עַל הַכְּהֻנָּה אָמַר כֵּן. דָּ\"אַ — רָאָה שֶׁעֲתִידִין חַשְׁמוֹנַאי וּבָנָיו לְהִלָּחֵם עִם הַיְּוָנִים וְהִתְפַּלֵּל עֲלֵיהֶם, לְפִי שֶׁהָיוּ מוּעָטִים — י\"ב בְּנֵי חַשְׁמוֹנַאי וְאֶלְעָזָר — כְּנֶגֶד כַּמָּה רְבָבוֹת, לְכָךְ נֶאֱמַר **ברך ה' חילו ופעל ידיו תרצה** (בראשית רבה צ\"ט):",
+   "he_version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934"
+  },
+  {
+   "ref": "Rashi on Deuteronomy 33:11:2",
+   "he": "**ומשנאיו מן יקומון.** מְחַץ קָמָיו וּמְשַׂנְאָיו מִהְיוֹת לָהֶם תְּקוּמָה:",
+   "he_version": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934"
   }
  ]
 }
