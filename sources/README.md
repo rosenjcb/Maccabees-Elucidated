@@ -52,7 +52,8 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-5.json](scripture/verses-cited-in-chapter-5.json) | Verses cited in the notes to chapter 5 | 5:1-65 | Every Scripture verse the chapter 5 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-6.json](scripture/verses-cited-in-chapter-6.json) | Verses cited in the notes to chapter 6 | 6:1-67 | Every Scripture verse the chapter 6 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-7.json](scripture/verses-cited-in-chapter-7.json) | Verses cited in the notes to chapter 7 | 7:1-47 | Every Scripture verse the chapter 7 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
-| [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, Public Domain |
+| [scripture/verses-cited-in-chapter-8.json](scripture/verses-cited-in-chapter-8.json) | Verses cited in the notes to chapter 8 | 8:1-37 | Every Scripture verse the chapter 8 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
 | [mishnah/middot-3.json](mishnah/middot-3.json) | Mishnah Middos 3 | 4:44-47, 55 | The Altar and the court. 3:4: the Altar's stones were whole stones from the valley of Beis Kerem, dug from below virgin soil, on which no iron had been raised, for iron was created to shorten man's days and the Altar to lengthen them. 3:8: the crowns (עטרות) seen in the windows of the Heichal. | he: Public Domain; en: CC-BY |
@@ -79,6 +80,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [bavli/avodah-zarah-9a-10a.json](bavli/avodah-zarah-9a-10a.json) | Bavli Avodah Zarah 9a-10a | 1:13, 22, 53 | The kingdoms' years “in the presence of the Temple” (Persia 34, Greece 180, the Hasmoneans 103, Herod 103) (9a); “in the Diaspora one counts only by the Greek kings” (10a), the era later called מנין שטרות. The Talmud itself does not use that phrase. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/avodah-zarah-52b.json](bavli/avodah-zarah-52b.json) | Bavli Avodah Zarah 52b | 1:23, 53-57; 4:43-45 | The stones of the Altar that the Greek kings defiled, and why the Hasmoneans stored them away; on the gentiles' entry into the Heichal and the status of its vessels. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/rosh-hashanah-18b.json](bavli/rosh-hashanah-18b.json) | Bavli Rosh Hashanah 18b | 1:42-52 | 3 Tishrei: the Greek kingdom forbade mentioning the name of Heaven; when the Hasmoneans prevailed they had it written even in documents. On whether Megillas Taanis still holds. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/avodah-zarah-8b.json](bavli/avodah-zarah-8b.json) | Bavli Avodah Zarah 8b | chapter 8 | Rome and Israel: Rav Dimi's account of the Romans' thirty-two battles with the Greeks, won only when they joined with Israel, and how long the Romans kept faith with Israel; the wicked kingdom's rule over Israel for 180 years before the Temple was destroyed. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/taanit-18b.json](bavli/taanit-18b.json) | Bavli Taanis 18b | 7:41-46 | On the days of Megillas Taanis. Nicanor's Day, 13 Adar: Nicanor, one of the Greek governors, waved his hand daily against Jerusalem; when the Hasmoneans prevailed they cut off his thumbs and big toes and hung them at the gates of Jerusalem. Also Trajan's Day, 12 Adar. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sukkah-56b.json](bavli/sukkah-56b.json) | Bavli Sukkah 56b | 1:14-17, 21-23 | Miriam bas Bilgah, who married a Greek officer and struck the Altar: “Lukos, lukos (wolf, wolf)!” | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/gittin-57b.json](bavli/gittin-57b.json) | Bavli Gittin 57b | 1:58-61 | The woman and her seven sons, killed for refusing to bow to an idol (cf. II Maccabees 7). The Talmud sets the story in the Roman period, not under Antiochus. | he: CC-BY-SA; en: CC-BY-NC |
@@ -242,6 +244,21 @@ Sefaria numbers 47 verses; Rahlfs and most English Bibles number 50.
 | 4 | 5 | | 13-14 | 14-15 | | 21-45 | 23-47 |
 | 5 | 6a | | 15 | 16a | | 46 | 48-49 |
 | 6 | 6b | | 16 | 16b-17 | | 47 | 50 |
+
+## Verse map, I Maccabees 8
+
+Sefaria numbers 37 verses; Rahlfs and most English Bibles number 32. The English follows Rahlfs's order;
+in 8:14-15 Fränkel's Hebrew has the two halves the other way round (14 is 12, 15 is 11b).
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-3 | 1-3 | | 14 | 11b-12a | | 29 | 26a |
+| 4 | 4a | | 15 | 12b | | 30 | 26b |
+| 5 | 4b | | 16-22 | 13-19 | | 31-34 | 27-30 |
+| 6-10 | 5-9 | | 23 | 20a | | 35 | 31a |
+| 11 | 10a | | 24 | 20b | | 36 | 31b |
+| 12 | 10b | | 25-27 | 21-23 | | 37 | 32 |
+| 13 | 11a | | 28 | 24-25 | | | |
 
 ## Not here yet
 

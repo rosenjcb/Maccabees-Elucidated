@@ -1,0 +1,119 @@
+{
+ "title": "Verses cited in the notes to chapter 8",
+ "refs": [
+  "Psalms 76:6",
+  "Obadiah 1:20",
+  "II Kings 14:14",
+  "Job 21:7",
+  "Esther 9:2",
+  "Judges 8:26",
+  "I Chronicles 24:10",
+  "Isaiah 10:27",
+  "Exodus 17:14",
+  "Leviticus 26:6",
+  "Judges 9:16",
+  "Judges 9:19",
+  "Exodus 9:17",
+  "Numbers 24:24",
+  "Deuteronomy 8:9",
+  "Deuteronomy 4:2"
+ ],
+ "url": "https://www.sefaria.org/Psalms_76%3A6",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Tanach with Text Only",
+   "license": "Public Domain",
+   "source": "http://www.tanach.us/Tanach.xml",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "license": "Public Domain",
+   "source": "http://opensiddur.org/2010/08/%D7%AA%D7%A0%D7%B4%D7%9A-the-holy-scriptures-a-new-translation-jps-1917/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Psalms 76:6",
+   "he": "אשתוללו אבירי לב נמו שנתם ולא מצאו כל אנשי חיל ידיהם",
+   "en": "The stout-hearted are bereft of sense, they sleep their sleep; And none of the men of might have found their hands."
+  },
+  {
+   "ref": "Obadiah 1:20",
+   "he": "וגלת החל הזה לבני ישראל אשר כנענים עד צרפת וגלת ירושלם אשר בספרד ירשו את ערי הנגב",
+   "en": "And the captivity of this host of the children of Israel, That are among the Canaanites, even unto Zarephath, And the captivity of Jerusalem, that is in Sepharad, Shall possess the cities of the South."
+  },
+  {
+   "ref": "II Kings 14:14",
+   "he": "ולקח את כל הזהב והכסף ואת כל הכלים הנמצאים בית יהוה ובאצרות בית המלך ואת בני התערבות וישב שמרונה",
+   "en": "And he took all the gold and silver, and all the vessels that were found in the house of the LORD, and in the treasures of the king’s house, the hostages also, and returned to Samaria."
+  },
+  {
+   "ref": "Job 21:7",
+   "he": "מדוע רשעים יחיו עתקו גם גברו חיל",
+   "en": "Wherefore do the wicked live, Become old, yea, wax mighty in power?"
+  },
+  {
+   "ref": "Esther 9:2",
+   "he": "נקהלו היהודים בעריהם בכל מדינות המלך אחשורוש לשלח יד במבקשי רעתם ואיש לא עמד לפניהם כי נפל פחדם על כל העמים",
+   "en": "the Jews gathered themselves together in their cities throughout all the provinces of the king Ahasuerus, to lay hand on such as sought their hurt; and no man could withstand them; for the fear of them was fallen upon all the peoples."
+  },
+  {
+   "ref": "Judges 8:26",
+   "he": "ויהי משקל נזמי הזהב אשר שאל אלף ושבע מאות זהב לבד מן השהרנים והנטפות ובגדי הארגמן שעל מלכי מדין ולבד מן הענקות אשר בצוארי גמליהם",
+   "en": "And the weight of the golden ear-rings that he requested was a thousand and seven hundred shekels of gold; beside the crescents, and the pendants, and the purple raiment that was on the kings of Midian, and beside the chains that were about their camels’necks."
+  },
+  {
+   "ref": "I Chronicles 24:10",
+   "he": "להקוץ השבעי לאביה השמיני",
+   "en": "the seventh to Hakkoz, the eighth to Abijah;"
+  },
+  {
+   "ref": "Isaiah 10:27",
+   "he": "והיה ביום ההוא יסור סבלו מעל שכמך ועלו מעל צוארך וחבל על מפני שמן",
+   "en": "And it shall come to pass in that day, that His burden shall depart from off thy shoulder, And his yoke from off thy neck, And the yoke shall be destroyed by reason of fatness."
+  },
+  {
+   "ref": "Exodus 17:14",
+   "he": "ויאמר יהוה אל משה כתב זאת זכרון בספר ושים באזני יהושע כי מחה אמחה את זכר עמלק מתחת השמים",
+   "en": "And the LORD said unto Moses: ‘Write this for a memorial in the book, and rehearse it in the ears of Joshua: for I will utterly blot out the remembrance of Amalek from under heaven.’"
+  },
+  {
+   "ref": "Leviticus 26:6",
+   "he": "ונתתי שלום בארץ ושכבתם ואין מחריד והשבתי חיה רעה מן הארץ וחרב לא תעבר בארצכם",
+   "en": "And I will give peace in the land, and ye shall lie down, and none shall make you afraid; and I will cause evil beasts to cease out of the land, neither shall the sword go through your land."
+  },
+  {
+   "ref": "Judges 9:16",
+   "he": "ועתה אם באמת ובתמים עשיתם ותמליכו את אבימלך ואם טובה עשיתם עם ירבעל ועם ביתו ואם כגמול ידיו עשיתם לו",
+   "en": "Now therefore, if ye have dealt truly and uprightly, in that ye have made Abimelech king, and if ye have dealt well with Jerubbaal and his house, and have done unto him according to the deserving of his hands—"
+  },
+  {
+   "ref": "Judges 9:19",
+   "he": "ואם באמת ובתמים עשיתם עם ירבעל ועם ביתו היום הזה שמחו באבימלך וישמח גם הוא בכם",
+   "en": "if ye then have dealt truly and uprightly with Jerubbaal and with his house this day, then rejoice ye in Abimelech, and let him also rejoice in you."
+  },
+  {
+   "ref": "Exodus 9:17",
+   "he": "עודך מסתולל בעמי לבלתי שלחם",
+   "en": "As yet exaltest thou thyself against My people, that thou wilt not let them go?"
+  },
+  {
+   "ref": "Numbers 24:24",
+   "he": "וצים מיד כתים וענו אשור וענו עבר וגם הוא עדי אבד",
+   "en": "But ships shall come from the coast of Kittim, And they shall afflict Asshur, and shall afflict Eber, And he also shall come to destruction."
+  },
+  {
+   "ref": "Deuteronomy 8:9",
+   "he": "ארץ אשר לא במסכנת תאכל בה לחם לא תחסר כל בה ארץ אשר אבניה ברזל ומהרריה תחצב נחשת",
+   "en": "a land wherein thou shalt eat bread without scarceness, thou shalt not lack any thing in it; a land whose stones are iron, and out of whose hills thou mayest dig brass."
+  },
+  {
+   "ref": "Deuteronomy 4:2",
+   "he": "לא תספו על הדבר אשר אנכי מצוה אתכם ולא תגרעו ממנו לשמר את מצות יהוה אלהיכם אשר אנכי מצוה אתכם",
+   "en": "Ye shall not add unto the word which I command you, neither shall ye diminish from it, that ye may keep the commandments of the LORD your God which I command you."
+  }
+ ]
+}

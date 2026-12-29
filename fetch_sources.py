@@ -208,8 +208,19 @@ CATALOGUE = [
          bears_on="7:1-47",
          about="Every Scripture verse the chapter 7 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-8", versions=TANAKH,
+         title="Verses cited in the notes to chapter 8",
+         refs=["Psalms 76:6", "Obadiah 1:20", "II Kings 14:14", "Job 21:7", "Esther 9:2", "Judges 8:26",
+               "I Chronicles 24:10", "Isaiah 10:27",
+               "Exodus 17:14", "Leviticus 26:6", "Judges 9:16", "Judges 9:19", "Exodus 9:17", "Numbers 24:24",
+               "Deuteronomy 8:9", "Deuteronomy 4:2"],
+         bears_on="8:1-37",
+         about="Every Scripture verse the chapter 8 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
-         refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11"],
+         refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
+               "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
+               "Targum Jonathan on Obadiah 1:20"],
          versions={"he": ("hebrew", [])},
          title="Rashi and Radak on verses cited in the notes", bears_on="1:19 (elephants); 2:66-70",
          about="Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, "
@@ -331,6 +342,11 @@ CATALOGUE = [
          title="Bavli Rosh Hashanah 18b", bears_on="1:42-52",
          about="3 Tishrei: the Greek kingdom forbade mentioning the name of Heaven; when the Hasmoneans "
                "prevailed they had it written even in documents. On whether Megillas Taanis still holds."),
+    dict(path="bavli/avodah-zarah-8b", refs=["Avodah Zarah 8b"], versions=TALMUD,
+         title="Bavli Avodah Zarah 8b", bears_on="chapter 8",
+         about="Rome and Israel: Rav Dimi's account of the Romans' thirty-two battles with the Greeks, won "
+               "only when they joined with Israel, and how long the Romans kept faith with Israel; the wicked "
+               "kingdom's rule over Israel for 180 years before the Temple was destroyed."),
     dict(path="bavli/taanit-18b", refs=["Taanit 18b"], versions=TALMUD, title="Bavli Taanis 18b",
          bears_on="7:41-46",
          about="On the days of Megillas Taanis. Nicanor's Day, 13 Adar: Nicanor, one of the Greek governors, "
@@ -810,6 +826,21 @@ Sefaria numbers 47 verses; Rahlfs and most English Bibles number 50.
 | 4 | 5 | | 13-14 | 14-15 | | 21-45 | 23-47 |
 | 5 | 6a | | 15 | 16a | | 46 | 48-49 |
 | 6 | 6b | | 16 | 16b-17 | | 47 | 50 |
+
+## Verse map, I Maccabees 8
+
+Sefaria numbers 37 verses; Rahlfs and most English Bibles number 32. The English follows Rahlfs's order;
+in 8:14-15 Fränkel's Hebrew has the two halves the other way round (14 is 12, 15 is 11b).
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-3 | 1-3 | | 14 | 11b-12a | | 29 | 26a |
+| 4 | 4a | | 15 | 12b | | 30 | 26b |
+| 5 | 4b | | 16-22 | 13-19 | | 31-34 | 27-30 |
+| 6-10 | 5-9 | | 23 | 20a | | 35 | 31a |
+| 11 | 10a | | 24 | 20b | | 36 | 31b |
+| 12 | 10b | | 25-27 | 21-23 | | 37 | 32 |
+| 13 | 11a | | 28 | 24-25 | | | |
 
 ## Not here yet
 
