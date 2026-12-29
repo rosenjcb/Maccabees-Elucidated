@@ -54,6 +54,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-7.json](scripture/verses-cited-in-chapter-7.json) | Verses cited in the notes to chapter 7 | 7:1-47 | Every Scripture verse the chapter 7 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-8.json](scripture/verses-cited-in-chapter-8.json) | Verses cited in the notes to chapter 8 | 8:1-37 | Every Scripture verse the chapter 8 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-9.json](scripture/verses-cited-in-chapter-9.json) | Verses cited in the notes to chapter 9 | 9:1-75 | Every Scripture verse the chapter 9 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/verses-cited-in-chapter-10.json](scripture/verses-cited-in-chapter-10.json) | Verses cited in the notes to chapter 10 | 10:1-96 | Every Scripture verse the chapter 10 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
@@ -61,6 +62,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [mishnah/yoma-5-2.json](mishnah/yoma-5-2.json) | Mishnah Yoma 5:2 | 4:50 | After the Ark was taken away, a stone stood in its place in the Holy of Holies, from the days of the early prophets, called the Shesiyah: the Second Temple had no Ark. | he: Public Domain; en: CC-BY |
 | [mishnah/bava-metzia-1-8.json](mishnah/bava-metzia-1-8.json) | Mishnah Bava Metzia 1:8 | 4:45 | A found document whose purpose is unknown: “let it lie until Eliyahu comes” (יהא מונח עד שיבא אליהו), the Mishnah's way of leaving a question open for a prophet. | he: Public Domain; en: CC-BY |
 | [mishnah/sukkah-5-8.json](mishnah/sukkah-5-8.json) | Mishnah Sukkah 5:8 | 1:14-17 | The priestly watch of Bilgah always took its share in the south, with its ring fixed and its window closed. The Gemara (Sukkah 56b) and Tosefta explain why: Miriam bas Bilgah. | he: Public Domain; en: CC-BY |
+| [mishnah/avodah-zarah-1-1.json](mishnah/avodah-zarah-1-1.json) | Mishnah Avodah Zarah 1:1 | 10:36 (three days before a festival) | For three days before the festivals of idolaters, one may not trade with them. | he: Public Domain; en: CC-BY |
 | [mishnah/avot-1.json](mishnah/avot-1.json) | Mishnah Avos 1:2-5 | background to the period | Shimon HaTzaddik, Antigonus of Socho, and Yose ben Yoezer and Yose ben Yochanan, the first pair, who lived in the generation of the persecution. | he: Public Domain; en: CC-BY |
 | [mishnah/rosh-hashanah-1-3.json](mishnah/rosh-hashanah-1-3.json) | Mishnah Rosh Hashanah 1:3 | 1:57; 4:51-57 | Messengers go out in Kislev to announce the new month, because of Chanukah. | he: Public Domain; en: CC-BY |
 | [mishnah/taanit-2-8-10.json](mishnah/taanit-2-8-10.json) | Mishnah Taanis 2:8-10 | 1:35-36 (the Akra); 4:57 | The days written in Megillas Taanis, on which one may not fast or eulogize (2:8); no public fast is decreed on Rosh Chodesh, Chanukah or Purim (2:10). | he: Public Domain; en: CC-BY |
@@ -70,6 +72,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [mishnah/parah-3-5.json](mishnah/parah-3-5.json) | Mishnah Parah 3:5 | chapters 13-16 | The red heifers prepared by each Kohen Gadol, Yochanan Kohen Gadol among them. | he: Public Domain; en: CC-BY |
 | [mishnah/sotah-9-10.json](mishnah/sotah-9-10.json) | Mishnah Sotah 9:10 | chapters 13-16 | The ordinances of Yochanan Kohen Gadol. | he: Public Domain; en: CC-BY |
 | [mishnah/avot-3-2.json](mishnah/avot-3-2.json) | Mishnah Avos 3:2 | 7:31 | Rabbi Chanina, the deputy of the Kohanim: “Pray for the welfare of the kingdom, for were it not for fear of it, men would swallow one another alive.” | he: Public Domain; en: CC-BY |
+| [mishnah/menachot-13-10.json](mishnah/menachot-13-10.json) | Mishnah Menachos 13:10 | 10:53-63 (Ptolemy Philometor) | Beis Chonyo, the temple Onias built in Egypt: Kohanim who served there may not serve in the Temple in Jerusalem. | he: Public Domain; en: CC-BY |
 | [mishnah/pesachim-9-2.json](mishnah/pesachim-9-2.json) | Mishnah Pesachim 9:2 | 2:1 | The “distant journey” that puts off the pesach offering is, for Rabbi Akiva, “from Modiin outward” (מן המודיעים ולחוץ): Modiin as a measure of distance from Jerusalem. | he: Public Domain; en: CC-BY |
 | [mishnah/chagigah-3-5.json](mishnah/chagigah-3-5.json) | Mishnah Chagigah 3:5 | 2:1 | Potters are believed about the purity of earthenware “from Modiin inward” (מן המודיעית ולפנים), but not beyond it. | he: Public Domain; en: CC-BY |
 | [mishnah/sanhedrin-9-6.json](mishnah/sanhedrin-9-6.json) | Mishnah Sanhedrin 9:6 | 2:24-27 | One who cohabits with a gentile woman: “zealots may strike him” (קנאין פוגעין בו), the law of Pinchas and Zimri. | he: Public Domain; en: CC-BY |
@@ -84,9 +87,11 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [bavli/avodah-zarah-8b.json](bavli/avodah-zarah-8b.json) | Bavli Avodah Zarah 8b | chapter 8 | Rome and Israel: Rav Dimi's account of the Romans' thirty-two battles with the Greeks, won only when they joined with Israel, and how long the Romans kept faith with Israel; the wicked kingdom's rule over Israel for 180 years before the Temple was destroyed. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/taanit-18b.json](bavli/taanit-18b.json) | Bavli Taanis 18b | 7:41-46 | On the days of Megillas Taanis. Nicanor's Day, 13 Adar: Nicanor, one of the Greek governors, waved his hand daily against Jerusalem; when the Hasmoneans prevailed they cut off his thumbs and big toes and hung them at the gates of Jerusalem. Also Trajan's Day, 12 Adar. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sukkah-56b.json](bavli/sukkah-56b.json) | Bavli Sukkah 56b | 1:14-17, 21-23 | Miriam bas Bilgah, who married a Greek officer and struck the Altar: “Lukos, lukos (wolf, wolf)!” | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/gittin-56b.json](bavli/gittin-56b.json) | Bavli Gittin 56b | 10:75 (Yavneh) | Rabban Yochanan ben Zakkai before Vespasian asks for Yavneh and its Sages. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/gittin-57b.json](bavli/gittin-57b.json) | Bavli Gittin 57b | 1:58-61 | The woman and her seven sons, killed for refusing to bow to an idol (cf. II Maccabees 7). The Talmud sets the story in the Roman period, not under Antiochus. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/megillah-11a.json](bavli/megillah-11a.json) | Bavli Megillah 11a | background; chapter 2 | On Vayikra 26:44, ולא געלתים: in the days of the Greeks, “I set up for them Shimon HaTzaddik, Chashmonai and his sons, and Mattisyahu the Kohen Gadol.” | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/megillah-9a-9b.json](bavli/megillah-9a-9b.json) | Bavli Megillah 9a-9b | 1:18-20 (the Ptolemies); the Greek translation | King Talmai (Ptolemy II) and the seventy-two elders who translated the Torah into Greek: the Septuagint, to which our English version belongs. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/menachot-109b.json](bavli/menachot-109b.json) | Bavli Menachos 109b | 10:53-63 (Ptolemy Philometor) | The Talmud's two accounts of how Chonyo, son of Shimon HaTzaddik, came to build an altar in Alexandria; it was the setting of Mishnah Menachos 13:10. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/menachot-28b.json](bavli/menachot-28b.json) | Bavli Menachos 28b | 1:23; 4:48 | The Menorah of the Hasmoneans, first of iron spits overlaid with tin, then silver, then gold. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/tamid-31b-32b.json](bavli/tamid-31b-32b.json) | Bavli Tamid 31b-32b | 1:1-9 | Alexander of Macedon questions the elders of the south, and reaches the gate of Gan Eden; the eye that is never satisfied. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sanhedrin-91a.json](bavli/sanhedrin-91a.json) | Bavli Sanhedrin 91a | 1:1-9 | Geviha ben Pesisa answers the Africans, Egyptians and Ishmaelites before Alexander of Macedon. | he: CC-BY-SA; en: CC-BY-NC |
@@ -280,6 +285,29 @@ number "66" left inside the English.
 | 17 | 16 | | 56 | 54b-55a | | 71 | 68b-69 |
 | 18 | 17-18 | | 57 | 55b-56 | | 72-75 | 70-73 |
 | 19-30 | 19-30 | | 58 | 57 | | | |
+
+## Verse map, I Maccabees 10
+
+Sefaria numbers 96 verses; Rahlfs and most English Bibles number 89. Brenton's text here has stray
+punctuation at 10:73 ("in the; hundred"), 10:75 ("Jamnia,...") and 10:83 ("but; they"), and at 10:95 reads
+"having any spoils" where the Greek has "many spoils".
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-11 | 1-11 | | 41-46 | 38-43 | | 68 | 63a |
+| 12 | 12-13 | | 47 | 44-45 | | 69 | 63b |
+| 13-18 | 14-19 | | 48-53 | 46-51 | | 70-74 | 64-68 |
+| 19 | 20a | | 54 | 52a | | 75 | 69a |
+| 20 | 20b | | 55 | 52b | | 76 | 69b |
+| 21-24 | 21-24 | | 56 | 53 | | 77-78 | 70-71 |
+| 25 | 25a | | 57 | 54a | | 79 | 72a |
+| 26 | 25b | | 58 | 54b | | 80 | 72b |
+| 27-30 | 26-29 | | 59 | 55a | | 81 | 73 |
+| 31 | 30a | | 60 | 55b-56a | | 82 | 74-75a |
+| 32 | 30b | | 61 | 56b | | 83 | 75b |
+| 33-38 | 31-36 | | 62-67 | 57-62 | | 84 | 75c-76 |
+| 39 | 37a | | | | | 85-95 | 77-87 |
+| 40 | 37b | | | | | 96 | 88-89 |
 
 ## Not here yet
 

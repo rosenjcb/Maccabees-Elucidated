@@ -228,6 +228,17 @@ CATALOGUE = [
          bears_on="9:1-75",
          about="Every Scripture verse the chapter 9 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-10", versions=TANAKH,
+         title="Verses cited in the notes to chapter 10",
+         refs=["Esther 8:15", "Esther 6:9", "I Kings 20:23", "I Samuel 5:2", "I Samuel 5:3", "I Samuel 5:4",
+               "Exodus 28:4", "Genesis 34:12", "II Kings 14:9", "Genesis 37:2", "Exodus 21:14", "I Kings 2:28",
+               "I Kings 2:34", "Joshua 17:11", "Joel 4:17", "Ezra 6:4", "Numbers 14:37", "Numbers 20:26",
+               "Judges 1:18", "Genesis 41:38", "I Samuel 18:1", "Genesis 50:15", "Amos 9:11", "Numbers 35:11",
+               "Numbers 20:14", "Numbers 22:17", "Genesis 47:24", "Deuteronomy 24:5", "Exodus 3:9", "Esther 2:18",
+               "II Chronicles 26:6", "Joshua 1:5", "I Kings 20:29", "Joshua 8:6", "Isaiah 31:1", "Isaiah 45:13"],
+         bears_on="10:1-96",
+         about="Every Scripture verse the chapter 10 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
                "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
@@ -265,6 +276,9 @@ CATALOGUE = [
          bears_on="1:14-17",
          about="The priestly watch of Bilgah always took its share in the south, with its ring fixed and "
                "its window closed. The Gemara (Sukkah 56b) and Tosefta explain why: Miriam bas Bilgah."),
+    dict(path="mishnah/avodah-zarah-1-1", refs=["Mishnah Avodah Zarah 1:1"], versions=MISHNAH,
+         title="Mishnah Avodah Zarah 1:1", bears_on="10:36 (three days before a festival)",
+         about="For three days before the festivals of idolaters, one may not trade with them."),
     dict(path="mishnah/avot-1", refs=["Pirkei Avot 1:2-5"], versions=MISHNAH, title="Mishnah Avos 1:2-5",
          bears_on="background to the period",
          about="Shimon HaTzaddik, Antigonus of Socho, and Yose ben Yoezer and Yose ben Yochanan, the first "
@@ -298,6 +312,10 @@ CATALOGUE = [
          bears_on="7:31",
          about="Rabbi Chanina, the deputy of the Kohanim: “Pray for the welfare of the kingdom, for were it not "
                "for fear of it, men would swallow one another alive.”"),
+    dict(path="mishnah/menachot-13-10", refs=["Mishnah Menachot 13:10"], versions=MISHNAH,
+         title="Mishnah Menachos 13:10", bears_on="10:53-63 (Ptolemy Philometor)",
+         about="Beis Chonyo, the temple Onias built in Egypt: Kohanim who served there may not serve in the "
+               "Temple in Jerusalem."),
     dict(path="mishnah/pesachim-9-2", refs=["Mishnah Pesachim 9:2"], versions=MISHNAH,
          title="Mishnah Pesachim 9:2", bears_on="2:1",
          about="The “distant journey” that puts off the pesach offering is, for Rabbi Akiva, “from Modiin "
@@ -367,6 +385,9 @@ CATALOGUE = [
          bears_on="1:14-17, 21-23",
          about="Miriam bas Bilgah, who married a Greek officer and struck the Altar: “Lukos, lukos (wolf, "
                "wolf)!”"),
+    dict(path="bavli/gittin-56b", refs=["Gittin 56b"], versions=TALMUD, title="Bavli Gittin 56b",
+         bears_on="10:75 (Yavneh)",
+         about="Rabban Yochanan ben Zakkai before Vespasian asks for Yavneh and its Sages."),
     dict(path="bavli/gittin-57b", refs=["Gittin 57b"], versions=TALMUD, title="Bavli Gittin 57b",
          bears_on="1:58-61",
          about="The woman and her seven sons, killed for refusing to bow to an idol (cf. II Maccabees 7). "
@@ -379,6 +400,10 @@ CATALOGUE = [
          title="Bavli Megillah 9a-9b", bears_on="1:18-20 (the Ptolemies); the Greek translation",
          about="King Talmai (Ptolemy II) and the seventy-two elders who translated the Torah into Greek: the "
                "Septuagint, to which our English version belongs."),
+    dict(path="bavli/menachot-109b", refs=["Menachot 109b"], versions=TALMUD, title="Bavli Menachos 109b",
+         bears_on="10:53-63 (Ptolemy Philometor)",
+         about="The Talmud's two accounts of how Chonyo, son of Shimon HaTzaddik, came to build an altar in "
+               "Alexandria; it was the setting of Mishnah Menachos 13:10."),
     dict(path="bavli/menachot-28b", refs=["Menachot 28b"], versions=TALMUD, title="Bavli Menachos 28b",
          bears_on="1:23; 4:48",
          about="The Menorah of the Hasmoneans, first of iron spits overlaid with tin, then silver, then gold."),
@@ -872,6 +897,29 @@ number "66" left inside the English.
 | 17 | 16 | | 56 | 54b-55a | | 71 | 68b-69 |
 | 18 | 17-18 | | 57 | 55b-56 | | 72-75 | 70-73 |
 | 19-30 | 19-30 | | 58 | 57 | | | |
+
+## Verse map, I Maccabees 10
+
+Sefaria numbers 96 verses; Rahlfs and most English Bibles number 89. Brenton's text here has stray
+punctuation at 10:73 ("in the; hundred"), 10:75 ("Jamnia,...") and 10:83 ("but; they"), and at 10:95 reads
+"having any spoils" where the Greek has "many spoils".
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-11 | 1-11 | | 41-46 | 38-43 | | 68 | 63a |
+| 12 | 12-13 | | 47 | 44-45 | | 69 | 63b |
+| 13-18 | 14-19 | | 48-53 | 46-51 | | 70-74 | 64-68 |
+| 19 | 20a | | 54 | 52a | | 75 | 69a |
+| 20 | 20b | | 55 | 52b | | 76 | 69b |
+| 21-24 | 21-24 | | 56 | 53 | | 77-78 | 70-71 |
+| 25 | 25a | | 57 | 54a | | 79 | 72a |
+| 26 | 25b | | 58 | 54b | | 80 | 72b |
+| 27-30 | 26-29 | | 59 | 55a | | 81 | 73 |
+| 31 | 30a | | 60 | 55b-56a | | 82 | 74-75a |
+| 32 | 30b | | 61 | 56b | | 83 | 75b |
+| 33-38 | 31-36 | | 62-67 | 57-62 | | 84 | 75c-76 |
+| 39 | 37a | | | | | 85-95 | 77-87 |
+| 40 | 37b | | | | | 96 | 88-89 |
 
 ## Not here yet
 
