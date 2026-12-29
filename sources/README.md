@@ -55,6 +55,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-8.json](scripture/verses-cited-in-chapter-8.json) | Verses cited in the notes to chapter 8 | 8:1-37 | Every Scripture verse the chapter 8 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-9.json](scripture/verses-cited-in-chapter-9.json) | Verses cited in the notes to chapter 9 | 9:1-75 | Every Scripture verse the chapter 9 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-10.json](scripture/verses-cited-in-chapter-10.json) | Verses cited in the notes to chapter 10 | 10:1-96 | Every Scripture verse the chapter 10 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/verses-cited-in-chapter-11.json](scripture/verses-cited-in-chapter-11.json) | Verses cited in the notes to chapter 11 | 11:1-82 | Every Scripture verse the chapter 11 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
@@ -79,6 +80,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [mishnah/sotah-8.json](mishnah/sotah-8.json) | Mishnah Sotah 8 | 3:54-58 | The kohen anointed for war and the exemptions of Devarim 20: who built a house, planted a vineyard, betrothed a wife, or is fearful returns home; but in a war of mitzvah all go out, “even a bridegroom from his chamber” (8:7). | he: Public Domain; en: CC-BY |
 | [tosefta/sukkah-4-28.json](tosefta/sukkah-4-28.json) | Tosefta Sukkah 4:28 (ed. Lieberman) | 1:14-17, 21-23 | Miriam of the watch of Bilgah, who apostatized and married an officer of the Greek kings; when the gentiles entered the Heichal she struck the roof of the Altar: “Lukos, lukos!” Also another reason for Bilgah's penalty. | he: CC-BY |
 | [yerushalmi/sukkah-5-8.json](yerushalmi/sukkah-5-8.json) | Yerushalmi Sukkah 5:8 (Guggenheimer's numbering) | 1:14-17, 21-23 | The Yerushalmi's account of Bilgah's watch and Miriam bas Bilgah. | he: CC-BY; en: CC-BY |
+| [bavli/shabbat-26a.json](bavli/shabbat-26a.json) | Bavli Shabbos 26a | 11:68 (the Ladder of Tyre) | The fishers of the purple-dye snail worked the coast from the Ladder of Tyre to Haifa. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/shabbat-21b.json](bavli/shabbat-21b.json) | Bavli Shabbos 21b | 1:23 (the Menorah); 1:53-57; 4:36-57 | מאי חנוכה: the Greeks defiled the oils of the Heichal; the one cruse sealed by the Kohen Gadol; the eight days. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/yoma-69a.json](bavli/yoma-69a.json) | Bavli Yoma 69a | 1:1-9 | Alexander of Macedon bows before Shimon HaTzaddik, who came out to meet him at Antipatris in the priestly garments; the day of Har Gerizim, 25 Teves. (Megillas Taanis puts that day on 21 Kislev.) | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/avodah-zarah-9a-10a.json](bavli/avodah-zarah-9a-10a.json) | Bavli Avodah Zarah 9a-10a | 1:13, 22, 53 | The kingdoms' years “in the presence of the Temple” (Persia 34, Greece 180, the Hasmoneans 103, Herod 103) (9a); “in the Diaspora one counts only by the Greek kings” (10a), the era later called מנין שטרות. The Talmud itself does not use that phrase. | he: CC-BY-SA; en: CC-BY-NC |
@@ -90,6 +92,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [bavli/gittin-56b.json](bavli/gittin-56b.json) | Bavli Gittin 56b | 10:75 (Yavneh) | Rabban Yochanan ben Zakkai before Vespasian asks for Yavneh and its Sages. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/gittin-57b.json](bavli/gittin-57b.json) | Bavli Gittin 57b | 1:58-61 | The woman and her seven sons, killed for refusing to bow to an idol (cf. II Maccabees 7). The Talmud sets the story in the Roman period, not under Antiochus. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/megillah-11a.json](bavli/megillah-11a.json) | Bavli Megillah 11a | background; chapter 2 | On Vayikra 26:44, ולא געלתים: in the days of the Greeks, “I set up for them Shimon HaTzaddik, Chashmonai and his sons, and Mattisyahu the Kohen Gadol.” | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/megillah-6a.json](bavli/megillah-6a.json) | Bavli Megillah 6a | 11:76 (Gennesar) | Rabbi Yochanan identifies the towns of Naftali: Kinneres is Ginosar. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/megillah-9a-9b.json](bavli/megillah-9a-9b.json) | Bavli Megillah 9a-9b | 1:18-20 (the Ptolemies); the Greek translation | King Talmai (Ptolemy II) and the seventy-two elders who translated the Torah into Greek: the Septuagint, to which our English version belongs. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/menachot-109b.json](bavli/menachot-109b.json) | Bavli Menachos 109b | 10:53-63 (Ptolemy Philometor) | The Talmud's two accounts of how Chonyo, son of Shimon HaTzaddik, came to build an altar in Alexandria; it was the setting of Mishnah Menachos 13:10. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/menachot-28b.json](bavli/menachot-28b.json) | Bavli Menachos 28b | 1:23; 4:48 | The Menorah of the Hasmoneans, first of iron spits overlaid with tin, then silver, then gold. | he: CC-BY-SA; en: CC-BY-NC |
@@ -308,6 +311,30 @@ punctuation at 10:73 ("in the; hundred"), 10:75 ("Jamnia,...") and 10:83 ("but; 
 | 33-38 | 31-36 | | 62-67 | 57-62 | | 84 | 75c-76 |
 | 39 | 37a | | | | | 85-95 | 77-87 |
 | 40 | 37b | | | | | 96 | 88-89 |
+
+## Verse map, I Maccabees 11
+
+Sefaria numbers 82 verses; Rahlfs and most English Bibles number 74. Brenton's text breaks off at 11:6
+("had done,..."). Rahlfs reads Asor at 11:67 (Sefaria 11:76), where Brenton has Nasor.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-3 | 1-3 | | 29 | 25-26 | | 56 | 47b-48 |
+| 4 | 4a | | 30-40 | 27-37 | | 57-59 | 49-51 |
+| 5 | 4b | | 41 | 38a | | 60 | 52-53a |
+| 6 | 5a | | 42 | 38b | | 61 | 53b |
+| 7 | 5b | | 43 | 39a | | 62-64 | 54-56 |
+| 8-10 | 6-8 | | 44 | 39b | | 65 | 57a |
+| 11 | 9a | | 45 | 40 | | 66 | 57b |
+| 12 | 9b | | 46 | 41a | | 67-68 | 58-59 |
+| 13 | 10 | | 47 | 41b | | 69 | 60a |
+| 14 | 11 | | 48 | 42a | | 70 | 60b |
+| 15 | 12a | | 49 | 42b | | 71-73 | 61-63 |
+| 16 | 12b-13 | | 50-52 | 43-45 | | 74 | 64-65 |
+| 17-24 | 14-21 | | 53 | 46a | | 75-79 | 66-70 |
+| 25 | 22a | | 54 | 46b | | 80 | 71-72 |
+| 26 | 22b | | 55 | 47a | | 81-82 | 73-74 |
+| 27-28 | 23-24 | |  |  | |  |  |
 
 ## Not here yet
 

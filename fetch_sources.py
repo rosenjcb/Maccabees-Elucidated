@@ -239,6 +239,18 @@ CATALOGUE = [
          bears_on="10:1-96",
          about="Every Scripture verse the chapter 10 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-11", versions=TANAKH,
+         title="Verses cited in the notes to chapter 11",
+         refs=["Joshua 11:4", "Deuteronomy 11:24", "Isaiah 17:1", "Exodus 8:10", "Exodus 14:5",
+               "Deuteronomy 22:14", "II Kings 19:32", "Deuteronomy 19:16", "Exodus 14:6", "I Samuel 19:5",
+               "Esther 3:1", "Esther 3:9", "Genesis 45:8", "II Samuel 1:26", "Ezra 2:33", "Deuteronomy 15:2",
+               "Esther 1:19", "Isaiah 22:23", "Esther 2:7", "Genesis 19:21", "Esther 8:16", "Esther 6:3",
+               "Esther 1:2", "Judges 18:7", "Numbers 30:3", "Proverbs 17:13", "Jeremiah 21:9", "Esther 1:7",
+               "Amos 1:7", "Deuteronomy 20:10", "Deuteronomy 20:11", "Joshua 20:7", "Joshua 6:1",
+               "Numbers 34:11", "Joshua 11:10", "Joshua 7:6", "Exodus 32:28"],
+         bears_on="11:1-82",
+         about="Every Scripture verse the chapter 11 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
                "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
@@ -349,6 +361,9 @@ CATALOGUE = [
          about="The Yerushalmi's account of Bilgah's watch and Miriam bas Bilgah."),
 
     # --- Bavli ----------------------------------------------------------------------------------------
+    dict(path="bavli/shabbat-26a", refs=["Shabbat 26a"], versions=TALMUD, title="Bavli Shabbos 26a",
+         bears_on="11:68 (the Ladder of Tyre)",
+         about="The fishers of the purple-dye snail worked the coast from the Ladder of Tyre to Haifa."),
     dict(path="bavli/shabbat-21b", refs=["Shabbat 21b"], versions=TALMUD, title="Bavli Shabbos 21b",
          bears_on="1:23 (the Menorah); 1:53-57; 4:36-57",
          about="מאי חנוכה: the Greeks defiled the oils of the Heichal; the one cruse sealed by the Kohen "
@@ -396,6 +411,9 @@ CATALOGUE = [
          bears_on="background; chapter 2",
          about="On Vayikra 26:44, ולא געלתים: in the days of the Greeks, “I set up for them Shimon HaTzaddik, "
                "Chashmonai and his sons, and Mattisyahu the Kohen Gadol.”"),
+    dict(path="bavli/megillah-6a", refs=["Megillah 6a"], versions=TALMUD, title="Bavli Megillah 6a",
+         bears_on="11:76 (Gennesar)",
+         about="Rabbi Yochanan identifies the towns of Naftali: Kinneres is Ginosar."),
     dict(path="bavli/megillah-9a-9b", refs=["Megillah 9a", "Megillah 9b"], versions=TALMUD,
          title="Bavli Megillah 9a-9b", bears_on="1:18-20 (the Ptolemies); the Greek translation",
          about="King Talmai (Ptolemy II) and the seventy-two elders who translated the Torah into Greek: the "
@@ -920,6 +938,30 @@ punctuation at 10:73 ("in the; hundred"), 10:75 ("Jamnia,...") and 10:83 ("but; 
 | 33-38 | 31-36 | | 62-67 | 57-62 | | 84 | 75c-76 |
 | 39 | 37a | | | | | 85-95 | 77-87 |
 | 40 | 37b | | | | | 96 | 88-89 |
+
+## Verse map, I Maccabees 11
+
+Sefaria numbers 82 verses; Rahlfs and most English Bibles number 74. Brenton's text breaks off at 11:6
+("had done,..."). Rahlfs reads Asor at 11:67 (Sefaria 11:76), where Brenton has Nasor.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-3 | 1-3 | | 29 | 25-26 | | 56 | 47b-48 |
+| 4 | 4a | | 30-40 | 27-37 | | 57-59 | 49-51 |
+| 5 | 4b | | 41 | 38a | | 60 | 52-53a |
+| 6 | 5a | | 42 | 38b | | 61 | 53b |
+| 7 | 5b | | 43 | 39a | | 62-64 | 54-56 |
+| 8-10 | 6-8 | | 44 | 39b | | 65 | 57a |
+| 11 | 9a | | 45 | 40 | | 66 | 57b |
+| 12 | 9b | | 46 | 41a | | 67-68 | 58-59 |
+| 13 | 10 | | 47 | 41b | | 69 | 60a |
+| 14 | 11 | | 48 | 42a | | 70 | 60b |
+| 15 | 12a | | 49 | 42b | | 71-73 | 61-63 |
+| 16 | 12b-13 | | 50-52 | 43-45 | | 74 | 64-65 |
+| 17-24 | 14-21 | | 53 | 46a | | 75-79 | 66-70 |
+| 25 | 22a | | 54 | 46b | | 80 | 71-72 |
+| 26 | 22b | | 55 | 47a | | 81-82 | 73-74 |
+| 27-28 | 23-24 | |  |  | |  |  |
 
 ## Not here yet
 
