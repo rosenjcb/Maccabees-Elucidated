@@ -38,6 +38,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [josephus/antiquities-11.json](josephus/antiquities-11.json) | Josephus, Antiquities 11.8 (Whiston) | 1:1-9 | Alexander the Great, the Samaritans, and Alexander's visit to Jerusalem, where he bows to the high priest Jaddua: Josephus's version of the story the Talmud tells of Shimon HaTzaddik (Yoma 69a). | en: CC-BY-SA |
 | [josephus/antiquities-12.json](josephus/antiquities-12.json) | Josephus, Antiquities book 12 (Whiston) | 1:10-62 (12.5 = Whiston 12:5:1-5); chapters 2-9 | From the Diadochi to the death of Judah. 12:5 retells I Maccabees 1 with its own details: the quarrel of the high priests, the Tobiads, Antiochus's entry, the Akra, the decrees, and the Samaritans' petition. 12:6-11 parallel chapters 2-9. | en: CC-BY-SA |
 | [josephus/antiquities-13.json](josephus/antiquities-13.json) | Josephus, Antiquities book 13 (Whiston) | chapters 9-16 | Jonathan, Shimon and John Hyrcanus: the later chapters of I Maccabees, and beyond. | en: CC-BY-SA |
+| [josephus/antiquities-14.json](josephus/antiquities-14.json) | Josephus, Antiquities 14.8 (Whiston) | 14:25 (Sefaria); 15:15-24 | Hyrcanus II and Antipater; 14.8.5 quotes a decree of the Roman Senate on Jewish envoys, among them Numenius son of Antiochus, who brought a golden shield. Josephus sets it under Hyrcanus II. | en: CC-BY-SA |
 | [josephus/war-1.json](josephus/war-1.json) | Josephus, Jewish War 1.1-2 (Simhoni's Hebrew; Whiston) | 1:10-62; chapters 2-16 | Josephus's earlier, shorter account of Antiochus's capture of Jerusalem and the revolt, through John Hyrcanus. Its details sometimes differ from Antiquities (for example, on Onias). | he: Public Domain; en: Public Domain |
 | [josephus/against-apion-2.json](josephus/against-apion-2.json) | Josephus, Against Apion 2.7-8 | 1:22-24 | Josephus answers the slanders that Greek writers attached to Antiochus's entry into the Temple, and says he plundered it for want of money. | he: CC-BY-SA; en: CC-BY-SA |
 | [scripture/daniel-8.json](scripture/daniel-8.json) | Daniel 8 | 1:1-13 | The ram and the he-goat: Persia and Greece (8:20-21), the great horn broken into four (8:8, 22), and the little horn that ends the daily offering (8:9-14, 23-25). | he: Public Domain; en: Public Domain |
@@ -58,7 +59,8 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-11.json](scripture/verses-cited-in-chapter-11.json) | Verses cited in the notes to chapter 11 | 11:1-82 | Every Scripture verse the chapter 11 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-12.json](scripture/verses-cited-in-chapter-12.json) | Verses cited in the notes to chapter 12 | 12:1-55 | Every Scripture verse the chapter 12 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-13.json](scripture/verses-cited-in-chapter-13.json) | Verses cited in the notes to chapter 13 | 13:1-56 | Every Scripture verse the chapter 13 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
-| [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi and Radak on verses cited in the notes | 1:19 (elephants); 2:66-70 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
+| [scripture/verses-cited-in-chapter-14.json](scripture/verses-cited-in-chapter-14.json) | Verses cited in the notes to chapter 14 | 14:1-52 | Every Scripture verse the chapter 14 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi, Radak and Ramban on verses cited in the notes | 1:19 (elephants); 2:66-70; 14:52 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. Ramban on Bereishis 49:10: the Hasmoneans, saints without whom the Torah would have been forgotten, were punished for taking the kingship, which belonged to Yehudah. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
 | [mishnah/middot-3.json](mishnah/middot-3.json) | Mishnah Middos 3 | 4:44-47, 55 | The Altar and the court. 3:4: the Altar's stones were whole stones from the valley of Beis Kerem, dug from below virgin soil, on which no iron had been raised, for iron was created to shorten man's days and the Altar to lengthen them. 3:8: the crowns (עטרות) seen in the windows of the Heichal. | he: Public Domain; en: CC-BY |
@@ -100,6 +102,9 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [bavli/menachot-28b.json](bavli/menachot-28b.json) | Bavli Menachos 28b | 1:23; 4:48 | The Menorah of the Hasmoneans, first of iron spits overlaid with tin, then silver, then gold. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/tamid-31b-32b.json](bavli/tamid-31b-32b.json) | Bavli Tamid 31b-32b | 1:1-9 | Alexander of Macedon questions the elders of the south, and reaches the gate of Gan Eden; the eye that is never satisfied. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sanhedrin-91a.json](bavli/sanhedrin-91a.json) | Bavli Sanhedrin 91a | 1:1-9 | Geviha ben Pesisa answers the Africans, Egyptians and Ishmaelites before Alexander of Macedon. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/sotah-48b.json](bavli/sotah-48b.json) | Bavli Sotah 48b | 4:45; 9:27; 14:45 (Sefaria) | When the last prophets, Chaggai, Zechariah and Malachi, died, the holy spirit departed from Israel; and the Urim and Tumim ceased with the first prophets. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/kiddushin-66a.json](bavli/kiddushin-66a.json) | Bavli Kiddushin 66a | 14:39-50 (Sefaria); chapters 13-16 | King Yannai's feast: “Let the crown of kingship suffice you; leave the crown of priesthood to the seed of Aharon.” The Hasmonean union of rule and High Priesthood, questioned. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/taanit-29a.json](bavli/taanit-29a.json) | Bavli Taanis 29a | 2:1; 14:33 (Sefaria) | The Temple was destroyed on the day the watch of Yehoyariv, the Hasmoneans' watch, served. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sotah-49b.json](bavli/sotah-49b.json) | Bavli Sotah 49b | background to 1:14-17 | “Cursed is one who teaches his son Greek wisdom,” said at the siege during the Hasmonean civil war, generations after our chapter; and Greek language as distinct from Greek wisdom. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/shabbat-19a.json](bavli/shabbat-19a.json) | Bavli Shabbos 19a | 2:32-44 | A siege of gentile towns is not begun less than three days before Shabbos, but once begun it goes on; Shammai read “until it falls” (Devarim 20:20) as “even on Shabbos.” | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/eruvin-45a.json](bavli/eruvin-45a.json) | Bavli Eruvin 45a | 2:32-44 | Gentiles besieging Jewish towns: for money, one does not take up arms on Shabbos; for lives, or at a town near the border even for straw, one goes out armed and desecrates Shabbos. David at Keilah. | he: CC-BY-SA; en: CC-BY-NC |
@@ -371,6 +376,25 @@ where Rahlfs has Γαζαρα (Gezer), as Fränkel does.
 | 18-19 | 19-20 |  | 32-35 | 33-36 |  | 55 | 52b |
 | 20 | 21a |  | 36 | 37a |  | 56 | 53 |
 | 21 | 21b |  | 37 | 37b |  |  |  |
+
+## Verse map, I Maccabees 14
+
+Sefaria numbers 52 verses; Rahlfs and most English Bibles number 49. Brenton's text has "At Saramel"
+at 14:31 (Sefaria), where Rahlfs has the untranslated ασαραμελ; "sang" at 14:39, where Rahlfs has "saw"; and Jarib
+for Joarib at 14:33.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-17 | 1-17 |  | 29 | 27a |  | 42 | 37 |
+| 18 | 18-19 |  | 30 | 27b |  | 43 | 38-39 |
+| 19 | 20a |  | 31 | 27c-28 |  | 44-45 | 40-41 |
+| 20 | 20b |  | 32 | 29a |  | 46 | 42-43a |
+| 21 | 21 |  | 33 | 29b |  | 47 | 43b |
+| 22 | 22a |  | 34 | 30a |  | 48-49 | 44-45 |
+| 23 | 22b |  | 35 | 30b-31 |  | 50 | 46-47 |
+| 24-26 | 23-25 |  | 36-39 | 32-35 |  | 51-52 | 48-49 |
+| 27 | 26a |  | 40 | 36a |  |  |  |
+| 28 | 26b |  | 41 | 36b |  |  |  |
 
 ## Not here yet
 

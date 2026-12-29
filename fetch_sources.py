@@ -88,6 +88,12 @@ CATALOGUE = [
          title="Josephus, Antiquities book 13 (Whiston)",
          bears_on="chapters 9-16",
          about="Jonathan, Shimon and John Hyrcanus: the later chapters of I Maccabees, and beyond."),
+    dict(path="josephus/antiquities-14", refs=["The Antiquities of the Jews 14:8"],
+         versions={"en": ("english", ["The Antiquities of the Jews, translated by William Whiston, 1825"])},
+         title="Josephus, Antiquities 14.8 (Whiston)",
+         bears_on="14:25 (Sefaria); 15:15-24",
+         about="Hyrcanus II and Antipater; 14.8.5 quotes a decree of the Roman Senate on Jewish envoys, among "
+               "them Numenius son of Antiochus, who brought a golden shield. Josephus sets it under Hyrcanus II."),
     dict(path="josephus/war-1", refs=["The War of the Jews 1:1", "The War of the Jews 1:2"],
          versions={"he": ("hebrew", ["The Jewish Wars, trans. Y.N. Simhoni, Warsaw, 1923"]),
                    "en": ("english", ["The War of the Jews, translated by William Whiston"])},
@@ -270,15 +276,30 @@ CATALOGUE = [
          bears_on="13:1-56",
          about="Every Scripture verse the chapter 13 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-14", versions=TANAKH,
+         title="Verses cited in the notes to chapter 14",
+         refs=["Joshua 11:23", "Esther 10:3", "Genesis 49:13", "Leviticus 26:4", "Zechariah 8:4",
+               "Genesis 41:48", "Esther 9:4", "Esther 8:15", "I Chronicles 22:9", "I Kings 5:5", "Micah 4:4",
+               "Isaiah 13:11", "Psalms 107:42", "Psalms 119:77", "Psalms 119:174", "Psalms 148:14",
+               "Exodus 24:7", "Esther 2:23", "I Kings 10:17", "Leviticus 25:10", "Exodus 32:16",
+               "Nehemiah 6:15", "Deuteronomy 33:5", "Isaiah 12:5", "Judges 9:17", "Genesis 25:8",
+               "Genesis 14:14", "Exodus 1:11", "Psalms 33:4", "Genesis 39:3", "Judges 11:11", "Joshua 1:18",
+               "Deuteronomy 17:12", "I Kings 6:5", "Numbers 25:13", "Ezra 2:63", "Genesis 42:17",
+               "Esther 3:14"],
+         bears_on="14:1-52",
+         about="Every Scripture verse the chapter 14 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
                "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
-               "Targum Jonathan on Obadiah 1:20"],
+               "Targum Jonathan on Obadiah 1:20", "Ramban on Genesis 49:10"],
          versions={"he": ("hebrew", [])},
-         title="Rashi and Radak on verses cited in the notes", bears_on="1:19 (elephants); 2:66-70",
+         title="Rashi, Radak and Ramban on verses cited in the notes", bears_on="1:19 (elephants); 2:66-70; 14:52",
          about="Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, "
                "“elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting "
-               "the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them."),
+               "the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. Ramban on "
+               "Bereishis 49:10: the Hasmoneans, saints without whom the Torah would have been forgotten, were "
+               "punished for taking the kingship, which belonged to Yehudah."),
 
     # --- Mishnah --------------------------------------------------------------------------------------
     dict(path="mishnah/middot-1-6", refs=["Mishnah Middot 1:6"], versions=MISHNAH, title="Mishnah Middos 1:6",
@@ -451,6 +472,17 @@ CATALOGUE = [
     dict(path="bavli/sanhedrin-91a", refs=["Sanhedrin 91a"], versions=TALMUD, title="Bavli Sanhedrin 91a",
          bears_on="1:1-9",
          about="Geviha ben Pesisa answers the Africans, Egyptians and Ishmaelites before Alexander of Macedon."),
+    dict(path="bavli/sotah-48b", refs=["Sotah 48b"], versions=TALMUD, title="Bavli Sotah 48b",
+         bears_on="4:45; 9:27; 14:45 (Sefaria)",
+         about="When the last prophets, Chaggai, Zechariah and Malachi, died, the holy spirit departed from "
+               "Israel; and the Urim and Tumim ceased with the first prophets."),
+    dict(path="bavli/kiddushin-66a", refs=["Kiddushin 66a"], versions=TALMUD, title="Bavli Kiddushin 66a",
+         bears_on="14:39-50 (Sefaria); chapters 13-16",
+         about="King Yannai's feast: “Let the crown of kingship suffice you; leave the crown of priesthood "
+               "to the seed of Aharon.” The Hasmonean union of rule and High Priesthood, questioned."),
+    dict(path="bavli/taanit-29a", refs=["Taanit 29a"], versions=TALMUD, title="Bavli Taanis 29a",
+         bears_on="2:1; 14:33 (Sefaria)",
+         about="The Temple was destroyed on the day the watch of Yehoyariv, the Hasmoneans' watch, served."),
     dict(path="bavli/sotah-49b", refs=["Sotah 49b"], versions=TALMUD, title="Bavli Sotah 49b",
          bears_on="background to 1:14-17",
          about="“Cursed is one who teaches his son Greek wisdom,” said at the siege during the Hasmonean "
@@ -1015,6 +1047,25 @@ where Rahlfs has Γαζαρα (Gezer), as Fränkel does.
 | 18-19 | 19-20 |  | 32-35 | 33-36 |  | 55 | 52b |
 | 20 | 21a |  | 36 | 37a |  | 56 | 53 |
 | 21 | 21b |  | 37 | 37b |  |  |  |
+
+## Verse map, I Maccabees 14
+
+Sefaria numbers 52 verses; Rahlfs and most English Bibles number 49. Brenton's text has "At Saramel"
+at 14:31 (Sefaria), where Rahlfs has the untranslated ασαραμελ; "sang" at 14:39, where Rahlfs has "saw"; and Jarib
+for Joarib at 14:33.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-17 | 1-17 |  | 29 | 27a |  | 42 | 37 |
+| 18 | 18-19 |  | 30 | 27b |  | 43 | 38-39 |
+| 19 | 20a |  | 31 | 27c-28 |  | 44-45 | 40-41 |
+| 20 | 20b |  | 32 | 29a |  | 46 | 42-43a |
+| 21 | 21 |  | 33 | 29b |  | 47 | 43b |
+| 22 | 22a |  | 34 | 30a |  | 48-49 | 44-45 |
+| 23 | 22b |  | 35 | 30b-31 |  | 50 | 46-47 |
+| 24-26 | 23-25 |  | 36-39 | 32-35 |  | 51-52 | 48-49 |
+| 27 | 26a |  | 40 | 36a |  |  |  |
+| 28 | 26b |  | 41 | 36b |  |  |  |
 
 ## Not here yet
 
