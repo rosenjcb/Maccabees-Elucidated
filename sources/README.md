@@ -61,6 +61,7 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-13.json](scripture/verses-cited-in-chapter-13.json) | Verses cited in the notes to chapter 13 | 13:1-56 | Every Scripture verse the chapter 13 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-14.json](scripture/verses-cited-in-chapter-14.json) | Verses cited in the notes to chapter 14 | 14:1-52 | Every Scripture verse the chapter 14 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-15.json](scripture/verses-cited-in-chapter-15.json) | Verses cited in the notes to chapter 15 | 15:1-43 | Every Scripture verse the chapter 15 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/verses-cited-in-chapter-16.json](scripture/verses-cited-in-chapter-16.json) | Verses cited in the notes to chapter 16 | 16:1-25 | Every Scripture verse the chapter 16 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi, Radak and Ramban on verses cited in the notes | 1:19 (elephants); 2:66-70; 14:52; 15:34 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. Ramban on Bereishis 49:10: the Hasmoneans, saints without whom the Torah would have been forgotten, were punished for taking the kingship, which belonged to Yehudah. Rashi on Bereishis 1:1: if the nations call Israel robbers for taking the land, the whole earth is God's, to give to whom He will. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
@@ -415,6 +416,19 @@ Sefaria numbers 43 verses; Rahlfs and most English Bibles number 41. Brenton's t
 | 10 | 11-12 |  | 27 | 28a |  | 38 | 36b |
 | 11-14 | 13-16 |  | 28 | 28b |  | 39-43 | 37-41 |
 | 15 | 17-18 |  | 29-30 | 29-30 |  |  |  |
+
+## Verse map, I Maccabees 16
+
+Sefaria numbers 25 verses; Rahlfs and most English Bibles number 24. Brenton's text has "the holy
+trumpets" at 16:9 (Sefaria), where Rahlfs has only "the trumpets".
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 |  | 13 | 13 |  | 23 | 21b |
+| 2 | 2a |  | 14 | 14a |  | 24 | 22 |
+| 3 | 2b |  | 15 | 14b |  | 25 | 23-24 |
+| 4-11 | 3-10 |  | 16-21 | 15-20 |  |  |  |
+| 12 | 11-12 |  | 22 | 21a |  |  |  |
 
 ## Not here yet
 

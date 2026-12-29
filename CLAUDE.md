@@ -10,7 +10,7 @@ pitfalls already hit.
   edition (Schottenstein style). It is not a web page and not a Claude artifact. Don't publish
   artifacts for this project.
 - **One PDF in the repo:** `I Maccabees - elucidated.pdf`, the book, typeset with LuaLaTeX. It holds
-  every chapter written so far, each starting on a new page. Everything else in the repo is source
+  all sixteen chapters, each starting on a new page. Everything else in the repo is source
   or scripts. Don't commit other PDFs, previews or build output. (An earlier version laid the pages
   out in Chrome; the owner chose LaTeX for its better line breaking and fuller pages, and that
   version was removed.)
@@ -204,5 +204,6 @@ quick look while writing one; it leaves the book's PDF alone. The full book take
    last has more than 30pt unused; look at the previews.
 5. Build the whole book with `python build.py`, then commit and push.
 
-The title page lists the chapters in the book ("Chapters 1–2") until all sixteen are done; the
-PDF's title says the same (`build/meta.tex`, written by `make_tex.py`).
+All sixteen chapters are written; the steps above are for revising one. The title page names a chapter
+range ("Chapters 1–2") only when the build holds fewer than all sixteen, as `--chapters` does; the PDF's
+title says the same (`build/meta.tex`, written by `make_tex.py`).

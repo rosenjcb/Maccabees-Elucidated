@@ -1,6 +1,6 @@
 # Maccabees, Elucidated
 
-A typeset Hebrew–English edition of **I Maccabees**, chapters 1–15 so far. It is laid out like the classic
+A typeset Hebrew–English edition of **I Maccabees**, all sixteen chapters. It is laid out like the classic
 elucidated Jewish editions: Hebrew text at the top of each page, a phrase-by-phrase English
 elucidation below it, and footnotes in two columns at the bottom.
 
@@ -92,7 +92,7 @@ previews.
 ## Limitations
 
 - The Hebrew has no vowels, because Fränkel's text on Sefaria has none.
-- Chapters 1–15 are done. Each chapter needs its own hand-made phrase alignment and notes.
+- All sixteen chapters are done, each with its own hand-made phrase alignment and notes.
 - The original Hebrew of I Maccabees is lost. Fränkel and Brenton both translate the Greek, so they
   sometimes differ, for example in verse 17.
 - Sefaria's verse numbers differ from those of most English Bibles (62 verses in chapter 1, not 64;

@@ -1,0 +1,107 @@
+{
+ "title": "Verses cited in the notes to chapter 16",
+ "refs": [
+  "I Samuel 12:2",
+  "Numbers 10:9",
+  "Deuteronomy 17:20",
+  "Genesis 37:18",
+  "Zechariah 1:7",
+  "Exodus 21:14",
+  "II Samuel 13:28",
+  "Genesis 44:4",
+  "Psalms 22:17",
+  "Genesis 37:21",
+  "Genesis 14:13",
+  "I Samuel 24:12",
+  "Esther 2:23",
+  "I Kings 15:23"
+ ],
+ "url": "https://www.sefaria.org/I_Samuel_12%3A2",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Tanach with Text Only",
+   "license": "Public Domain",
+   "source": "http://www.tanach.us/Tanach.xml",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "license": "Public Domain",
+   "source": "http://opensiddur.org/2010/08/%D7%AA%D7%A0%D7%B4%D7%9A-the-holy-scriptures-a-new-translation-jps-1917/",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "I Samuel 12:2",
+   "he": "ועתה הנה המלך מתהלך לפניכם ואני זקנתי ושבתי ובני הנם אתכם ואני התהלכתי לפניכם מנערי עד היום הזה",
+   "en": "And now, behold, the king walketh before you; and I am old and grayheaded; and, behold, my sons are with you; and I have walked before you from my youth unto this day."
+  },
+  {
+   "ref": "Numbers 10:9",
+   "he": "וכי תבאו מלחמה בארצכם על הצר הצרר אתכם והרעתם בחצצרות ונזכרתם לפני יהוה אלהיכם ונושעתם מאיביכם",
+   "en": "And when ye go to war in your land against the adversary that oppresseth you, then ye shall sound an alarm with the trumpets; and ye shall be remembered before the LORD your God, and ye shall be saved from your enemies."
+  },
+  {
+   "ref": "Deuteronomy 17:20",
+   "he": "לבלתי רום לבבו מאחיו ולבלתי סור מן המצוה ימין ושמאול למען יאריך ימים על ממלכתו הוא ובניו בקרב ישראל",
+   "en": "that his heart be not lifted up above his brethren, and that he turn not aside from the commandment, to the right hand, or to the left; to the end that he may prolong his days in his kingdom, he and his children, in the midst of Israel."
+  },
+  {
+   "ref": "Genesis 37:18",
+   "he": "ויראו אתו מרחק ובטרם יקרב אליהם ויתנכלו אתו להמיתו",
+   "en": "And they saw him afar off, and before he came near unto them, they conspired against him to slay him."
+  },
+  {
+   "ref": "Zechariah 1:7",
+   "he": "ביום עשרים וארבעה לעשתי עשר חדש הוא חדש שבט בשנת שתים לדריוש היה דבר יהוה אל זכריה בן ברכיהו בן עדוא הנביא לאמר",
+   "en": "Upon the four and twentieth day of the eleventh month, which is the month Shebat, in the second year of Darius, came the word of the LORD unto Zechariah the son of Berechiah, the son of Iddo, the prophet, saying—"
+  },
+  {
+   "ref": "Exodus 21:14",
+   "he": "וכי יזד איש על רעהו להרגו בערמה מעם מזבחי תקחנו למות",
+   "en": "And if a man come presumptuously upon his neighbour, to slay him with guile; thou shalt take him from Mine altar, that he may die."
+  },
+  {
+   "ref": "II Samuel 13:28",
+   "he": "ויצו אבשלום את נעריו לאמר ראו נא כטוב לב אמנון ביין ואמרתי אליכם הכו את אמנון והמתם אתו אל תיראו הלוא כי אנכי צויתי אתכם חזקו והיו לבני חיל",
+   "en": "And Absalom commanded his servants, saying: ‘Mark ye now, when Amnon’s heart is merry with wine; and when I say unto you: Smite Amnon, then kill him, fear not; have not I commanded you? be courageous, and be valiant.’"
+  },
+  {
+   "ref": "Genesis 44:4",
+   "he": "הם יצאו את העיר לא הרחיקו ויוסף אמר לאשר על ביתו קום רדף אחרי האנשים והשגתם ואמרת אלהם למה שלמתם רעה תחת טובה",
+   "en": "And when they were gone out of the city, and were not yet far off, Joseph said unto his steward: ‘Up, follow after the men; and when thou dost overtake them, say unto them: Wherefore have ye rewarded evil for good?"
+  },
+  {
+   "ref": "Psalms 22:17",
+   "he": "כי סבבוני כלבים עדת מרעים הקיפוני כארי ידי ורגלי",
+   "en": "For dogs have encompassed me; a company of evil-doers have inclosed me; like a lion, they are at my hands and my feet."
+  },
+  {
+   "ref": "Genesis 37:21",
+   "he": "וישמע ראובן ויצלהו מידם ויאמר לא נכנו נפש",
+   "en": "And Reuben heard it, and delivered him out of their hand; and said: ‘Let us not take his life.’"
+  },
+  {
+   "ref": "Genesis 14:13",
+   "he": "ויבא הפליט ויגד לאברם העברי והוא שכן באלני ממרא האמרי אחי אשכל ואחי ענר והם בעלי ברית אברם",
+   "en": "And there came one that had escaped, and told Abram the Hebrew—now he dwelt by the terebinths of Mamre the Amorite, brother of Eshcol, and brother of Aner; and these were confederate with Abram."
+  },
+  {
+   "ref": "I Samuel 24:12",
+   "he": "ואבי ראה גם ראה את כנף מעילך בידי כי בכרתי את כנף מעילך ולא הרגתיך דע וראה כי אין בידי רעה ופשע ולא חטאתי לך ואתה צדה את נפשי לקחתה",
+   "en": "Moreover, my father, see, yea, see the skirt of thy robe in my hand; for in that I cut off the skirt of thy robe, and killed thee not, know thou and see that there is neither evil nor transgression in my hand, and I have not sinned against thee, though thou layest wait for my soul to take it."
+  },
+  {
+   "ref": "Esther 2:23",
+   "he": "ויבקש הדבר וימצא ויתלו שניהם על עץ ויכתב בספר דברי הימים לפני המלך",
+   "en": "And when inquisition was made of the matter, and it was found to be so, they were both hanged on a tree; and it was written in the book of the chronicles before the king."
+  },
+  {
+   "ref": "I Kings 15:23",
+   "he": "ויתר כל דברי אסא וכל גבורתו וכל אשר עשה והערים אשר בנה הלא המה כתובים על ספר דברי הימים למלכי יהודה רק לעת זקנתו חלה את רגליו",
+   "en": "Now the rest of all the acts of Asa, and all his might, and all that he did, and the cities which he built, are they not written in the book of the chronicles of the kings of Judah? But in the time of his old age he was diseased in his feet."
+  }
+ ]
+}

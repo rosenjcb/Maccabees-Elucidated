@@ -1,0 +1,104 @@
+{
+ "title": "Bavli Sotah 33a",
+ "refs": [
+  "Sotah 33a"
+ ],
+ "url": "https://www.sefaria.org/Sotah_33a",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Wikisource Talmud Bavli",
+   "license": "CC-BY-SA",
+   "source": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "William Davidson Edition - English",
+   "license": "CC-BY-NC",
+   "source": "https://korenpub.com/collections/the-noe-edition-koren-talmud-bavli-1",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Sotah 33a:1",
+   "he": "כל התורה בכל לשון נאמרה דאי סלקא דעתך בלשון הקודש נאמרה והיו דכתב רחמנא למה לי",
+   "en": "that **the entire Torah may be recited in any language, as, if it should enter your mind** to say **that** the entire Torah **may be recited** only **in the sacred tongue** and not in any other language, **why do I** need **that which the Merciful One writes: “And** these words, which I command you this day, **will be”?** If in fact it is prohibited for one to recite any portion of the Torah in a language other than Hebrew, then prohibiting the recitation of Shema in a language other than Hebrew is superfluous. Since the Torah specifically requires Shema to be recited in Hebrew, it must be because the rest of the Torah may be recited in any language."
+  },
+  {
+   "ref": "Sotah 33a:2",
+   "he": "איצטריך משום דכתיב שמע",
+   "en": "The Gemara rejects this suggestion: This is not unquestionably so, as the phrase “and these words, which I command you this day, will be” **is necessary** in this case **because “hear” is** also **written.** Had it not said “and these words, which I command you this day, will be,” it would have been derived from the word “hear” that Shema may be recited in any language, in accordance with the opinion of the Rabbis. Therefore, the phrase “and these words, which I command you this day, will be” is necessary."
+  },
+  {
+   "ref": "Sotah 33a:3",
+   "he": "לימא קסברי רבנן כל התורה כולה בלשון קודש נאמרה דאי סלקא דעתך בכל לשון שמע דכתב רחמנא למה לי",
+   "en": "The Gemara asks: **Shall we say** that **the Rabbis hold** that **the entire Torah may be recited** only **in the sacred tongue** and not in any other language? **As, if it should enter your mind** to say **that** the Torah **may be recited in any language, why do I** need **that which the Merciful One writes: “Hear”?** It is permitted for one to recite the entire Torah in any language, rendering a specific requirement with regard to Shema superfluous."
+  },
+  {
+   "ref": "Sotah 33a:4",
+   "he": "איצטריך משום דכתיב והיו",
+   "en": "The Gemara rejects this: The word “hear” **is necessary** in any case, **because “and** these words, which I command you this day, **will be” is** also **written.** Had it not been for the word “hear,” the Rabbis would have understood that it is prohibited to recite Shema in any other language, in accordance with the opinion of Rabbi Yehuda HaNasi. Therefore, the word “hear” is necessary."
+  },
+  {
+   "ref": "Sotah 33a:5",
+   "he": "תפלה רחמי היא כל היכי דבעי מצלי",
+   "en": "§ It is stated in the mishna that the Amida **prayer** may be recited in any language. The reason for this is that since prayer **is** a request for divine **mercy, one may pray in any way that one desires.**"
+  },
+  {
+   "ref": "Sotah 33a:6",
+   "he": "ותפלה בכל לשון והאמר רב יהודה לעולם אל ישאל אדם צרכיו בלשון ארמית דאמר רבי יוחנן כל השואל צרכיו בלשון ארמי אין מלאכי השרת נזקקין לו לפי שאין מלאכי השרת מכירין בלשון ארמי",
+   "en": "The Gemara asks: **But** may **prayer** really be recited **in any language? But didn’t Rav Yehuda say: A person should never request in the Aramaic language** that **his needs** be met, **as Rabbi Yoḥanan said** that with regard to **anyone who requests in the Aramaic language** that **his needs** be met, **the ministering angels do not attend to him, as the ministering angels are not familiar [makkirin] with the Aramaic language?**"
+  },
+  {
+   "ref": "Sotah 33a:7",
+   "he": "לא קשיא הא ביחיד הא בצבור",
+   "en": "The Gemara answers: This is **not difficult,** as **that** statement of Rabbi Yoḥanan is referring **to** the prayer of **an individual,** who needs the support of the angels, whereas **this** statement of the mishna is referring **to communal** prayer."
+  },
+  {
+   "ref": "Sotah 33a:8",
+   "he": "ואין מלאכי השרת מכירין בלשון ארמי והתניא יוחנן כהן גדול שמע ב\"ק מבית קדש הקדשים שהוא אומר נצחו טליא דאזלו לאגחא קרבא לאנטוכיא ושוב מעשה בשמעון הצדיק ששמע בת קול מבית קדש הקדשים שהוא אומר בטילת עבידתא דאמר שנאה לאייתאה על היכלא ונהרג גסקלגס ובטלו גזירותיו וכתבו אותה שעה וכיוונו ובלשון ארמי היה אומר",
+   "en": "The Gemara asks: **And are the ministering angels not familiar with the Aramaic language? But isn’t it taught** in a baraita (Tosefta 13:5): **Yoḥanan the High Priest heard a Divine Voice** emerging **from the House of the Holy of Holies that was saying: The youth who went to wage war in Antokhya have been victorious. And** there was **another incident involving Shimon HaTzaddik, who heard a Divine Voice** emerging **from the House of the Holy of Holies that was saying: The decree that the enemy intended to bring against the Temple is annulled, and Gaskalgas,** Caligula, **has been killed and his decrees have been voided. And** people **wrote** down **that time** that the Divine Voice was heard, **and** later found that it **matched** exactly the moment that Caligula was killed. The Gemara concludes: **And** this Divine Voice **was speaking in the Aramaic language.**"
+  },
+  {
+   "ref": "Sotah 33a:9",
+   "he": "אי בעית אימא בת קול שאני דלאשמועי עבידא ואי בעית אימא גבריאל הוה דאמר מר בא גבריאל ולימדו שבעים לשון",
+   "en": "The Gemara answers: **If you wish, say** that the **Divine Voice is different, as its purpose is to communicate** a message, and therefore it also communicates in Aramaic. **And if you wish, say** instead that **it was** the angel **Gabriel, as the Master said** with regard to Joseph: **Gabriel came and taught him seventy languages,** as he knows all of the languages, as opposed to the other angels, who do not."
+  },
+  {
+   "ref": "Sotah 33a:10",
+   "he": "ברכת המזון דכתיב (דברים ח, י) ואכלת ושבעת וברכת את ה' אלהיך בכל לשון שאתה מברך",
+   "en": "§ It is stated in the mishna that **Grace after Meals** may be recited in any language. **As it is written: “And you shall eat, and be satisfied, and bless the Lord your God”** (Deuteronomy 8:10). The word “bless” is homiletically interpreted to mean: **In any language that you bless.**"
+  },
+  {
+   "ref": "Sotah 33a:11",
+   "he": "שבועת העדות דכתיב (ויקרא ה, א) ונפש כי תחטא ושמעה קול אלה בכל לשון שהיא שומעת",
+   "en": "It is stated in the mishna that **an oath of testimony** may be said in any language, **as it is written: “And if anyone sins, in that he heard the voice of adjuration”** (Leviticus 5:1). The emphasis on hearing in the verse is interpreted to mean that it can be recited **in any language that a person hears,** i.e., understands."
+  },
+  {
+   "ref": "Sotah 33a:12",
+   "he": "שבועת הפקדון אתיא תחטא תחטא משבועת העדות",
+   "en": "It is stated in the mishna that **an oath on a deposit** may be taken in any language. This **is derived** by means of a verbal analogy **from** the word **“sins”** (Leviticus 5:21) that appears in the portion of an oath on a deposit, and the word **“sins”** (Leviticus 5:1) that is mentioned in the portion of **an oath of testimony.**"
+  },
+  {
+   "ref": "Sotah 33a:13",
+   "he": "ואלו נאמרין בלשון הקודש מקרא ביכורים וחליצה כו' עד מקרא ביכורים כיצד (דברים כו, ה) וענית ואמרת לפני ה' אלהיך ולהלן הוא אומר (דברים כז, יד) וענו הלוים ואמרו אל כל איש ישראל מה ענייה האמורה להלן בלשון הקודש אף כאן בלה\"ק",
+   "en": "§ It is stated in the mishna: **And these are recited** only **in the sacred tongue: The recitation of** the verses that one recounts when bringing the **first fruits** to the Temple; **and ḥalitza… How** is it derived that the **recitation** when bringing the **first fruits** is recited specifically in Hebrew? When the Torah discusses this mitzva it states: **“And you shall speak and say before the Lord your God”** (Deuteronomy 26:5), **and below,** in the discussion of the blessings and curses, **it states: “And the Levites shall speak and say to all the men of Israel”** (Deuteronomy 27:14). **Just as there,** in the portion of the Levites, they speak **in the sacred tongue, so too here,** in the portion of the first fruits, the recitation is **in the sacred tongue.**"
+  },
+  {
+   "ref": "Sotah 33a:14",
+   "he": "ולוים גופייהו מנלן אתיא קול קול ממשה כתיב הכא קול רם וכתיב התם (שמות יט, יט) משה ידבר והאלהים יעננו בקול מה להלן בלשון הקודש אף כאן בלשון הקודש",
+   "en": "The Gemara asks: **And from where do we** derive that **the Levites themselves** answered in Hebrew? The Gemara answers: It is **derived from** a verbal analogy between the word **“voice”** that appears here, in the portion of the blessings and curses, and the word **“voice”** in the verse that relates to **Moses. It is written here: “With a loud voice”** (Deuteronomy 27:14), **and it is written there: “Moses spoke, and God answered him by a voice”** (Exodus 19:19). **Just as there,** the Ten Commandments were stated **in the sacred tongue, so too here,** the Levites spoke **in the sacred tongue.**"
+  },
+  {
+   "ref": "Sotah 33a:15",
+   "he": "חליצה כיצד וכו' ורבנן האי ככה מאי עבדי ליה מיבעי להו לדבר שהוא מעשה מעכב",
+   "en": "It is stated in the mishna: **How** is it derived that the recitation at **a ḥalitza** ceremony must be in Hebrew? The verse states: “And she shall speak and say: So shall it be done to the man that doth not build up his brother’s house” (Deuteronomy 25:9). Rabbi Yehuda derives this halakha from the phrase: “And she shall speak and say: So” (Deuteronomy 25:9). The Gemara asks: **And what do the Rabbis do with,** i.e., how do they interpret, **this** word **“so”? They require** it **to** teach that any **matter** detailed in the portion **that is an action is indispensable** to the ḥalitza ceremony, as the verse states: “So shall it be done.” However, the other aspects of the ritual, e.g., the recitations, are not indispensable, and in their absence the ritual is valid after the fact."
+  },
+  {
+   "ref": "Sotah 33a:16",
+   "he": "ור' יהודה מכה ככה ורבנן כה ככה לא משמע להו",
+   "en": "**And Rabbi Yehuda** derives this halakha **from** the fact that the verse could have used the shorter form of the word **so [ko],** and instead uses the longer form of the word **so [kakha].** He therefore derives both halakhot from this word. **And the Rabbis do not learn anything from** the difference between **ko** and **kakha.**"
+  }
+ ]
+}

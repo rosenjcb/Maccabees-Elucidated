@@ -299,6 +299,15 @@ CATALOGUE = [
          bears_on="15:1-43",
          about="Every Scripture verse the chapter 15 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-16", versions=TANAKH,
+         title="Verses cited in the notes to chapter 16",
+         refs=["I Samuel 12:2", "Numbers 10:9", "Deuteronomy 17:20",
+               "Genesis 37:18", "Zechariah 1:7", "Exodus 21:14", "II Samuel 13:28", "Genesis 44:4",
+               "Psalms 22:17", "Genesis 37:21", "Genesis 14:13", "I Samuel 24:12", "Esther 2:23",
+               "I Kings 15:23"],
+         bears_on="16:1-25",
+         about="Every Scripture verse the chapter 16 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
                "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
@@ -488,6 +497,14 @@ CATALOGUE = [
          bears_on="15:5 (Sefaria)",
          about="The coin of Jerusalem: David and Shlomo on one side, Jerusalem the holy city on the other; and "
                "the coin of Avraham."),
+    dict(path="bavli/berakhot-29a", refs=["Berakhot 29a"], versions=TALMUD, title="Bavli Berachos 29a",
+         bears_on="16:25 (Sefaria)",
+         about="“Do not trust in yourself until the day of your death”: Yochanan the Kohen Gadol served eighty "
+               "years in the High Priesthood and in the end became a Sadducee."),
+    dict(path="bavli/sotah-33a", refs=["Sotah 33a"], versions=TALMUD, title="Bavli Sotah 33a",
+         bears_on="16:25 (Sefaria)",
+         about="Yochanan the Kohen Gadol hears a heavenly voice from the Holy of Holies: the young men who "
+               "went to war at Antioch have won. Josephus tells the same of Hyrcanus (Antiquities 13.10.3)."),
     dict(path="bavli/sotah-48b", refs=["Sotah 48b"], versions=TALMUD, title="Bavli Sotah 48b",
          bears_on="4:45; 9:27; 14:45 (Sefaria)",
          about="When the last prophets, Chaggai, Zechariah and Malachi, died, the holy spirit departed from "
@@ -1098,6 +1115,19 @@ Sefaria numbers 43 verses; Rahlfs and most English Bibles number 41. Brenton's t
 | 10 | 11-12 |  | 27 | 28a |  | 38 | 36b |
 | 11-14 | 13-16 |  | 28 | 28b |  | 39-43 | 37-41 |
 | 15 | 17-18 |  | 29-30 | 29-30 |  |  |  |
+
+## Verse map, I Maccabees 16
+
+Sefaria numbers 25 verses; Rahlfs and most English Bibles number 24. Brenton's text has "the holy
+trumpets" at 16:9 (Sefaria), where Rahlfs has only "the trumpets".
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 |  | 13 | 13 |  | 23 | 21b |
+| 2 | 2a |  | 14 | 14a |  | 24 | 22 |
+| 3 | 2b |  | 15 | 14b |  | 25 | 23-24 |
+| 4-11 | 3-10 |  | 16-21 | 15-20 |  |  |  |
+| 12 | 11-12 |  | 22 | 21a |  |  |  |
 
 ## Not here yet
 
