@@ -1,0 +1,74 @@
+{
+ "title": "Bavli Bava Kamma 97b",
+ "refs": [
+  "Bava Kamma 97b"
+ ],
+ "url": "https://www.sefaria.org/Bava_Kamma_97b",
+ "fetched": "2026-12-29",
+ "versions": {
+  "he": {
+   "version": "Wikisource Talmud Bavli",
+   "license": "CC-BY-SA",
+   "source": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+   "via": "sefaria.org"
+  },
+  "en": {
+   "version": "William Davidson Edition - English",
+   "license": "CC-BY-NC",
+   "source": "https://korenpub.com/collections/the-noe-edition-koren-talmud-bavli-1",
+   "via": "sefaria.org"
+  }
+ },
+ "segments": [
+  {
+   "ref": "Bava Kamma 97b:1",
+   "he": "נותן לו מטבע היוצא באותה שעה ושמואל אמר יכול לומר לו לך הוציאו במישן אמר רב נחמן מסתברא מילתיה דשמואל דאית ליה אורחא למיזל למישן אבל לית ליה אורחא לא",
+   "en": "The debtor **gives him a coin that is in circulation at that time** with which he repays the loan. **And Shmuel says** that the debtor **can say to** the creditor: I am giving you a coin like the one you gave me, although you cannot utilize it here. **Go spend it in Meishan,** i.e., a distant place where this coin is still in circulation. **Rav Naḥman said: Shmuel’s statement is reasonable when** the creditor **has a way to go to Meishan,** i.e., he intends to travel there, and therefore the debtor can tell him to spend the coin when he arrives at his destination. **But** if **he has no way** to go to Meishan, i.e., he does not intend to go there, the debtor may **not** give him these coins. Rather, he must give him coins that are in circulation in their current location."
+  },
+  {
+   "ref": "Bava Kamma 97b:2",
+   "he": "איתיביה רבא לרב נחמן אין מחללין על המעות שאינם יוצאות כיצד היו לו מעות כוזביות ירושלמיות או של מלכים הראשונים אין מחללין הא של אחרונים דומיא דראשונים מחללין",
+   "en": "**Rava raised an objection to Rav Naḥman** from a baraita (Tosefta, Ma’aser Sheni 1:6): **One cannot desacralize** second-tithe produce by transferring its sanctity **onto coins that are not in circulation. How so? If one had coins of bar Kokheva [Kozeviyyot],** coins **of Jerusalem, or** coins **of earlier kings,** all of which are no longer in use, one **cannot desacralize** second**-**tithe produce by transferring its sanctity onto them. Rava infers: **But** if one had coins **of later,** i.e., current, kings, that are **similar to** the coins of the **earlier** kings in that they have been invalidated in his location, since they are still valid elsewhere, one **can desacralize** the second-tithe produce by transferring its sanctity onto them. The baraita does not make a distinction as to whether the owner of the produce intends to travel to the location where those coins are in use or not."
+  },
+  {
+   "ref": "Bava Kamma 97b:3",
+   "he": "א\"ל הכא במאי עסקינן כשאין מלכיות מקפידות זו על זו",
+   "en": "Rav Naḥman **said to him: With what are we dealing here** in the baraita? We are dealing with a case **where** the **kingdoms are not particular with one another.** They allow a coin that has been invalidated in their province to be taken out of their borders and spent in a province where it is valid. Since these coins can be given to those planning to travel to the location where it is valid, it is considered to be a valid coin even in the location of the one desacralizing the second-tithe produce."
+  },
+  {
+   "ref": "Bava Kamma 97b:4",
+   "he": "אלא כי אמר שמואל כשמלכיות מקפידות זו על זו היכי מצי ממטי להו דממטי לה ע\"י הדחק דלא בחשי ואי משכחי קפדי",
+   "en": "The Gemara asks: **But,** according to this explanation, **when Shmuel said** that the debtor can repay his debt with invalidated coins only if the creditor intends to travel to a location where they are valid, he is speaking of a case **where** the **kingdoms are particular with each other.** If so, **how can he bring** these coins to Meishan without the authorities confiscating them? The Gemara responds: Shmuel is discussing a case **where** the creditor can **bring them with difficulty,** as in a case **where** the authorities **do not search, but if they find** any invalid coins **they are particular** to confiscate them. It is therefore possible to bring these coins into the other kingdom. Nevertheless, since the authorities are particular, one who does not plan to travel there will not be able to exchange these coins with anyone in his location."
+  },
+  {
+   "ref": "Bava Kamma 97b:5",
+   "he": "ת\"ש אין מחללין על מעות של כאן והן בבבל ושל בבל והן כאן של בבל והן בבבל מחללין קתני מיהת אין מחללין על מעות של כאן והן בבבל אע\"ג דסופו למיסק להתם",
+   "en": "The Gemara questions Shmuel’s opinion: **Come** and **hear** what was taught in a baraita (Tosefta, Ma’aser Sheni 1:6): **One cannot desacralize** second-tithe produce by transferring its sanctity **onto money of** Eretz Yisrael, i.e., **here,** when **they,** the coins and their owner, **are in Babylonia. And** one cannot do so onto money **of Babylonia when they,** the coins and their owner, **are here** in Eretz Yisrael. If one uses money **of Babylonia and they are in Babylonia,** one **can desacralize** the second-tithe produce. **In any event,** the baraita **teaches:** One **cannot desacralize** second-tithe produce by transferring its sanctity **onto money of** Eretz Yisrael, **here,** when **they are in Babylonia.** And this is stated **even though they will ultimately ascend to there,** Eretz Yisrael, as the very purpose of transferring the sanctity to the coins is to spend them in Jerusalem."
+  },
+  {
+   "ref": "Bava Kamma 97b:6",
+   "he": "הכא במאי עסקינן כשמלכיות מקפידות זו על זו אי הכי של בבל והן בבבל למאי חזו חזו דזבין בהו בהמה ומסיק לירושלים",
+   "en": "The Gemara answers: **With what are we dealing here?** We are dealing with a case **where** the **kingdoms are** especially **particular with one another,** and it is impossible to transport coins from one location to the other. The Gemara asks: **If so,** if the kingdoms are especially particular with one another, then with regard to the case in the baraita, in which sanctity is transferred onto money **of Babylonia and they are in Babylonia, for what are these** coins **fit?** In any case they cannot be brought to Jerusalem. The Gemara responds: **They are fit for purchasing an animal with them** in Babylonia **that will be brought up to Jerusalem.**"
+  },
+  {
+   "ref": "Bava Kamma 97b:7",
+   "he": "והתניא התקינו שיהו המעות יוצאות בירושלים מפני כך א\"ר זירא לא קשיא כאן בזמן שיד ישראל תקיפה על אומות העולם כאן בזמן שיד אומות העולם תקיפה על עצמן",
+   "en": "With regard to the statement of the baraita, that one cannot desacralize second-tithe produce by transferring its sanctity onto Babylonian money when in Eretz Yisrael, the Gemara asks: **But isn’t it taught** in a baraita: The Sages **instituted that** all **money shall circulate in Jerusalem because of this reason,** i.e., so that Jews from all locations will be able to use their local currencies? **Rabbi Zeira said:** This is **not difficult. Here,** the baraita that states that all money is valid in Jerusalem is referring to **a time when the authority of the Jewish people is dominant over the nations of the world** and could enforce the rabbinic enactments. **There,** the baraita that states that sanctity may not be transferred onto Babylonian money when in Eretz Yisrael, is referring to **a time when the authority of the nations of the world is dominant over them,** i.e., the Jews, at which time foreign currency was not usable in Jerusalem."
+  },
+  {
+   "ref": "Bava Kamma 97b:8",
+   "he": "ת\"ר איזהו מטבע של ירושלים דוד ושלמה מצד אחד וירושלים עיר הקודש מצד אחר ואיזהו מטבע של אברהם אבינו זקן וזקינה מצד אחד ובחור ובתולה מצד אחר",
+   "en": "Having mentioned the coins of Jerusalem, the Gemara notes: **The Sages taught: What is** the **coin of** ancient **Jerusalem?** The names **David and Solomon** were inscribed **on one side, and Jerusalem the Holy City** was **on** the **other side. And what is** the **coin of Abraham our forefather? An old man and an old woman,** representing Abraham and Sarah, were inscribed **on one side, and a young man and a young woman,** representing Isaac and Rebecca, were **on** the **other side.**"
+  },
+  {
+   "ref": "Bava Kamma 97b:9",
+   "he": "בעא מיניה רבא מרב חסדא המלוה את חבירו על המטבע והוסיפו עליו מהו אמר לו נותן לו מטבע היוצא באותה שעה א\"ל ואפילו כי נפיא א\"ל אין א\"ל אפי' כי תרטיא א\"ל אין",
+   "en": "§ **Rava inquired of Rav Ḥisda: What is** the halakha in the case of **one who lends** money to **another on** the condition that he repay the loan in **coin,** i.e., with the specific denomination of a currency, **and** the government **added to** the size of the coin, so that a coin of the same denomination now weighs more? Is the debtor obligated to return the newly adjusted coin, or can he repay the debt according to the prior weight of the coin that he borrowed? Rav Ḥisda **said to him: He gives him** the **coin that is in circulation at the time** of the payment. Rava **said to him: And** is this the halakha **even** if the new coin is as large **as a sieve?** Rav Ḥisda **said to him: Yes.** Rava **said to him:** And is this the halakha **even** if it is as large **as a quarter-kav [tartiya]?** Rav Ḥisda **said to him: Yes.**"
+  },
+  {
+   "ref": "Bava Kamma 97b:10",
+   "he": "והא קא זיילין פירי אמר רב אשי חזינן אי מחמת טיבעא זיל מנכינן ליה",
+   "en": "Rava challenged: **But** by increasing the weight of this coin, the **produce has decreased in price,** and since more produce can be purchased with this coin, giving it to the creditor as repayment is a form of interest. **Rav Ashi said: We examine** the situation: **If** the produce **decreased in price due to** the change in the weight of **the coin,** the debt **is reduced for** the debtor and the creditor is repaid with coins that equal the prior value of the loan."
+  }
+ ]
+}

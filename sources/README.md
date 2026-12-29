@@ -60,7 +60,8 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [scripture/verses-cited-in-chapter-12.json](scripture/verses-cited-in-chapter-12.json) | Verses cited in the notes to chapter 12 | 12:1-55 | Every Scripture verse the chapter 12 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-13.json](scripture/verses-cited-in-chapter-13.json) | Verses cited in the notes to chapter 13 | 13:1-56 | Every Scripture verse the chapter 13 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
 | [scripture/verses-cited-in-chapter-14.json](scripture/verses-cited-in-chapter-14.json) | Verses cited in the notes to chapter 14 | 14:1-52 | Every Scripture verse the chapter 14 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
-| [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi, Radak and Ramban on verses cited in the notes | 1:19 (elephants); 2:66-70; 14:52 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. Ramban on Bereishis 49:10: the Hasmoneans, saints without whom the Torah would have been forgotten, were punished for taking the kingship, which belonged to Yehudah. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
+| [scripture/verses-cited-in-chapter-15.json](scripture/verses-cited-in-chapter-15.json) | Verses cited in the notes to chapter 15 | 15:1-43 | Every Scripture verse the chapter 15 notes quote or cite, outside Daniel 8-12, to check the quotations against. Add a verse here when a note starts citing it. | he: Public Domain; en: Public Domain |
+| [scripture/commentaries-on-cited-verses.json](scripture/commentaries-on-cited-verses.json) | Rashi, Radak and Ramban on verses cited in the notes | 1:19 (elephants); 2:66-70; 14:52; 15:34 | Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, “elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. Ramban on Bereishis 49:10: the Hasmoneans, saints without whom the Torah would have been forgotten, were punished for taking the kingship, which belonged to Yehudah. Rashi on Bereishis 1:1: if the nations call Israel robbers for taking the land, the whole earth is God's, to give to whom He will. | he: CC-BY, CC-BY-NC, CC0, Public Domain |
 | [mishnah/middot-1-6.json](mishnah/middot-1-6.json) | Mishnah Middos 1:6 | 1:53, 57; 4:43-45 | In the chamber of the Beis HaMoked the Hasmoneans stored the stones of the Altar “that the kings of Greece had defiled” (ששקצום מלכי יון). | he: Public Domain; en: CC-BY |
 | [mishnah/middot-2-3.json](mishnah/middot-2-3.json) | Mishnah Middos 2:3 | 1:22-24, 37-39 | The thirteen breaches that the kings of Greece made in the soreg, the lattice around the Temple; when they were repaired, thirteen prostrations were instituted opposite them. | he: Public Domain; en: CC-BY |
 | [mishnah/middot-3.json](mishnah/middot-3.json) | Mishnah Middos 3 | 4:44-47, 55 | The Altar and the court. 3:4: the Altar's stones were whole stones from the valley of Beis Kerem, dug from below virgin soil, on which no iron had been raised, for iron was created to shorten man's days and the Altar to lengthen them. 3:8: the crowns (עטרות) seen in the windows of the Heichal. | he: Public Domain; en: CC-BY |
@@ -102,6 +103,9 @@ which the Greek file has and Fränkel's Hebrew doesn't.
 | [bavli/menachot-28b.json](bavli/menachot-28b.json) | Bavli Menachos 28b | 1:23; 4:48 | The Menorah of the Hasmoneans, first of iron spits overlaid with tin, then silver, then gold. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/tamid-31b-32b.json](bavli/tamid-31b-32b.json) | Bavli Tamid 31b-32b | 1:1-9 | Alexander of Macedon questions the elders of the south, and reaches the gate of Gan Eden; the eye that is never satisfied. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sanhedrin-91a.json](bavli/sanhedrin-91a.json) | Bavli Sanhedrin 91a | 1:1-9 | Geviha ben Pesisa answers the Africans, Egyptians and Ishmaelites before Alexander of Macedon. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/bava-kamma-97b.json](bavli/bava-kamma-97b.json) | Bavli Bava Kamma 97b | 15:5 (Sefaria) | The coin of Jerusalem: David and Shlomo on one side, Jerusalem the holy city on the other; and the coin of Avraham. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/berakhot-29a.json](bavli/berakhot-29a.json) | Bavli Berachos 29a | 16:25 (Sefaria) | “Do not trust in yourself until the day of your death”: Yochanan the Kohen Gadol served eighty years in the High Priesthood and in the end became a Sadducee. | he: CC-BY-SA; en: CC-BY-NC |
+| [bavli/sotah-33a.json](bavli/sotah-33a.json) | Bavli Sotah 33a | 16:25 (Sefaria) | Yochanan the Kohen Gadol hears a heavenly voice from the Holy of Holies: the young men who went to war at Antioch have won. Josephus tells the same of Hyrcanus (Antiquities 13.10.3). | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/sotah-48b.json](bavli/sotah-48b.json) | Bavli Sotah 48b | 4:45; 9:27; 14:45 (Sefaria) | When the last prophets, Chaggai, Zechariah and Malachi, died, the holy spirit departed from Israel; and the Urim and Tumim ceased with the first prophets. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/kiddushin-66a.json](bavli/kiddushin-66a.json) | Bavli Kiddushin 66a | 14:39-50 (Sefaria); chapters 13-16 | King Yannai's feast: “Let the crown of kingship suffice you; leave the crown of priesthood to the seed of Aharon.” The Hasmonean union of rule and High Priesthood, questioned. | he: CC-BY-SA; en: CC-BY-NC |
 | [bavli/taanit-29a.json](bavli/taanit-29a.json) | Bavli Taanis 29a | 2:1; 14:33 (Sefaria) | The Temple was destroyed on the day the watch of Yehoyariv, the Hasmoneans' watch, served. | he: CC-BY-SA; en: CC-BY-NC |
@@ -395,6 +399,22 @@ for Joarib at 14:33.
 | 24-26 | 23-25 |  | 36-39 | 32-35 |  | 51-52 | 48-49 |
 | 27 | 26a |  | 40 | 36a |  |  |  |
 | 28 | 26b |  | 41 | 36b |  |  |  |
+
+## Verse map, I Maccabees 15
+
+Sefaria numbers 43 verses; Rahlfs and most English Bibles number 41. Brenton's text has Aradus at
+15:21 (Sefaria), where Rahlfs has Phaselis (Fränkel פזילוס), and Aradus again at 15:22, as Rahlfs does.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1-2 |  | 16-19 | 19-22 |  | 31 | 31a |
+| 3 | 3a |  | 20 | 23a |  | 32 | 31b |
+| 4 | 3b-4 |  | 21 | 23b |  | 33-35 | 32-34 |
+| 5 | 5-6 |  | 22 | 23c |  | 36 | 35a |
+| 6-9 | 7-10 |  | 23-26 | 24-27 |  | 37 | 35b-36a |
+| 10 | 11-12 |  | 27 | 28a |  | 38 | 36b |
+| 11-14 | 13-16 |  | 28 | 28b |  | 39-43 | 37-41 |
+| 15 | 17-18 |  | 29-30 | 29-30 |  |  |  |
 
 ## Not here yet
 

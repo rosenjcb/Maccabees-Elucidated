@@ -289,17 +289,29 @@ CATALOGUE = [
          bears_on="14:1-52",
          about="Every Scripture verse the chapter 14 notes quote or cite, outside Daniel 8-12, to check the "
                "quotations against. Add a verse here when a note starts citing it."),
+    dict(path="scripture/verses-cited-in-chapter-15", versions=TANAKH,
+         title="Verses cited in the notes to chapter 15",
+         refs=["Deuteronomy 13:14", "Psalms 46:9", "Nehemiah 10:32", "Deuteronomy 26:19", "Esther 7:7",
+               "Joshua 6:1", "Genesis 4:5", "Amos 1:9", "Jeremiah 2:7", "I Kings 10:5", "Judges 11:15",
+               "II Kings 18:36", "Exodus 11:8", "Esther 1:12", "II Chronicles 26:6",
+               "Deuteronomy 17:18", "Joshua 12:23", "Genesis 14:13", "Numbers 16:13", "Isaiah 1:20", "Numbers 20:18",
+               "Esther 1:4", "Zephaniah 2:5"],
+         bears_on="15:1-43",
+         about="Every Scripture verse the chapter 15 notes quote or cite, outside Daniel 8-12, to check the "
+               "quotations against. Add a verse here when a note starts citing it."),
     dict(path="scripture/commentaries-on-cited-verses",
          refs=["Rashi on I Kings 10:22", "Radak on I Kings 10:22", "Rashi on Deuteronomy 33:11",
                "Ramban on Genesis 32:4", "Onkelos Numbers 24:24",
-               "Targum Jonathan on Obadiah 1:20", "Ramban on Genesis 49:10"],
+               "Targum Jonathan on Obadiah 1:20", "Ramban on Genesis 49:10",
+               "Rashi on Genesis 1:1"],
          versions={"he": ("hebrew", [])},
-         title="Rashi, Radak and Ramban on verses cited in the notes", bears_on="1:19 (elephants); 2:66-70; 14:52",
+         title="Rashi, Radak and Ramban on verses cited in the notes", bears_on="1:19 (elephants); 2:66-70; 14:52; 15:34",
          about="Rashi and Radak on I Melachim 10:22, quoting Targum Yonasan: שנהבים is שן דפיל, "
                "“elephant's tooth.” Rashi on Devarim 33:11: Moshe foresaw Chashmonai and his sons fighting "
                "the Greeks, “twelve sons of Chashmonai and Elazar” against myriads, and prayed for them. Ramban on "
                "Bereishis 49:10: the Hasmoneans, saints without whom the Torah would have been forgotten, were "
-               "punished for taking the kingship, which belonged to Yehudah."),
+               "punished for taking the kingship, which belonged to Yehudah. Rashi on Bereishis 1:1: if the nations "
+               "call Israel robbers for taking the land, the whole earth is God's, to give to whom He will."),
 
     # --- Mishnah --------------------------------------------------------------------------------------
     dict(path="mishnah/middot-1-6", refs=["Mishnah Middot 1:6"], versions=MISHNAH, title="Mishnah Middos 1:6",
@@ -472,6 +484,10 @@ CATALOGUE = [
     dict(path="bavli/sanhedrin-91a", refs=["Sanhedrin 91a"], versions=TALMUD, title="Bavli Sanhedrin 91a",
          bears_on="1:1-9",
          about="Geviha ben Pesisa answers the Africans, Egyptians and Ishmaelites before Alexander of Macedon."),
+    dict(path="bavli/bava-kamma-97b", refs=["Bava Kamma 97b"], versions=TALMUD, title="Bavli Bava Kamma 97b",
+         bears_on="15:5 (Sefaria)",
+         about="The coin of Jerusalem: David and Shlomo on one side, Jerusalem the holy city on the other; and "
+               "the coin of Avraham."),
     dict(path="bavli/sotah-48b", refs=["Sotah 48b"], versions=TALMUD, title="Bavli Sotah 48b",
          bears_on="4:45; 9:27; 14:45 (Sefaria)",
          about="When the last prophets, Chaggai, Zechariah and Malachi, died, the holy spirit departed from "
@@ -1066,6 +1082,22 @@ for Joarib at 14:33.
 | 24-26 | 23-25 |  | 36-39 | 32-35 |  | 51-52 | 48-49 |
 | 27 | 26a |  | 40 | 36a |  |  |  |
 | 28 | 26b |  | 41 | 36b |  |  |  |
+
+## Verse map, I Maccabees 15
+
+Sefaria numbers 43 verses; Rahlfs and most English Bibles number 41. Brenton's text has Aradus at
+15:21 (Sefaria), where Rahlfs has Phaselis (Fränkel פזילוס), and Aradus again at 15:22, as Rahlfs does.
+
+| Sefaria | Rahlfs | | Sefaria | Rahlfs | | Sefaria | Rahlfs |
+|---|---|---|---|---|---|---|---|
+| 1-2 | 1-2 |  | 16-19 | 19-22 |  | 31 | 31a |
+| 3 | 3a |  | 20 | 23a |  | 32 | 31b |
+| 4 | 3b-4 |  | 21 | 23b |  | 33-35 | 32-34 |
+| 5 | 5-6 |  | 22 | 23c |  | 36 | 35a |
+| 6-9 | 7-10 |  | 23-26 | 24-27 |  | 37 | 35b-36a |
+| 10 | 11-12 |  | 27 | 28a |  | 38 | 36b |
+| 11-14 | 13-16 |  | 28 | 28b |  | 39-43 | 37-41 |
+| 15 | 17-18 |  | 29-30 | 29-30 |  |  |  |
 
 ## Not here yet
 
