@@ -240,7 +240,7 @@ FN = {
                     f"(<i>I Shmuel</i> 8:20). {he('ושמענו ועשינו')} is Israel’s promise to Moshe at Sinai "
                     "(<i>Devarim</i> 5:24).",
     "shur": f"Megillas Taanis keeps 7 Iyar as {he('חנוכת שור ירושלים')}, the dedication of the wall of "
-            "Jerusalem; its late scholion speaks of the wall {he('כשפרצוהו מלכי יון וגדרוהו בית חשמונאי')}, "
+            f"Jerusalem; its late scholion speaks of the wall {he('כשפרצוהו מלכי יון וגדרוהו בית חשמונאי')}, "
             "breached by the Greek kings and repaired by the Hasmoneans.",
     "yafo": "Josephus: “a friend of his, one Jonathan, the son of Absalom,” sent “for he was afraid lest they "
             "should deliver up the city to Trypho” (<i>Antiquities</i> 13.6.4).",

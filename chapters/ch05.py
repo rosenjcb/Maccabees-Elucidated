@@ -117,8 +117,8 @@ A = {
           "«and told them every thing that had happened to their brethren in the land of Galaad:»")],
     25: [("כי הוליכו הגויים אותם בשבי", "[how the gentiles had taken them captive,]"),
          ("ויכלאום בבצרה ובבצר ובעלמון ובחשבון ובמקד ובקרניים,",
-          "«And how that many of them were shut up in Bosora, and Bosor, and Alema, Casphor, Maked, and "
-          "Carnaim;»"),
+          "«And how that many of them were shut up in Bosora, and Bosor, and Alema,» [Cheshbon] (‹Casphor›), "
+          "«Maked, and Carnaim;»"),
          ("ערים גדולות ובצורות מאוד,", "«all these cities are strong and great:»"),
          ("וגם רבים מהם אסורים בערי הגלעד.",
           "«And that they were shut up in the rest of the cities of the country of Galaad,»")],
@@ -158,10 +158,10 @@ A = {
          ("ויהרוג את כל זכורה", "«and slew all the males therein,»"),
          ("ויבוז את שלל העיר, וייצת אש בקרבה.", "«and received the spoils thereof and burnt it with fire.»")],
     34: [("ואחרי כן שם פעמיו", "«From thence went he,»"),
-         ("אל חשבון ובצרה ומקדה", "«and took Casphon, Maged, Bosor,»"),
+         ("אל חשבון ובצרה ומקדה", "«and took» [Cheshbon] (‹Casphon›), «Maged, Bosor,»"),
          ("ואל יתר ערי הגלעד ויפלו בידו.", "«and the other cities of the country of Galaad.»")],
     35: [("ויהי אחר הדברים האלה ויאסוף טימוטיוס עוד חיל,", "«After these things gathered Timotheus another host»"),
-         ("ויחן על רבה מעבר לנחל.", "«and encamped against Raphon beyond the brook.»")],
+         ("ויחן על רבה מעבר לנחל.", "«and encamped against» [Rabbah] (‹Raphon›) «beyond the brook.»")],
     36: [("וישלח יהודה מרגלים לתור את מחנה האויב,", "«So Judas sent men to espy the host,»"),
          ("וישובו ויאמרו.", "«who brought him word, saying,»")],
     37: [("הנה כל הגויים מסביב נקבצו יחד", "«All the heathen that be round about us are assembled unto them,»"),

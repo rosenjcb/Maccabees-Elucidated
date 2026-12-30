@@ -17,12 +17,14 @@
 \usepackage{array}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
+\usepackage{multicol}
 
 % ---- running heads: page number + ornament + book title on the outer edge, chapter on the inner
 \newcommand\orn{\raisebox{1.2pt}{\rotatebox{45}{\rule{3.6pt}{3.6pt}}}}
 \newcommand\booktitle{\foreignlanguage{hebrew}{\bfseries ספר מקבים א}}
 \newcommand\chaptitle{}% set for each page by paginate.lua: \setchap{<Hebrew ordinal>}
-\newcommand\setchap[1]{\gdef\chaptitle{\foreignlanguage{hebrew}{פרק #1}}}
+\newcommand\setsec[1]{\gdef\chaptitle{\foreignlanguage{hebrew}{#1}}}
+\newcommand\setchap[1]{\setsec{פרק #1}}
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand\headrulewidth{0pt}
@@ -48,12 +50,14 @@
 \newbox\trialbox \newbox\pagebox
 \newbox\fnall \newbox\fncolA \newbox\fncolB \newbox\fntmp \newdimen\fnh \newdimen\fncolw
 \newcommand\pagesetup{\parskip=0pt\relax\hsize=\textwidth\relax\linewidth=\textwidth}
-\newcommand\opener[2]{% #1 Hebrew ordinal, #2 English ordinal (first letter, then \fakesc{...})
+\newcommand\bigopener[2]{% #1 Hebrew title, #2 English title (in capitals and \fakesc{...})
   \vbox{\centering
     \rule{0.55\textwidth}{1.6pt}\par\vskip-1.6pt\rule{0.55\textwidth}{0pt}\par
-    \vskip6pt{\foreignlanguage{hebrew}{\fontsize{27}{30}\selectfont\bfseries פרק #1}}\par
-    \vskip2pt{\fontsize{10.5}{12}\selectfont\addfontfeatures{LetterSpace=6}C\fakesc{HAPTER} #2}\par
+    \vskip6pt{\foreignlanguage{hebrew}{\fontsize{27}{30}\selectfont\bfseries #1}}\par
+    \vskip2pt{\fontsize{10.5}{12}\selectfont\addfontfeatures{LetterSpace=6}#2}\par
     \vskip5pt\rule{0.55\textwidth}{.5pt}\par}\vskip10pt}
+% #1 Hebrew ordinal, #2 English ordinal (first letter, then \fakesc{...})
+\newcommand\opener[2]{\bigopener{פרק #1}{C\fakesc{HAPTER} #2}}
 \newcommand\hebblock[1]{%
   \begin{otherlanguage}{hebrew}\fontsize{15}{22.5}\selectfont
     \parindent=0pt\parskip=2pt\tolerance=4000\emergencystretch=2em\noindent #1\par
@@ -61,8 +65,6 @@
   \vskip6pt\hrule height .9pt\vskip7pt}
 \newcommand\elublock[1]{{\fontsize{10.2}{14.3}\selectfont\parindent=1.5em\emergencystretch=1em #1\par}}
 \newcommand\elintro[1]{\par\vskip3pt\indent #1\par\vskip4pt}
-\newcommand\colophon[1]{\par\vskip14pt\hrule height .5pt\vskip5pt
-  {\fontsize{8.3}{11}\selectfont\noindent #1\par}}
 \newcommand\fnitem[2]{\par\indent\textbf{#1.}\ #2\par\vskip2.5pt}
 \newcommand\fnfig[3]{\par\vskip3pt\noindent
   \fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\centering
@@ -86,9 +88,31 @@
   \vskip8pt\hrule height .6pt
   \hbox to\textwidth{\vtop to\fnh{\unvbox\fncolA\vss}\hfil\vtop to\fnh{\unvbox\fncolB\vss}}}
 
+% ---- front and back matter (build/front.tex and build/back.tex, from preface.py and backmatter.py), set
+% by LaTeX's own page breaking: the notice on the back of the title page, the Preface, Sources, Glossary
+\newcommand\titleverso[1]{\thispagestyle{empty}\vspace*{\fill}
+  {\fontsize{8.3}{11.5}\selectfont\parindent=0pt\parskip=6pt #1\par}\clearpage}
+% #1 running head, #2 Hebrew title, #3 English title. Its first page has no running head, as a chapter's.
+\newenvironment{matter}[3]{\clearpage\thispagestyle{empty}\setsec{#1}\bigopener{#2}{#3}\vskip4pt
+  \fontsize{10.2}{14.3}\selectfont\parindent=1.5em\parskip=0pt\emergencystretch=1em
+  \clubpenalty=10000\widowpenalty=10000}{\par\clearpage}
+\newcommand\mhead[1]{\par\addvspace{12pt plus 3pt}{\centering\fontsize{10.5}{13}\selectfont
+  \addfontfeatures{LetterSpace=6}#1\par}\nobreak\vskip5pt\nobreak}
+\newcommand\mentry[1]{\par{\fontsize{9.4}{12.8}\selectfont\noindent\hangindent=1.5em\hangafter=1
+  #1\par}\vskip2pt}
+\newcommand\ghead[2]{\mhead{#1}{\fontsize{9.4}{12.8}\selectfont\noindent #2\par}\nobreak\vskip2pt}
+\newenvironment{glosslist}{\setlength\columnsep{0.24in}\setlength\multicolsep{6pt}%
+  \begin{multicols}{2}\fontsize{8.8}{11.6}\selectfont
+  \parindent=0pt\rightskip=0pt plus 2em\spaceskip=.3em plus .1em minus .05em}{\end{multicols}}
+\newcommand\gloss[2]{\par\noindent\hangindent=1em\hangafter=1\textbf{#1}\enspace #2\par\vskip1.5pt minus 1pt}% the shrink lets multicol balance a full page
+% A chapter opens on a right-hand page: a page left over before it is left blank.
+\newcommand\clearblank{\clearpage\ifodd\value{page}\else\hbox{}\thispagestyle{empty}\newpage\fi}
+\raggedbottom
+
 \input{build/meta.tex}% \chapspan (the chapters in the book) and the PDF title, from make_tex.py
 
 \begin{document}
+\pagenumbering{roman}
 \begin{titlepage}\centering
   \vspace*{2.2in}
   {\fontsize{30}{34}\selectfont\foreignlanguage{hebrew}{\hebxbold ספר}\par}\vskip0pt
@@ -100,6 +124,8 @@
   {\fontsize{9.5}{15}\selectfont The Hebrew text of Yitzchak Seckel Fränkel\\
     with the English of Brenton’s version,\\ an elucidation, notes and diagrams\par}
 \end{titlepage}
-\setcounter{page}{1}% twoside article doesn't reset it; chapter 1 opens on page 1, a right-hand page
+\input{build/front.tex}
+\clearblank\pagenumbering{arabic}% chapter 1 opens on page 1, a right-hand page
 \directlua{dofile("paginate.lua")}
+\input{build/back.tex}
 \end{document}

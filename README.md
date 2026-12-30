@@ -5,7 +5,9 @@ elucidated Jewish editions: Hebrew text at the top of each page, a phrase-by-phr
 elucidation below it, and footnotes in two columns at the bottom.
 
 The book is [`I Maccabees - elucidated.pdf`](I%20Maccabees%20-%20elucidated.pdf)
-(6.5 × 9.75 in), typeset with LuaLaTeX. Each chapter starts on a new page.
+(6.5 × 9.75 in), typeset with LuaLaTeX. Each chapter starts on a new page. A Preface explains the two
+texts, the method and its limits; at the end, Sources lists every text and work cited, with editions
+and licenses, and a Glossary gives the terms, months, books of Scripture, persons and places.
 
 ## What the page looks like
 
@@ -58,15 +60,17 @@ previews.
 | File | What it does |
 |------|--------------|
 | `chapters/chNN.py` | One chapter's content: sections, phrase alignment, notes, section introductions, diagrams. |
-| `content.py` | Loads the chapters, and holds the closing sources paragraph. |
+| `content.py` | Loads the chapters and the front and back matter. |
+| `preface.py` | The notice on the back of the title page, and the Preface. |
+| `backmatter.py` | Sources and the Glossary, printed after the last chapter. |
 | `texts.py` | Loads and normalizes the Sefaria texts, numbers the footnotes, and checks the alignment against the texts. |
 | `build.py` | Builds the PDF from start to finish. |
-| `make_tex.py` | Converts the content to LaTeX strings in `build/units.lua`. |
+| `make_tex.py` | Converts the chapters to LaTeX strings in `build/units.lua`, and the front and back matter to `build/front.tex` and `build/back.tex`. |
 | `book.tex` | Fonts, sizes, running heads, the title page and the page blocks (Hebrew, elucidation, footnotes). |
 | `paginate.lua` | Fills the pages: each page shows only the Hebrew explained on it. |
 | `fetch_texts.py` | Downloads the two texts from Sefaria's public export. |
 | `fetch_sources.py` | Downloads the source library into `sources/`, and writes `sources/README.md` from its catalogue. |
-| `check_quotes.py` | Checks that every Hebrew quotation in the notes occurs in `data/` or `sources/`. |
+| `check_quotes.py` | Checks that every Hebrew quotation in the notes, Preface, Sources and Glossary occurs in `data/` or `sources/`. |
 | `fetch_fonts.py` | Downloads the fonts into `fonts/`. |
 | `preview.py` | Renders a PDF's pages to PNG with pdf.js in Chrome. |
 | `data/` | The Sefaria text files (the whole book in each language). |
@@ -80,7 +84,8 @@ previews.
   [Sefaria](https://www.sefaria.org/The_Book_of_Maccabees_I.1).
 - **English:** the version Sefaria publishes as "Brenton's Septuagint" (from Wikisource), with one
   verse (2:57) from its "Brenton's Septuagint — updated"; both **CC BY-SA**. `data/en.json` and the
-  PDF carry that license.
+  PDF carry that license. In all but a few verses this text is the King James Version of 1611: 875 of
+  its 954 verses match Wikisource's KJV word for word.
 - The texts come from [Sefaria-Export](https://github.com/Sefaria/Sefaria-Export). That repository
   is now only an index; the files are in the public bucket at
   `storage.googleapis.com/sefaria-export`.

@@ -1,6 +1,7 @@
 """Write build/units.lua: the edition's content (chapters/chNN.py, via content.py) converted to LaTeX
-strings, for the page filler in paginate.lua, and build/meta.tex, the title page's chapter line and the PDF
-title. build.py runs this.
+strings, for the page filler in paginate.lua; build/front.tex and build/back.tex, the front matter (the
+notice and the Preface) and the back matter (Sources and the Glossary); and build/meta.tex, the title page's
+chapter line and the PDF title. build.py runs this.
 
 usage: python -I make_tex.py            (every chapter in chapters/)
        python -I make_tex.py 2  /  2-4  (only those chapters, for a quick look at them)
@@ -13,7 +14,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))  # this repo's own modules (-I leaves the script folder off the path)
 from chapters import EN_ORDINAL, HE_ORDINAL  # noqa: E402
-from content import CHAPTERS, END  # noqa: E402
+from content import CHAPTERS, GLOSSARY, NOTICE, PREFACE, SOURCES  # noqa: E402
 from texts import check, fn_order, gem, load_texts  # noqa: E402
 
 if len(sys.argv) > 1:
@@ -118,7 +119,6 @@ for ch, C in CHAPTERS.items():
                 he += "".join(rf"\hsup{{{n % 1000}}}" for n in fns)
                 units.append({"t": "u", "ch": ch, "en": en, "he": he, "fns": fns, "sec": first})
                 first = False
-units.append({"t": "end", "ch": max(CHAPTERS), "en": html2tex(END), "he": "", "fns": [], "sec": False})
 
 
 def lua_str(s):
@@ -151,6 +151,46 @@ out.append("}")
 dest = ROOT / "build" / "units.lua"
 dest.parent.mkdir(exist_ok=True)
 dest.write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
+def sc(title):
+    """A heading in capitals and small capitals, as the chapter openers set "Chapter One"."""
+    return " ".join(rf"\fakesc{{{w.upper()}}}" if w.islower() else w[0] + rf"\fakesc{{{w[1:].upper()}}}"
+                    for w in title.split())
+
+
+def body(items):
+    """Headings ("h"), paragraphs ("p") and hanging entries ("e") -> LaTeX. A paragraph after a heading
+    has no indent."""
+    out, after_head = [], True
+    for kind, text in items:
+        if kind == "h":
+            out.append(rf"\mhead{{{sc(text)}}}")
+            after_head = True
+        elif kind == "e":
+            out.append(rf"\mentry{{{html2tex(text)}}}")
+            after_head = False
+        else:
+            out.append(("\\noindent " if after_head else "") + html2tex(text) + "\n")
+            after_head = False
+    return "\n".join(out)
+
+
+front = [r"\titleverso{" + "\n\n".join(html2tex(p) for p in NOTICE) + "}",
+         r"\begin{matter}{הקדמה}{הקדמה}{" + sc("Preface") + "}", body(PREFACE), r"\end{matter}"]
+back = [r"\begin{matter}{מקורות}{מקורות}{" + sc("Sources") + "}", body(SOURCES), r"\end{matter}",
+        r"\begin{matter}{מילון}{מילון}{" + sc("Glossary") + "}"]
+for head, intro, entries in GLOSSARY:
+    back.append(rf"\ghead{{{sc(head)}}}{{{html2tex(intro)}}}")
+    back.append(r"\begin{glosslist}")
+    back += [rf"\gloss{{{html2tex(t)}}}{{{html2tex(d)}}}" for t, d in entries]
+    back.append(r"\end{glosslist}")
+back.append(r"\end{matter}")
+for name, parts in (("front.tex", front), ("back.tex", back)):
+    tex = "\n".join(parts) + "\n"
+    assert "%" not in tex.replace(r"\%", ""), f"a stray % in {name}"
+    (ROOT / "build" / name).write_text(tex, encoding="utf-8")
+
 # The title page names the chapters in the book until it has all sixteen.
 chs = sorted(CHAPTERS)
 span = "" if chs == list(range(1, 17)) else (

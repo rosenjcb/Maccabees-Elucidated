@@ -52,9 +52,10 @@ pitfalls already hit.
   `«...unto» [Chetzron] (‹Gazera›)`; note 1 of chapter 1 explains the parentheses.
 - Words the Hebrew has and Brenton lacks go in `[brackets]` in regular type. Other glosses are
   plain text, such as "i.e., Alexander the Great". Never put your own words in bold.
-- **Mark your own work as yours.** Footnote 1 and the closing "Sources" paragraph tell the reader
-  that the notes, introductions and diagrams were written for this edition. Keep both, and keep the
-  CC BY-SA attribution for the English.
+- **Mark your own work as yours.** Footnote 1 of chapter 1, the notice on the back of the title page,
+  the Preface and the Sources at the end tell the reader that the elucidation, notes, introductions
+  and diagrams were written for this edition. Keep them, and keep the CC BY-SA attribution for the
+  English.
 - **Facts in the notes must be right.** Cite only references you are sure of (book, chapter, verse;
   Talmud page). When unsure, cut the claim rather than hedge it. Quote Hebrew unvocalized unless you
   are certain of the vowels; the main text has no vowels either.
@@ -102,8 +103,8 @@ notes**: it lists each file, the verses of I Maccabees it bears on, what it says
 ## Where the content lives: `chapters/`
 
 Each chapter is a module, `chapters/ch01.py`, `chapters/ch02.py`, ..., found by `chapters.load()`.
-`content.py` loads them all as `CHAPTERS` and holds `END`, the closing sources paragraph, which
-prints once, after the last chapter. A chapter module defines:
+`content.py` loads them all as `CHAPTERS`, with the front and back matter (next section). A chapter
+module defines:
 
 | Name | Holds |
 |------|-------|
@@ -115,9 +116,34 @@ prints once, after the last chapter. A chapter module defines:
 
 English markup: `«...»` is bold Brenton text, `‹...›` (inside `«»` or alone) is Brenton text in regular
 type, for words the Hebrew phrase lacks, `{fn:key}` is a footnote marker, `%H%` is HASHEM (in
-notes too). Everything else is escaped as plain text. Notes (`FN`, `INTROS`, `END`) use a small HTML subset:
+notes too). Everything else is escaped as plain text. Notes (`FN`, `INTROS`, and the front and back
+matter) use a small HTML subset:
 `<i>`, `<b>` and `<span lang="he" dir="rtl">` (from `he()`). `make_tex.py` converts exactly these
 and stops on any other tag, so add a conversion there before you use a new one.
+
+## The front and back matter: `preface.py`, `backmatter.py`
+
+- `preface.py`: `NOTICE`, the paragraphs on the back of the title page (texts, licenses, fonts), and
+  `PREFACE`, a list of `("h", heading)` and `("p", paragraph)` items: what the book is, why this
+  edition, the two texts and their limits, how to read a page, names and numbering, the notes.
+- `backmatter.py`: `SOURCES`, the same kind of list plus `("e", entry)` items with a hanging indent
+  (the texts of the edition, every work the notes cite, licenses), and `GLOSSARY`, a list of
+  `(heading, intro, [(term, definition)])` sections set in two columns: terms, months, books of
+  Scripture, persons, places.
+- **Keep them in step with the chapters.** A note that cites a work, tractate or commentary not yet
+  in `SOURCES`, or uses a term or name not yet in `GLOSSARY`, needs an entry there too. The same rule
+  for facts applies: each claim in the Preface has a comment saying where it was checked.
+- The English is, in all but a few verses, the King James Version of 1611; Brenton's Apocrypha of 1851
+  were largely an adaptation of it (the introduction to ebible.org's Updated Brenton says so).
+  Compared with Wikisource's "Bible (King James)/1 Maccabees", 875 of its 954 verses agree word for
+  word, and most of the rest differ in a spelling. The real revisions are at 1:1-3, 2:57 and a handful of others. The Preface
+  and Sources say so; they still call it "the version that Sefaria publishes as Brenton's Septuagint",
+  which is how Sefaria labels it.
+- The front matter has roman page numbers (title page i, notice ii, Preface from iii), and chapter 1
+  opens on page 1, a right-hand page; `\clearblank` adds a blank page before it if needed. These
+  pages, and Sources and the Glossary after the last chapter, are set by LaTeX's own page breaking,
+  not by `paginate.lua`. The macros (`matter`, `\mhead`, `\mentry`, `\ghead`, `glosslist`,
+  `\gloss`) are in `book.tex`; `make_tex.py` writes `build/front.tex` and `build/back.tex`.
 
 ## How the book is built
 
@@ -128,10 +154,11 @@ quick look while writing one; it leaves the book's PDF alone. The full book take
 1. `fetch_fonts.py`, if `fonts/` is missing: Frank Ruhl Libre and STIX Two Text as static TTFs.
 2. `make_tex.py`: runs the text checks and turns each unit into two LaTeX strings, its Hebrew for
    the top block and its elucidation. It writes them, with the notes and diagrams, to
-   `build/units.lua`. Then `check_quotes.py` checks the notes' Hebrew quotations against `data/`
-   and `sources/`.
+   `build/units.lua`, and the front and back matter to `build/front.tex` and `build/back.tex`.
+   Then `check_quotes.py` checks the Hebrew quotations of the notes, Preface, Sources and Glossary
+   against `data/` and `sources/`.
 3. `lualatex book.tex`. `book.tex` sets up the fonts, sizes, running heads, title page and page
-   blocks, then runs `paginate.lua`. That places one unit at a time: it appends the unit's Hebrew
+   blocks, sets the front matter, then runs `paginate.lua`, then sets the back matter. That places one unit at a time: it appends the unit's Hebrew
    phrase to the top block, its elucidation to the middle and its new footnotes to the bottom,
    typesets the whole candidate page into a box with `tex.runtoks`, and compares its height with
    `\textheight`. If the page is too tall, the unit is taken back and starts the next page. A
@@ -165,6 +192,10 @@ quick look while writing one; it leaves the book's PDF alone. The full book take
   rest of the page, and TeX fails with "File ended while scanning use of \fnblock".
   `make_tex.py` joins each diagram into one line and drops its `%` line endings, and an assert
   guards this. Don't put a literal `%` in a diagram.
+- A note string that uses `{he(...)}` must be an f-string, including each continuation line that
+  holds one. Otherwise the braces print literally, the Hebrew is set in the Latin font, and the log
+  shows "Missing character: There is no ... in font STIXTwoText" (chapter 13's note on Megillas
+  Taanis had this). Look for those lines in `build/book.log` after a build.
 - The fonts are static TTFs without small caps. `\textsc` falls back to upright type and logs
   "Font shape ... /m/sc undefined". Use `\fakesc{...}` (capitals at 80%) instead.
 - Every measurement typesets the page again, so each warning appears many times in the log. Count
@@ -194,7 +225,7 @@ quick look while writing one; it leaves the book's PDF alone. The full book take
   and Brenton also often say different things in a verse: chunks of Brenton may move to another
   verse of the same section, as in 2:6-7 and 2:21-23.
 - The English is the version Sefaria calls "Brenton's Septuagint" (from Wikisource), except 2:57,
-  which Sefaria's merged text takes from "Brenton's Septuagint -- updated". `END` says so. If a later
+  which Sefaria's merged text takes from "Brenton's Septuagint -- updated". Sources says so. If a later
   chapter mixes versions too, say so there.
 - Sefaria's merge left a stray verse number inside Brenton's text at 7:3 ("4"), 9:68 ("66") and
   13:7 ("8"). Leave it out of the bold chunks; `texts.check` ignores a leftover that is a bare number.

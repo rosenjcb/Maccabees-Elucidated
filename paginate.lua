@@ -29,11 +29,8 @@ local function page_tex(pg, final)
       elseif not elupar then elu[#elu + 1] = "\\par\\noindent " end
       elupar = true
       elu[#elu + 1] = u.en .. " "
-    elseif u.t == "intro" then
+    else -- a section introduction
       elu[#elu + 1] = "\\elintro{" .. u.en .. "}"
-      elupar = false
-    else
-      elu[#elu + 1] = "\\colophon{" .. u.en .. "}"
       elupar = false
     end
   end

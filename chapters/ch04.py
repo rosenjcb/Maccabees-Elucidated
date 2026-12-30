@@ -210,7 +210,7 @@ A = {
           "«Look, at what time and what day the heathen had profaned it, even in that was it "
           "dedicated»{fn:sameday}"),
          ("ויהללו לה׳ בשירים ובכינורות בחלילים ובמצלצלים.",
-          "[with praise to %H%,] «with songs, and citherns, and harps, and cymbals.»{fn:nechemyah}")],
+          "[with praise to %H%,] «with songs, and citherns, and harps, and cymbals.»{fn:nechemiah}")],
     53: [("ויפלו על פניהם", "«Then ‹all the people› fell upon their faces,»"),
          ("וישתחוו לה׳", "«worshipping and praising the God of heaven,»"),
          ("על אשר נתן להם עוז ותשועה.", "«who had given them good success.»")],
@@ -352,9 +352,9 @@ FN = {
     "sameday": "On 25 Kislev of the year 145 the heathen had first sacrificed on the idol altar (1:53, 57); "
                "the new Altar was dedicated on the same day three years later, in 164 BCE, as Josephus also "
                "notes (<i>Antiquities</i> 12.7.6). <i>II Maccabees</i> counts two years (10:3, 5).",
-    "nechemyah": "So the wall of Jerusalem was dedicated in Nechemyah’s day: "
+    "nechemiah": "So the wall of Jerusalem was dedicated in Nechemiah’s day: "
                  f"{he('לעשת חנכה ושמחה ובתודות ובשיר מצלתים נבלים ובכנרות')}, “to keep the dedication with "
-                 "gladness, with thanksgiving and with song, with cymbals, lutes and harps” (<i>Nechemyah</i> "
+                 "gladness, with thanksgiving and with song, with cymbals, lutes and harps” (<i>Nechemiah</i> "
                  "12:27).",
     "eight": f"{he('זאת חנכת המזבח')}, “this was the dedication of the Altar,” the Torah says of the "
              "princes’ offerings when the Mishkan was set up (<i>Bamidbar</i> 7:84, 88), and this is the "

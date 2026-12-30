@@ -1,5 +1,6 @@
-"""Check that every Hebrew or Aramaic quotation in the notes and introductions occurs in a source:
-Fränkel's text (data/he.json) or a file in sources/. Vowels, cantillation and punctuation are ignored.
+"""Check that every Hebrew or Aramaic quotation in the notes, introductions, Preface, Sources and Glossary
+occurs in a source: Fränkel's text (data/he.json) or a file in sources/. Vowels, cantillation and
+punctuation are ignored.
 
 A quotation may drop a one-letter prefix of its first word (ו, ש, ד, ...), as quotations usually do.
 A quotation that is not found prints a QUOTE: line. Either the quotation is wrong, or its source is not
@@ -24,6 +25,11 @@ TERMS = {
     "מנין שטרות",  # the later name of the Seleucid era (note "era")
     "מדיחים",  # "those who lead astray", the term of Devarim 13 (note "belial")
     "חסידים",  # "the pious", Fränkel's word for the Assideans (2:45)
+    "ספר מקבים א",  # the book's title (the notice)
+    "כתובים אחרונים",  # the title of Fränkel's translation (Preface, Sources)
+    "הספרים החיצונים",  # the title of Kahana's edition (Sources)
+    "צידון",  # Sidon (Glossary); Fränkel has it only with two prefixes, ומצידון (5:14)
+    "עלמון",  # Alema (Glossary); Fränkel has it only with two prefixes, ובעלמון (5:25)
 }
 PREFIXES = "ושדהבכלמ"
 
@@ -51,6 +57,12 @@ def main():
     for ch, C in content.CHAPTERS.items():
         strings += [(f"{ch}:{k}", t) for k, t in C.FN.items()]
         strings += [(f"{ch}:intro {i + 1}", t) for i, t in enumerate(C.INTROS)]
+    strings += [(f"notice {i + 1}", t) for i, t in enumerate(content.NOTICE)]
+    strings += [(f"{name} {i + 1}", t) for name, items in (("preface", content.PREFACE),
+                                                           ("sources", content.SOURCES))
+                for i, (_, t) in enumerate(items)]
+    for head, intro, entries in content.GLOSSARY:
+        strings += [(f"glossary {head}", intro)] + [(f"glossary {t}", t + " " + d) for t, d in entries]
     missing = 0
     for key, text in strings:
         for q in re.findall(r'<span lang="he" dir="rtl">(.*?)</span>', text):
