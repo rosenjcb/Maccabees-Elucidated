@@ -3,6 +3,11 @@
 -- taller than \textheight, it undoes the unit and starts a new page with it. A footnote stays on the
 -- page of its first marker; a diagram that does not fit moves to a later page. Each chapter starts a new
 -- page. TeX does the line breaking, hyphenation and columns.
+--
+-- book.tex loads this file before the front matter: every page of the chapters is planned and set into
+-- a box first, so that the contents can give each chapter's page. maccabees.ship() sends the pages out
+-- after the front matter. maccabees.mark() and mpage() keep the pages of the front and back matter for
+-- the contents (build/pagemarks.lua, from the last run).
 
 maccabees = maccabees or {}
 local M = maccabees
@@ -15,7 +20,7 @@ local function page_tex(pg, final)
   local s = { "\\setbox", TB, "=\\vbox", final and " to\\textheight" or "", "{\\pagesetup " }
   if pg.first then
     local c = D.chapters[pg.ch]
-    s[#s + 1] = "\\opener{" .. c.he .. "}{" .. c.en .. "}"
+    s[#s + 1] = "\\chdest{c." .. pg.ch .. "}\\opener{" .. c.he .. "}{" .. c.en .. "}"
   end
   local heb, elu = {}, {}
   local hebpar, elupar = false, false
@@ -30,7 +35,7 @@ local function page_tex(pg, final)
       elupar = true
       elu[#elu + 1] = u.en .. " "
     else -- a section introduction
-      elu[#elu + 1] = "\\elintro{" .. u.en .. "}"
+      elu[#elu + 1] = "\\elintro{" .. u.dest .. "}{" .. u.en .. "}"
       elupar = false
     end
   end
@@ -40,7 +45,9 @@ local function page_tex(pg, final)
   if #pg.items > 0 then
     local f = {}
     for _, it in ipairs(pg.items) do
-      if it.fn then f[#f + 1] = "\\fnitem{" .. D.fns[it.fn].n .. "}{" .. D.fns[it.fn].tex .. "}"
+      if it.fn then  -- the note's place (n.<chapter>.<number>), for the links to it, goes with its number
+        local n = D.fns[it.fn].n
+        f[#f + 1] = "\\fnitem{\\vdest{n." .. it.fn // 1000 .. "." .. n .. "}" .. n .. "}{" .. D.fns[it.fn].tex .. "}"
       else f[#f + 1] = D.figs[it.fig] end
     end
     s[#s + 1] = "\\fnblock{" .. table.concat(f) .. "}"
@@ -152,9 +159,58 @@ while #pending > 0 do
 end
 finish(cur, true)
 
-function M.put(i) tex.box[PB] = pages[i].box end
 texio.write_nl("term and log", "[paginate] " .. #pages .. " pages")
-for i = 1, #pages do  -- a chapter's first page has no running head
-  tex.sprint((pages[i].first and "\\thispagestyle{empty}" or "") .. "\\setchap{" ..
-    D.chapters[pages[i].ch].he .. "}\\directlua{maccabees.put(" .. i .. ")}\\box\\pagebox\\newpage")
+
+-- The page on which chapter c opens; chapter 1 opens on page 1.
+function M.chpage(c)
+  for i, p in ipairs(pages) do
+    if p.first and p.ch == c then return tostring(i) end
+  end
+  return "?"
+end
+
+local shipping = false
+function M.put(i) tex.box[PB] = pages[i].box end
+function M.ship()
+  shipping = true
+  -- The PDF's page labels follow the printed numbers: roman for the front matter, then 1, 2, ...
+  local front = status.total_pages
+  tex.sprint("\\pdfextension catalog{/PageLabels<</Nums[0<</S/r>>" .. front .. "<</S/D>>]>>/PageMode/UseOutlines}")
+  for i = 1, #pages do  -- a chapter's first page has no running head
+    tex.sprint((pages[i].first and "\\thispagestyle{empty}" or "") .. "\\setchap{" ..
+      D.chapters[pages[i].ch].he .. "}\\directlua{maccabees.put(" .. i .. ")}\\box\\pagebox\\newpage")
+  end
+end
+
+-- The front matter's pages (roman) are kept as numbers; the back matter's as their distance from the last
+-- page of the chapters, which changes only when the back matter does.
+local MARKS = "build/pagemarks.lua"
+local ok, last = pcall(dofile, MARKS)
+local old, new = ok and type(last) == "table" and last or {}, {}
+local function roman(n)
+  local out = ""
+  for _, p in ipairs({ { 10, "x" }, { 9, "ix" }, { 5, "v" }, { 4, "iv" }, { 1, "i" } }) do
+    while n >= p[1] do out, n = out .. p[2], n - p[1] end
+  end
+  return out
+end
+function M.mpage(key)
+  local m = old[key]
+  if not m then return "?" end
+  return m.n and roman(m.n) or tostring(#pages + m.off)
+end
+function M.mark(key, page)  -- called as the page is shipped out (\latelua)
+  local m = shipping and { off = page - #pages } or { n = page }
+  local o = old[key]
+  if not o or o.n ~= m.n or o.off ~= m.off then
+    texio.write_nl("term and log", "[contents] the page of " .. key .. " has changed: run LuaLaTeX again")
+  end
+  new[key] = m
+  local f = io.open(MARKS, "w")
+  f:write("return {\n")
+  for k, v in pairs(new) do
+    f:write(string.format("  [%q] = {%s = %d},\n", k, v.n and "n" or "off", v.n or v.off))
+  end
+  f:write("}\n")
+  f:close()
 end

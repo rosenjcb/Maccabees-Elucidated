@@ -21,6 +21,25 @@ HE_ORDINAL = {1: "ראשון", 2: "שני", 3: "שלישי", 4: "רביעי", 5:
 EN_ORDINAL = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight",
               9: "Nine", 10: "Ten", 11: "Eleven", 12: "Twelve", 13: "Thirteen", 14: "Fourteen",
               15: "Fifteen", 16: "Sixteen"}
+# What each chapter tells, for the contents: one line, drawn from the chapter's introduction (INTROS[0]).
+SUMMARY = {
+    1: "Antiochus Epiphanes, the Hellenizers, the plunder of the Sanctuary, and the decrees",
+    2: "Mattisyahu at Modiin: his lament, the revolt, and his charge to his sons",
+    3: "Yehudah’s first victories, and the assembly at Mizpah",
+    4: "Emmaus, Beis Tzur, and the dedication of the Altar",
+    5: "The wars with Edom and Ammon, and the rescue of the Jews of Galilee and Gilead",
+    6: "The death of Antiochus Epiphanes, the battle of Beis Zecharyah, and the peace",
+    7: "Alcimus, Bacchides, and Nicanor’s Day",
+    8: "The league with Rome",
+    9: "Yehudah’s death; Yonasan in his place; the peace with Bacchides",
+    10: "Yonasan made Kohen Gadol; Alexander’s wedding at Ptolemais; the battle of Azotus",
+    11: "Ptolemy and Alexander, Demetrius II, Tryphon, and the plain of Chatzor",
+    12: "Rome and Sparta, Hamath, the walls of Jerusalem, and Yonasan taken at Ptolemais",
+    13: "Shimon succeeds Yonasan; the monument at Modiin; Gezer and the Akra taken",
+    14: "Demetrius captured; the praise of Shimon; the league renewed; the decree of 18 Elul",
+    15: "Antiochus VII’s letter, the siege of Dor, Rome’s letter, and Shimon’s answer to Athenobius",
+    16: "The defeat of Cendebeus, Shimon murdered at Dok, and his son Yochanan",
+}
 
 
 def E(s):

@@ -6,53 +6,81 @@ two columns. Both use the HTML subset of the notes (<i>, <b> and he()), and %H% 
 turns them into build/back.tex.
 
 Editions and licenses are those recorded in data/*.json and sources/*.json ("versions"); the lists of
-tractates are those the notes cite. Keep both in step with the notes when they change.
+tractates are those the notes cite. Keep both in step with the notes when they change. The works' titles
+link to them (<a href>; make_tex.py links the citations in these strings itself, as in the notes).
 """
 from chapters import he
+from links import sefaria
+
+
+def a(url, text):
+    return f'<a href="{url}">{text}</a>'
+
+
+def on_sefaria(title, text):
+    """text, linked to the work on Sefaria."""
+    return a(sefaria(title), text)
+
+
+TAANIS = on_sefaria("Megillat Ta'anit", "Megillas Taanis,")
+AL_HANISSIM = on_sefaria("Siddur Ashkenaz, Shabbat, Minchah, Amidah, Thanksgiving, Al Hanisim for Chanukkah",
+                         "Al HaNissim,")
+GREEK_1 = ("https://el.wikisource.org/wiki/"
+           "%CE%9C%CE%B1%CE%BA%CE%BA%CE%B1%CE%B2%CE%B1%CE%AF%CF%89%CE%BD_%CE%91%27_%28Rahlfs%29")
 
 SOURCES = [
     ("p",
      "The texts of this edition, and the works cited in its notes and introductions, with the editions "
      "consulted. The Hebrew and English texts were taken from Sefaria’s public text export and are printed "
      "as published there. The other works were consulted in the digital editions published by Sefaria "
-     "(sefaria.org), which records the source and license of each, except the Greek of I and II Maccabees, "
-     "which was taken from Greek Wikisource."),
+     f"({a('https://www.sefaria.org/', 'sefaria.org')}), which records the source and license of each, except "
+     "the Greek of I and II Maccabees, which was taken from Greek Wikisource. In the digital edition the "
+     "titles below and the citations in the notes are links to the texts."),
 
     ("h", "The Texts of This Edition"),
     ("e",
      f"<b>The Hebrew text.</b> Seckel Isaac Fränkel, {he('כתובים אחרונים')}, <i>Kesuvim Acharonim</i> "
      "(Leipzig, 1830), a Hebrew translation of the Apocrypha from the Greek. Public domain. Digitized by "
-     "Da’at (daat.ac.il) and published by Sefaria as the Hebrew of <i>The Book of Maccabees I.</i>"),
+     f"Da’at ({a('https://www.daat.ac.il/', 'daat.ac.il')}) and published by Sefaria as the Hebrew of "
+     f"{on_sefaria('The Book of Maccabees I', '<i>The Book of Maccabees I.</i>')}"),
     ("e",
      "<b>The English text.</b> The version that Sefaria publishes as “Brenton’s Septuagint,” taken from "
-     "Wikisource’s <i>1 Maccabees</i> (en.wikisource.org, “Translation:1 Maccabees”). In all but a few "
-     "verses it is the text of the King James Version (1611); see the Preface. Verse 2:57 is from Sefaria’s "
-     "“Brenton’s Septuagint — updated.” Both are licensed CC BY-SA."),
+     "Wikisource’s <i>1 Maccabees</i> (en.wikisource.org, “"
+     f"{a('https://en.wikisource.org/wiki/Translation:1_Maccabees', 'Translation:1 Maccabees')}”). In all but "
+     "a few verses it is the text of the King James Version (1611); see the <a href=\"#preface.3\">Preface</a>. Verse 2:57 is from "
+     "Sefaria’s “Brenton’s Septuagint — updated.” Both are licensed CC BY-SA."),
     ("e",
      "<b>The Greek text.</b> <i>Septuaginta,</i> ed. Alfred Rahlfs (Stuttgart, 1935): I and II Maccabees, "
-     "as transcribed on Greek Wikisource. The text is in the public domain; the transcription is licensed "
-     "CC BY-SA."),
+     f"as transcribed on {a(GREEK_1, 'Greek Wikisource')}. The text is in the public domain; the "
+     "transcription is licensed CC BY-SA."),
     ("e",
      f"<b>Kahana.</b> Avraham Kahana, {he('הספרים החיצונים')}, <i>HaSefarim HaChitzonim</i> (1937): a "
      "second Hebrew translation of I Maccabees from the Greek, cited where it reads differently from "
-     "Fränkel. Published by Sefaria from Hebrew Wikisource."),
+     f"Fränkel. Published by {on_sefaria('The Book of Maccabees I (Kahana Translation)', 'Sefaria')} from "
+     "Hebrew Wikisource."),
 
     ("h", "Works Cited in the Notes"),
     ("e",
      "<b>Scripture.</b> The Hebrew text of the Tanach as published by Sefaria (“Tanach with Text Only,” "
      "from tanach.us), with the English of the Jewish Publication Society’s translation of 1917; both are "
-     "in the public domain. Books are cited by their Hebrew names; the Glossary gives the English."),
+     "in the public domain. Books are cited by their Hebrew names; the "
+     "<a href=\"#glossary.3\">Glossary</a> gives the English."),
     ("e",
      "<b>Targum and commentaries.</b> Targum Onkelos on the Torah and Targum Yonasan on the Prophets; Rashi "
      "on the Torah, on the Prophets and on <i>Daniel;</i> Radak on the Prophets; the Ramban on the Torah. "
      "Texts as published by Sefaria."),
     ("e",
      "<b><i>II Maccabees.</i></b> The Greek in Rahlfs’s edition, above, and Fränkel’s Hebrew in "
-     "<i>Kesuvim Acharonim.</i> Cited by the standard verse numbers, which Fränkel’s text does not follow."),
+     "<i>Kesuvim Acharonim,</i> which Sefaria publishes as "
+     f"{on_sefaria('The Book of Maccabees II', '<i>The Book of Maccabees II.</i>')} Cited by the standard "
+     "verse numbers, which Fränkel’s text does not follow; for that reason a citation links to the chapter "
+     "on Sefaria, not to the verse."),
     ("e",
-     "<b>Josephus.</b> <i>Antiquities of the Jews,</i> books 11–14; <i>The Jewish War,</i> book 1; "
-     "<i>Against Apion,</i> book 2. Quoted in the translation of William Whiston (1737), as published by "
-     "Sefaria from Wikisource, and cited by Whiston’s book, chapter and section, as <i>Antiquities</i> 12.5.4."),
+     f"<b>Josephus.</b> {on_sefaria('The Antiquities of the Jews', '<i>Antiquities of the Jews,</i>')} books "
+     f"11–14; {on_sefaria('The War of the Jews', '<i>The Jewish War,</i>')} book 1; "
+     f"{on_sefaria('Against Apion', '<i>Against Apion,</i>')} book 2. Quoted in the translation of William "
+     "Whiston (1737), as published by Sefaria from Wikisource, and cited by Whiston’s book, chapter and "
+     "section, as <i>Antiquities</i> 12.5.4."),
     ("e",
      "<b>Mishnah.</b> The text of the Romm edition (Vilna, 1913), cited by chapter and mishnah. Tractates "
      "cited: Avos, Avodah Zarah, Bava Metzia, Chagigah, Megillah, Menachos, Middos, Pesachim, Sanhedrin, "
@@ -62,20 +90,23 @@ SOURCES = [
      "side of the Vilna edition. Tractates cited: Avodah Zarah, Bava Kamma, Berachos, Eruvin, Gittin, "
      "Kiddushin, Megillah, Menachos, Rosh Hashanah, Sanhedrin, Shabbos, Sotah, Succah, Taanis, Tamid, Yoma."),
     ("e",
-     "<b>Midrash.</b> <i>Bereishis Rabbah</i> and <i>Eichah Rabbah,</i> in the text of the Torat Emet "
-     "edition, cited by chapter and section; <i>Seder Olam Rabbah</i> (Warsaw, 1904)."),
+     f"<b>Midrash.</b> {on_sefaria('Bereshit Rabbah', '<i>Bereishis Rabbah</i>')} and "
+     f"{on_sefaria('Eikhah Rabbah', '<i>Eichah Rabbah,</i>')} in the text of the Torat Emet edition, cited by "
+     f"chapter and section; {on_sefaria('Seder Olam Rabbah', '<i>Seder Olam Rabbah</i>')} (Warsaw, 1904)."),
     ("e",
-     "<b>Megillas Taanis,</b> the Aramaic list of the days of the Second Temple on which fasting and "
+     f"<b>{TAANIS}</b> the Aramaic list of the days of the Second Temple on which fasting and "
      "eulogy were forbidden, many of them Hasmonean victories, with its Hebrew scholion (Warsaw, 1874). The "
      "scholion is later than the list, and its stories are cited as such."),
     ("e",
-     "<b>Megillas Antiochus,</b> an Aramaic scroll of the Chanukah story written after the Talmud, "
-     "legendary in character; the text of the Open Siddur Project."),
+     f"<b>{on_sefaria('Megillat Antiochus', 'Megillas Antiochus,')}</b> an Aramaic scroll of the Chanukah "
+     "story written after the Talmud, legendary in character; the text of the Open Siddur Project."),
     ("e",
-     "<b>Rambam,</b> <i>Mishneh Torah:</i> <i>Hilchos Chanukah</i> (of <i>Hilchos Megillah VaChanukah</i>), "
-     "<i>Hilchos Taaniyos</i> and <i>Hilchos Melachim,</i> cited by chapter and halachah."),
+     "<b>Rambam,</b> <i>Mishneh Torah:</i> "
+     f"{on_sefaria('Mishneh Torah, Scroll of Esther and Hanukkah', '<i>Hilchos Chanukah</i>')} (of "
+     f"<i>Hilchos Megillah VaChanukah</i>), {on_sefaria('Mishneh Torah, Fasts', '<i>Hilchos Taaniyos</i>')} and "
+     f"{on_sefaria('Mishneh Torah, Kings and Wars', '<i>Hilchos Melachim,</i>')} cited by chapter and halachah."),
     ("e",
-     "<b>Al HaNissim,</b> the thanksgiving said on Chanukah, in the text of the Siddur Ashkenaz published by "
+     f"<b>{AL_HANISSIM}</b> the thanksgiving said on Chanukah, in the text of the Siddur Ashkenaz published by "
      "Da’at."),
     ("e",
      "<b>Polybius,</b> the Greek historian of the second century BCE, cited in the notes to chapter 1 and, "

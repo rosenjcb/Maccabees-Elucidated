@@ -1,5 +1,7 @@
 % The elucidated I Maccabees. Build with: python build.py  (make_tex.py, then lualatex, then page previews)
 % The pages are assembled by paginate.lua; this file sets up fonts, sizes and the building blocks.
+% Order: paginate.lua plans the chapters' pages; the title page and front matter (notice, contents, Preface)
+% are set; then the chapters' pages; then the back matter (Sources, Glossary).
 \documentclass[twoside]{article}
 \usepackage[paperwidth=6.5in,paperheight=9.75in,top=0.5in,bottom=0.6in,inner=0.8in,outer=0.62in,
   includehead,headheight=14pt,headsep=10pt]{geometry}
@@ -36,8 +38,10 @@
 % ---- inline pieces
 \newcommand\heb[1]{\foreignlanguage{hebrew}{#1}}
 \newcommand\hp[1]{\foreignlanguage{hebrew}{\hebsemi #1}}      % Hebrew phrase in the elucidation
-\newcommand\vn[1]{\textsuperscript{\textbf{#1}}}               % verse number in the elucidation
-\newcommand\fnref[1]{\textsuperscript{[#1]}}                    % footnote mark in the elucidation
+% verse number in the elucidation and footnote mark, each with the place it is (a verse) or links to (a note),
+% inside the superscript so that the line breaks are those of the printed page
+\newcommand\vn[2]{\textsuperscript{\textbf{\vdest{#1}#2}}}
+\newcommand\fnref[2]{\textsuperscript{\golink{#1}{[#2]}}}
 \makeatletter % these TTFs have no small caps: fake them with capitals at 80% of the current size
 \newcommand\fakesc[1]{{\fontsize{\fpeval{0.8*\f@size}}{0}\selectfont #1}}
 \makeatother
@@ -64,7 +68,7 @@
   \end{otherlanguage}%
   \vskip6pt\hrule height .9pt\vskip7pt}
 \newcommand\elublock[1]{{\fontsize{10.2}{14.3}\selectfont\parindent=1.5em\emergencystretch=1em #1\par}}
-\newcommand\elintro[1]{\par\vskip3pt\indent #1\par\vskip4pt}
+\newcommand\elintro[2]{\par\vskip3pt\chdest{#1}\indent #2\par\vskip4pt}% #1 its place (for the bookmarks)
 \newcommand\fnitem[2]{\par\indent\textbf{#1.}\ #2\par\vskip2.5pt}
 \newcommand\fnfig[3]{\par\vskip3pt\noindent
   \fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\centering
@@ -88,12 +92,39 @@
   \vskip8pt\hrule height .6pt
   \hbox to\textwidth{\vtop to\fnh{\unvbox\fncolA\vss}\hfil\vtop to\fnh{\unvbox\fncolB\vss}}}
 
+% ---- links, for reading on screen; in print they are plain text. \vdest marks a place (a verse, a note, a
+% heading), raised a line so that a viewer shows the line itself, and \chdest the top of a page; \golink links
+% to a place, \urllink to a web page (Sefaria). The links have no border. The bookmarks (\outlineentry) and
+% the page labels are set by make_tex.py and paginate.lua.
+\newcommand\vdest[1]{\leavevmode\smash{\raise10pt\hbox{\pdfextension dest name{#1} xyz\relax}}}
+\newcommand\chdest[1]{\pdfextension dest name{#1} xyz\relax}
+\newcommand\golink[2]{\leavevmode\pdfextension startlink attr{/Border[0 0 0]} goto name{#1}\relax
+  #2\pdfextension endlink\relax}
+\newcommand\urllink[2]{\leavevmode\pdfextension startlink attr{/Border[0 0 0]}%
+  user{/Subtype/Link/A<</Type/Action/S/URI/URI(#1)>>}\relax #2\pdfextension endlink\relax}
+\newcommand\outlineentry[3]{\pdfextension outline goto name{#1} count #2 {#3}\relax}% #2 < 0: closed
+
+% ---- the contents. A chapter's page number comes from paginate.lua, which plans every page of the chapters
+% before anything is set. The front and back matter's come from the last run (build/pagemarks.lua): \pagemark
+% records the page of each as it is set, and when one has changed it asks build.py to run LuaLaTeX again.
+\newcommand\chpage[1]{\directlua{tex.sprint(maccabees.chpage(#1))}}
+\newcommand\mpage[1]{\directlua{tex.sprint(maccabees.mpage("#1"))}}
+\newcommand\pagemark[1]{\chdest{#1}\latelua{maccabees.mark("#1", \the\value{page})}}
+\newcommand\tocdots{\leaders\hbox to .6em{\hss.\hss}\hfill}
+\newcommand\tocentry[3]{% #1 destination, #2 title, #3 page
+  \par\addvspace{7pt}\noindent\golink{#1}{#2\nobreak\tocdots\nobreak\hbox to 2.4em{\hss #3}}\par}
+\newcommand\tocchap[5]{% #1 destination, #2 English title, #3 Hebrew title, #4 what the chapter tells, #5 page
+  \par\addvspace{3.5pt}{\baselineskip=13pt\noindent
+    \golink{#1}{#2\quad\heb{#3}\nobreak\tocdots\nobreak\hbox to 2.4em{\hss #5}}\par}
+  \nobreak{\fontsize{8.8}{10.8}\selectfont\itshape\leftskip=1.5em\rightskip=3em plus 1fil\noindent #4\par}}
+
 % ---- front and back matter (build/front.tex and build/back.tex, from preface.py and backmatter.py), set
 % by LaTeX's own page breaking: the notice on the back of the title page, the Preface, Sources, Glossary
 \newcommand\titleverso[1]{\thispagestyle{empty}\vspace*{\fill}
   {\fontsize{8.3}{11.5}\selectfont\parindent=0pt\parskip=6pt #1\par}\clearpage}
-% #1 running head, #2 Hebrew title, #3 English title. Its first page has no running head, as a chapter's.
-\newenvironment{matter}[3]{\clearpage\thispagestyle{empty}\setsec{#1}\bigopener{#2}{#3}\vskip4pt
+% #1 its name (for links and the contents), #2 running head, #3 Hebrew title, #4 English title. Its first page
+% has no running head, as a chapter's.
+\newenvironment{matter}[4]{\clearpage\thispagestyle{empty}\pagemark{#1}\setsec{#2}\bigopener{#3}{#4}\vskip4pt
   \fontsize{10.2}{14.3}\selectfont\parindent=1.5em\parskip=0pt\emergencystretch=1em
   \clubpenalty=10000\widowpenalty=10000}{\par\clearpage}
 \newcommand\mhead[1]{\par\addvspace{12pt plus 3pt}{\centering\fontsize{10.5}{13}\selectfont
@@ -112,6 +143,7 @@
 \input{build/meta.tex}% \chapspan (the chapters in the book) and the PDF title, from make_tex.py
 
 \begin{document}
+\directlua{dofile("paginate.lua")}% plans the chapters' pages; they are set after the front matter
 \pagenumbering{roman}
 \begin{titlepage}\centering
   \vspace*{2.2in}
@@ -126,6 +158,6 @@
 \end{titlepage}
 \input{build/front.tex}
 \clearblank\pagenumbering{arabic}% chapter 1 opens on page 1, a right-hand page
-\directlua{dofile("paginate.lua")}
+\directlua{maccabees.ship()}
 \input{build/back.tex}
 \end{document}

@@ -5,9 +5,16 @@ elucidated Jewish editions: Hebrew text at the top of each page, a phrase-by-phr
 elucidation below it, and footnotes in two columns at the bottom.
 
 The book is [`I Maccabees - elucidated.pdf`](I%20Maccabees%20-%20elucidated.pdf)
-(6.5 × 9.75 in), typeset with LuaLaTeX. Each chapter starts on a new page. A Preface explains the two
-texts, the method and its limits; at the end, Sources lists every text and work cited, with editions
-and licenses, and a Glossary gives the terms, months, books of Scripture, persons and places.
+(6.5 × 9.75 in), typeset with LuaLaTeX. Each chapter starts on a new page. A table of contents and a
+Preface, which explains the two texts, the method and its limits, come first; at the end, Sources lists
+every text and work cited, with editions and licenses, and a Glossary gives the terms, months, books of
+Scripture, persons and places.
+
+The PDF is also made for reading on screen. Its bookmarks list the chapters and their sections, and
+its page numbers are the printed ones (Preface v, chapter 1 on page 1). The contents, the note numbers
+and every citation are links: a reference to another verse of the book goes to that verse, and a
+reference to another work (*Daniel* 11:31, *Shabbos* 21b, *Antiquities* 12.5.4) opens it on
+[Sefaria](https://www.sefaria.org). In print the links look like the rest of the text.
 
 ## What the page looks like
 
@@ -53,7 +60,11 @@ python build.py --chapters 2 # only chapter 2, into build/book.pdf, for a quick 
 expected line: a single "And" in 1:10 isn't used. It prints a `QUOTE:` line for any Hebrew
 quotation in the notes that it can't find in `data/` or `sources/`; today there are none. It also
 prints the unused height on each page, and any line too long for its column. Use `python build.py --no-preview` to skip the
-previews.
+previews. When the front or back matter has moved, it runs LuaLaTeX a second time so that the contents
+has the right pages.
+
+`python -I links.py` lists every citation and where it links; `python -I links.py --check` also asks
+Sefaria whether each of its references exists.
 
 ## Files
 
@@ -63,11 +74,12 @@ previews.
 | `content.py` | Loads the chapters and the front and back matter. |
 | `preface.py` | The notice on the back of the title page, and the Preface. |
 | `backmatter.py` | Sources and the Glossary, printed after the last chapter. |
+| `links.py` | Finds the citations in the notes and turns them into links: to a verse of the book, or to Sefaria. |
 | `texts.py` | Loads and normalizes the Sefaria texts, numbers the footnotes, and checks the alignment against the texts. |
 | `build.py` | Builds the PDF from start to finish. |
-| `make_tex.py` | Converts the chapters to LaTeX strings in `build/units.lua`, and the front and back matter to `build/front.tex` and `build/back.tex`. |
-| `book.tex` | Fonts, sizes, running heads, the title page and the page blocks (Hebrew, elucidation, footnotes). |
-| `paginate.lua` | Fills the pages: each page shows only the Hebrew explained on it. |
+| `make_tex.py` | Converts the chapters to LaTeX strings in `build/units.lua`, and the front and back matter (with the bookmarks and contents) to `build/front.tex` and `build/back.tex`. |
+| `book.tex` | Fonts, sizes, running heads, the title page, the page blocks (Hebrew, elucidation, footnotes) and the links. |
+| `paginate.lua` | Fills the pages: each page shows only the Hebrew explained on it. It plans every page before the front matter is set, so that the contents knows where each chapter opens. |
 | `fetch_texts.py` | Downloads the two texts from Sefaria's public export. |
 | `fetch_sources.py` | Downloads the source library into `sources/`, and writes `sources/README.md` from its catalogue. |
 | `check_quotes.py` | Checks that every Hebrew quotation in the notes, Preface, Sources and Glossary occurs in `data/` or `sources/`. |

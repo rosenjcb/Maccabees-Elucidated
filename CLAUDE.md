@@ -118,8 +118,11 @@ English markup: `«...»` is bold Brenton text, `‹...›` (inside `«»` or al
 type, for words the Hebrew phrase lacks, `{fn:key}` is a footnote marker, `%H%` is HASHEM (in
 notes too). Everything else is escaped as plain text. Notes (`FN`, `INTROS`, and the front and back
 matter) use a small HTML subset:
-`<i>`, `<b>` and `<span lang="he" dir="rtl">` (from `he()`). `make_tex.py` converts exactly these
-and stops on any other tag, so add a conversion there before you use a new one.
+`<i>`, `<b>`, `<span lang="he" dir="rtl">` (from `he()`) and `<a href="...">`. `make_tex.py` converts
+exactly these and stops on any other tag, so add a conversion there before you use a new one.
+
+`chapters/__init__.py` also holds `SUMMARY`, the line on each chapter that the contents prints under
+its title. Keep it to what the chapter's introduction says, and short enough for one line.
 
 ## The front and back matter: `preface.py`, `backmatter.py`
 
@@ -139,11 +142,41 @@ and stops on any other tag, so add a conversion there before you use a new one.
   word, and most of the rest differ in a spelling. The real revisions are at 1:1-3, 2:57 and a handful of others. The Preface
   and Sources say so; they still call it "the version that Sefaria publishes as Brenton's Septuagint",
   which is how Sefaria labels it.
-- The front matter has roman page numbers (title page i, notice ii, Preface from iii), and chapter 1
-  opens on page 1, a right-hand page; `\clearblank` adds a blank page before it if needed. These
-  pages, and Sources and the Glossary after the last chapter, are set by LaTeX's own page breaking,
-  not by `paginate.lua`. The macros (`matter`, `\mhead`, `\mentry`, `\ghead`, `glosslist`,
-  `\gloss`) are in `book.tex`; `make_tex.py` writes `build/front.tex` and `build/back.tex`.
+- The front matter has roman page numbers (title page i, notice ii, contents iii, Preface from v), and
+  chapter 1 opens on page 1, a right-hand page; `\clearblank` adds a blank page before the Preface and
+  before chapter 1 when needed, so that each opens on a right-hand page. These pages, and Sources and
+  the Glossary after the last chapter, are set by LaTeX's own page breaking, not by `paginate.lua`.
+  The macros (`matter`, `\mhead`, `\mentry`, `\ghead`, `glosslist`, `\gloss`, `\tocchap`) are in
+  `book.tex`; `make_tex.py` writes `build/front.tex` and `build/back.tex`.
+
+## Links: `links.py`
+
+The PDF is made to be read on screen too. Its citations are links, and so are the contents, the note
+numbers in the elucidation and `{ref:key}`. It has bookmarks (the chapters and their sections, and the
+headings of the Preface and back matter) and page labels that match the printed numbers. In print the
+links look like plain text (no border, no color); keep it that way.
+
+- `links.py` finds the citations in the notes, introductions, Preface, Sources and Glossary, and
+  `make_tex.py` wraps each in `<a href>`. A reference to this book (`4:56`, `v. 12`, `vv. 3–9`, `ch. 8`,
+  `chs. 10–11`) links to that verse or chapter. A reference to another work (`<i>Daniel</i> 11:31`,
+  `<i>Shabbos</i> 21b`, Mishnah `<i>Middos</i> 2:3`, `<i>Antiquities</i> 12.5.4`) links to Sefaria. Write
+  citations in these forms and the links follow. A name that isn't in its tables (`SCRIPTURE`,
+  `TRACTATES`, `OTHER`, `WORKS`) gets no link: add it there, with Sefaria's title.
+- A bare reference (`11:28`, `9a`, `12.6.2`) belongs to the work cited or named just before it in the
+  same sentence. Otherwise a chapter and verse belongs to this book, and `v. 12` always belongs to this
+  chapter. Where that rule is wrong, add the reference to `OVERRIDE`. After writing or revising a note,
+  run `python -I links.py`, which lists each citation and where it links, and read the lines for that
+  note. Then run `python -I links.py --check`, which asks Sefaria whether each reference exists. All 565
+  did when this was written.
+- *II Maccabees* links to the chapter only: Sefaria has Fränkel's text, whose verse numbers are not the
+  standard ones the notes cite. Sources says so.
+- Places are named `v.C.V` (a verse), `c.C` (a chapter's opener), `s.C.I` (a section's introduction),
+  `n.C.N` (a note), and `contents`, `preface`, `sources` and `glossary`, with their headings as
+  `preface.3` and `glossary.2`. Links written by hand in `preface.py` and `backmatter.py` use these names
+  (`<a href="#sources">`).
+- A verse's place is inside its superscript number, and a note mark's link is inside its superscript, so
+  that the links don't change the line breaks. Keep it so: a link or place put between the words of
+  the elucidation can change the hyphenation, and with it the page.
 
 ## How the book is built
 
@@ -153,12 +186,18 @@ quick look while writing one; it leaves the book's PDF alone. The full book take
 
 1. `fetch_fonts.py`, if `fonts/` is missing: Frank Ruhl Libre and STIX Two Text as static TTFs.
 2. `make_tex.py`: runs the text checks and turns each unit into two LaTeX strings, its Hebrew for
-   the top block and its elucidation. It writes them, with the notes and diagrams, to
-   `build/units.lua`, and the front and back matter to `build/front.tex` and `build/back.tex`.
-   Then `check_quotes.py` checks the Hebrew quotations of the notes, Preface, Sources and Glossary
-   against `data/` and `sources/`.
+   the top block and its elucidation, with the citations made links. It writes them, with the notes
+   and diagrams, to `build/units.lua`. It writes the front matter (bookmarks, notice, contents,
+   Preface) to `build/front.tex` and the back matter to `build/back.tex`. Then `check_quotes.py`
+   checks the Hebrew quotations of the notes, Preface, Sources and Glossary against `data/` and
+   `sources/`.
 3. `lualatex book.tex`. `book.tex` sets up the fonts, sizes, running heads, title page and page
-   blocks, sets the front matter, then runs `paginate.lua`, then sets the back matter. That places one unit at a time: it appends the unit's Hebrew
+   blocks. It runs `paginate.lua` first, which plans every page of the chapters and sets each into a
+   box before anything is printed, so that the contents can give the page each chapter opens on. Then
+   it sets the front matter, sends out the chapters' pages (`maccabees.ship()`), and sets the back
+   matter. The contents takes the pages of the Preface, Sources and Glossary from the last run
+   (`build/pagemarks.lua`). When one of them has moved, the log says `[contents] ... run LuaLaTeX
+   again`, and `build.py` runs it a second time. `paginate.lua` places one unit at a time: it appends the unit's Hebrew
    phrase to the top block, its elucidation to the middle and its new footnotes to the bottom,
    typesets the whole candidate page into a box with `tex.runtoks`, and compares its height with
    `\textheight`. If the page is too tall, the unit is taken back and starts the next page. A
@@ -188,6 +227,8 @@ quick look while writing one; it leaves the book's PDF alone. The full book take
 - Run `make_tex.py`, `fetch_texts.py` and `fetch_fonts.py` with `python -I`, since they read
   downloaded files; `build.py` does this for you. Don't use `-I` for `build.py` or `preview.py`:
   Playwright is installed in the user site-packages, which `-I` hides.
+- In LuaTeX the PDF catalog is set with `\pdfextension catalog`, not `\pdfvariable catalog`; the second
+  typesets its argument as text.
 - `paginate.lua` passes each page to TeX as a single line. A `%` in any string comments out the
   rest of the page, and TeX fails with "File ended while scanning use of \fnblock".
   `make_tex.py` joins each diagram into one line and drops its `%` line endings, and an assert

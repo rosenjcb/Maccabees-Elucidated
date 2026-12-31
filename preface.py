@@ -16,8 +16,8 @@ NOTICE = [
     "Licensed under Creative Commons Attribution-ShareAlike (CC BY-SA).",
     "The elucidation, introductions, notes and diagrams were written for this edition. The edition is "
     "published under the same license as its English text, CC BY-SA: it may be copied, shared and adapted, "
-    "with attribution, under the same terms. The sources of every text are listed under Sources at the end "
-    "of the book.",
+    "with attribution, under the same terms. The sources of every text are listed under "
+    "<a href=\"#sources\">Sources</a> at the end of the book.",
     "Set in Frank Ruhl Libre and STIX Two Text.",
 ]
 
@@ -133,13 +133,18 @@ PREFACE = [
      "Each section opens with an introduction in brackets, and the first introduces the chapter. The notes "
      "stand at the foot of the page in two columns, numbered from 1 in each chapter. A diagram is printed "
      "with its note, or on a following page when its own is full."),
+    ("p",
+     "In the digital edition the references are links. A reference to a verse or chapter of this book leads "
+     "to it, and a reference to another work opens that passage on Sefaria. The contents, the bookmarks and "
+     "the note numbers in the elucidation lead to their places as well."),
 
     ("h", "Names, Terms and Numbers"),
     ("p",
      "The English keeps the Greek forms of names: Judas, Jonathan, Joppa, Gazera. The introductions and "
      "notes use the Hebrew forms, in the Ashkenazi pronunciation customary in English works of Torah "
      "literature: Yehudah, Yonasan, Yafo, Gezer; and so Beis HaMikdash, Kohen Gadol, Shabbos. God’s "
-     "four-letter Name is written %H%. Books of Scripture are cited by their Hebrew names. The Glossary at "
+     "four-letter Name is written %H%. Books of Scripture are cited by their Hebrew names. The "
+     "<a href=\"#glossary\">Glossary</a> at "
      "the end of the book gives the English names of the books, the Hebrew terms used in the notes, and "
      "the names of persons and places in both forms."),
     ("p",
@@ -186,5 +191,5 @@ PREFACE = [
     ("p",
      "The elucidation, introductions, notes and diagrams were written for this edition, and their errors "
      "are its own. The texts it reproduces and the works its notes cite are listed, with their editions and "
-     "licenses, under Sources at the end of the book."),
+     "licenses, under <a href=\"#sources\">Sources</a> at the end of the book."),
 ]

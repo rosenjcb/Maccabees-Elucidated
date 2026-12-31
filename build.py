@@ -36,12 +36,18 @@ subprocess.run([sys.executable, "-I", "make_tex.py"] + ([CHAPTERS] if CHAPTERS e
 subprocess.run([sys.executable, "-I", "check_quotes.py"], cwd=ROOT, check=True)  # quotations vs. sources/
 
 BUILD.mkdir(exist_ok=True)
-with open(BUILD / "run.txt", "wb") as out:
-    r = subprocess.run([lualatex(), "-interaction=nonstopmode", "-halt-on-error", "-output-directory=build",
-                        "book.tex"], cwd=ROOT, stdout=out, stderr=subprocess.STDOUT)
-log = (BUILD / "book.log").read_text(encoding="utf-8", errors="replace")
+for run in (1, 2):
+    with open(BUILD / "run.txt", "wb") as out:
+        r = subprocess.run([lualatex(), "-interaction=nonstopmode", "-halt-on-error", "-output-directory=build",
+                            "book.tex"], cwd=ROOT, stdout=out, stderr=subprocess.STDOUT)
+    log = (BUILD / "book.log").read_text(encoding="utf-8", errors="replace")
+    # The contents takes the pages of the front and back matter from the last run (build/pagemarks.lua):
+    # when one has moved, run once more.
+    if r.returncode or run == 2 or "[contents]" not in log:
+        break
+    print("the pages of the front or back matter have moved: running LuaLaTeX again for the contents")
 for line in log.splitlines():
-    if line.startswith("[paginate]") or line.startswith("Overfull") or line.startswith("!"):
+    if line.startswith(("[paginate]", "[contents]", "Overfull", "!")):
         print(re.sub(r"( \[\d+\]?)+$", "", line))  # the page count line runs into TeX's page markers
 if r.returncode:
     sys.exit(f"lualatex failed (exit {r.returncode}); see build/book.log")
