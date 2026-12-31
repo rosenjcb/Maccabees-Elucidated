@@ -3,6 +3,7 @@
 % Order: paginate.lua plans the chapters' pages; the title page and front matter (notice, contents, Preface)
 % are set; then the chapters' pages; then the back matter (Sources, Glossary).
 \documentclass[twoside]{article}
+\pdfvariable objcompresslevel=2 % compress the links', places' and bookmarks' objects (half the file without it)
 \usepackage[paperwidth=6.5in,paperheight=9.75in,top=0.5in,bottom=0.6in,inner=0.8in,outer=0.62in,
   includehead,headheight=14pt,headsep=10pt]{geometry}
 \usepackage[english,bidi=basic]{babel}
