@@ -134,9 +134,10 @@ PREFACE = [
      "stand at the foot of the page in two columns, numbered from 1 in each chapter. A diagram is printed "
      "with its note, or on a following page when its own is full."),
     ("p",
-     "In the digital edition the references are links. A reference to a verse or chapter of this book leads "
-     "to it, and a reference to another work opens that passage on Sefaria. The contents, the bookmarks and "
-     "the note numbers in the elucidation lead to their places as well."),
+     "On screen, the references set in blue are links. A reference to a verse or chapter of this book leads "
+     "to it, and a reference to another work opens that passage on Sefaria. The note numbers in the "
+     "elucidation, also in blue, lead to their notes, and the entries of the contents and the bookmarks to "
+     "their places."),
 
     ("h", "Names, Terms and Numbers"),
     ("p",

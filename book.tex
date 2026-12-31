@@ -19,6 +19,7 @@
 \usepackage{fancyhdr}
 \usepackage{array}
 \usepackage{tikz}
+\usepackage{luacolor}% colors as attributes, which don't change the line breaks (the links' color)
 \usetikzlibrary{arrows.meta}
 \usepackage{multicol}
 
@@ -95,14 +96,19 @@
 
 % ---- links, for reading on screen; in print they are plain text. \vdest marks a place (a verse, a note, a
 % heading), raised a line so that a viewer shows the line itself, and \chdest the top of a page; \golink links
-% to a place, \urllink to a web page (Sefaria). The links have no border. The bookmarks (\outlineentry) and
-% the page labels are set by make_tex.py and paginate.lua.
+% to a place, \urllink to a web page (Sefaria). A link's text is set in a dark blue (linkcolor), so that a
+% reader on screen can see it; the links have no border, which some viewers draw and others don't. The color
+% is an attribute (luacolor), not a node, so it doesn't change the line breaks. The contents (\toclink) stays
+% black. The bookmarks (\outlineentry) and the page labels are set by make_tex.py and paginate.lua.
+\definecolor{linkcolor}{rgb}{0.11,0.29,0.60}
 \newcommand\vdest[1]{\leavevmode\smash{\raise10pt\hbox{\pdfextension dest name{#1} xyz\relax}}}
 \newcommand\chdest[1]{\pdfextension dest name{#1} xyz\relax}
 \newcommand\golink[2]{\leavevmode\pdfextension startlink attr{/Border[0 0 0]} goto name{#1}\relax
-  #2\pdfextension endlink\relax}
+  {\color{linkcolor}#2}\pdfextension endlink\relax}
 \newcommand\urllink[2]{\leavevmode\pdfextension startlink attr{/Border[0 0 0]}%
-  user{/Subtype/Link/A<</Type/Action/S/URI/URI(#1)>>}\relax #2\pdfextension endlink\relax}
+  user{/Subtype/Link/A<</Type/Action/S/URI/URI(#1)>>}\relax {\color{linkcolor}#2}\pdfextension endlink\relax}
+\newcommand\toclink[2]{\leavevmode\pdfextension startlink attr{/Border[0 0 0]} goto name{#1}\relax
+  #2\pdfextension endlink\relax}
 \newcommand\outlineentry[3]{\pdfextension outline goto name{#1} count #2 {#3}\relax}% #2 < 0: closed
 
 % ---- the contents. A chapter's page number comes from paginate.lua, which plans every page of the chapters
@@ -113,10 +119,10 @@
 \newcommand\pagemark[1]{\chdest{#1}\latelua{maccabees.mark("#1", \the\value{page})}}
 \newcommand\tocdots{\leaders\hbox to .6em{\hss.\hss}\hfill}
 \newcommand\tocentry[3]{% #1 destination, #2 title, #3 page
-  \par\addvspace{7pt}\noindent\golink{#1}{#2\nobreak\tocdots\nobreak\hbox to 2.4em{\hss #3}}\par}
+  \par\addvspace{7pt}\noindent\toclink{#1}{#2\nobreak\tocdots\nobreak\hbox to 2.4em{\hss #3}}\par}
 \newcommand\tocchap[5]{% #1 destination, #2 English title, #3 Hebrew title, #4 what the chapter tells, #5 page
   \par\addvspace{3.5pt}{\baselineskip=13pt\noindent
-    \golink{#1}{#2\quad\heb{#3}\nobreak\tocdots\nobreak\hbox to 2.4em{\hss #5}}\par}
+    \toclink{#1}{#2\quad\heb{#3}\nobreak\tocdots\nobreak\hbox to 2.4em{\hss #5}}\par}
   \nobreak{\fontsize{8.8}{10.8}\selectfont\itshape\leftskip=1.5em\rightskip=3em plus 1fil\noindent #4\par}}
 
 % ---- front and back matter (build/front.tex and build/back.tex, from preface.py and backmatter.py), set

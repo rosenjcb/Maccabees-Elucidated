@@ -77,25 +77,27 @@ OVERRIDE = {
     ("10:feint", "31:1"): "Yeshayahu",
     ("11:yekar", "8:16"): "Esther", ("11:yekar", "6:3"): "Esther",
     ("12:tyaga", "7:4"): "Yehoshua",
-    ("preface 20", "4:59"): None,  # the standard numbering, not this book's
+    ("preface", "4:59"): None,  # the standard numbering, not this book's; "preface" is any of its paragraphs
 }
 
 SEFARIA = "https://www.sefaria.org/"
 REF = r"\d+(?:[:.]\d+)*[ab]?(?:[–-]\d+(?:[:.]\d+)*[ab]?)?"
 NAMED = (r"(?P<pre>\b(?:Rashi|Radak|Ramban) on |\bMishnah |\bTosefta |\bYerushalmi )?"
-         r"<i>(?P<name>[^<]+?)</i>(?:(?P<gap>\s+)(?P<ref>" + REF + r")(?![\w:.–-]*\d))?")
+         r"<i>(?P<name>[^<]+?)</i>(?:(?P<gap>\s+)(?P<ref>" + REF + r")"
+         r"(?P<more>(?:,\s\d+(?:[–-]\d+)?(?=[);,]))*)(?![\w:.–-]*\d))?")  # more verses: 8:8, 21
 PATTERN = re.compile(
     NAMED
     + r"|(?P<vw>\bvv?\.\s)(?P<vref>\d+(?:[–-]\d+)?(?:,\s\d+(?:[–-]\d+)?)*)"
     + r"|(?P<cw>\b(?:chs?\.|[Cc]hapters?)\s)(?P<cref>\d+(?:[–-]\d+)?(?:(?:,\s|\sand\s)\d+(?:[–-]\d+)?)*)"
     + r"|(?<![\w:.–-])(?P<bare>\d+:\d+(?:[–-]\d+(?::\d+)?)?(?:,\s\d+(?:[–-]\d+)?(?=[);,]))*)(?!\w|:\d)"
-    + r"|(?<![\w:.–-])(?P<jbare>\d+\.\d+(?:\.\d+)?)(?![\d])"
+    + r"|(?<![\w:.–-])(?P<jbare>\d+\.\d+(?:\.\d+)?(?:[–-]\d+)?)(?![\d])"
     + r"|(?<![\w:.–-])(?P<daf>\d+[ab])\b"
 )
 PROTECTED = re.compile(r'<span lang="he"[^>]*>.*?</span>|<a\s[^>]*>.*?</a>')
 CONTINUES = re.compile(r"(?:\s|[,;()]|\band\b|\bcf\.|\bsee\b|\balso\b)*")
 
 _verses = None
+overridden = set()  # the OVERRIDE keys used, so that one left stale by an edit is reported
 
 
 def verses():
@@ -195,13 +197,22 @@ def link(text, ch=None, where="", log=None):
                 if w[0] == "bavli":
                     last_bavli = w[1]
             if w and g["ref"]:
-                emit(m.start(), m.end(), other(w[1], w[0], g["ref"]), f"{g['pre'] or ''}{name} {g['ref']}")
+                emit(m.start(), m.end("ref"), other(w[1], w[0], g["ref"]), f"{g['pre'] or ''}{name} {g['ref']}")
+                # more verses (or sections) of the same chapter: Daniel 8:8, 21
+                first = g["ref"].split("–")[0]
+                cut = max(first.rfind(":"), first.rfind("."))
+                for it in re.finditer(r"\d+(?:[–-]\d+)?", g["more"] or ""):
+                    r = first[:cut + 1] + it.group() if cut >= 0 else it.group()
+                    emit(m.start("more") + it.start(), m.start("more") + it.end(), other(w[1], w[0], r),
+                         f"{name} {r}")
             continue
         # A bare reference: to the work just cited, or (chapter and verse) to this book.
         key = next(k for k in ("vref", "cref", "bare", "jbare", "daf") if g[k])
         s, e = m.start(key), m.end(key)
         cont = follows(text, last, m.start()) and key != "vref"  # v. 12 is this chapter's
-        forced = OVERRIDE.get((where, g[key]), "?")
+        k = next((k for k in ((where, g[key]), (where.split(" ")[0], g[key])) if k in OVERRIDE), None)
+        overridden.add(k)
+        forced = OVERRIDE[k] if k else "?"
         if forced is None:
             emit(s, e, None, g[key])
             continue
@@ -311,5 +322,7 @@ if __name__ == "__main__":
         if "-v" in sys.argv:
             print(f"      ...{before}[{shown}]")
     print(len(log), "citations,", sum(1 for x in log if x[2] is None), "without a link")
+    for k in OVERRIDE.keys() - overridden:
+        print("OVERRIDE not used (the note or its reference has changed):", k)
     if "--check" in sys.argv:
         check({h for _, _, h, _ in log if h and h.startswith(SEFARIA)})

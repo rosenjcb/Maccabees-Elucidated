@@ -14,7 +14,7 @@ The PDF is also made for reading on screen. Its bookmarks list the chapters and 
 its page numbers are the printed ones (Preface v, chapter 1 on page 1). The contents, the note numbers
 and every citation are links: a reference to another verse of the book goes to that verse, and a
 reference to another work (*Daniel* 11:31, *Shabbos* 21b, *Antiquities* 12.5.4) opens it on
-[Sefaria](https://www.sefaria.org). In print the links look like the rest of the text.
+[Sefaria](https://www.sefaria.org). The links are set in dark blue, so that they can be seen on screen.
 
 ## What the page looks like
 

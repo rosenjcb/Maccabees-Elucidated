@@ -153,8 +153,11 @@ its title. Keep it to what the chapter's introduction says, and short enough for
 
 The PDF is made to be read on screen too. Its citations are links, and so are the contents, the note
 numbers in the elucidation and `{ref:key}`. It has bookmarks (the chapters and their sections, and the
-headings of the Preface and back matter) and page labels that match the printed numbers. In print the
-links look like plain text (no border, no color); keep it that way.
+headings of the Preface and back matter) and page labels that match the printed numbers. A link's text is
+set in dark blue (`linkcolor` in `book.tex`), so that a reader can see it on screen; the contents stays black,
+and no link has a border (Chrome's viewer doesn't draw borders, so an underline drawn as one isn't seen
+there). The color is a `luacolor` attribute, which adds no node to the line and so doesn't change the line
+breaks; don't color the links any other way.
 
 - `links.py` finds the citations in the notes, introductions, Preface, Sources and Glossary, and
   `make_tex.py` wraps each in `<a href>`. A reference to this book (`4:56`, `v. 12`, `vv. 3–9`, `ch. 8`,
@@ -164,10 +167,12 @@ links look like plain text (no border, no color); keep it that way.
   `TRACTATES`, `OTHER`, `WORKS`) gets no link: add it there, with Sefaria's title.
 - A bare reference (`11:28`, `9a`, `12.6.2`) belongs to the work cited or named just before it in the
   same sentence. Otherwise a chapter and verse belongs to this book, and `v. 12` always belongs to this
-  chapter. Where that rule is wrong, add the reference to `OVERRIDE`. After writing or revising a note,
-  run `python -I links.py`, which lists each citation and where it links, and read the lines for that
-  note. Then run `python -I links.py --check`, which asks Sefaria whether each reference exists. All 565
-  did when this was written.
+  chapter. Where that rule is wrong, add the reference to `OVERRIDE`, keyed by the note (`"4:sea"`); for the
+  Preface use `"preface"`, since its paragraphs are numbered and the numbers move. After writing or revising
+  a note, run `python -I links.py`, which lists each citation and where it links, and read the lines for
+  that note. It also reports an `OVERRIDE` that no longer matches anything. Then run
+  `python -I links.py --check`, which asks Sefaria whether each reference exists. All 569 did when this was
+  written.
 - *II Maccabees* links to the chapter only: Sefaria has Fränkel's text, whose verse numbers are not the
   standard ones the notes cite. Sources says so.
 - Places are named `v.C.V` (a verse), `c.C` (a chapter's opener), `s.C.I` (a section's introduction),

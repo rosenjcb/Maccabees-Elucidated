@@ -34,8 +34,8 @@ SOURCES = [
      "consulted. The Hebrew and English texts were taken from Sefaria’s public text export and are printed "
      "as published there. The other works were consulted in the digital editions published by Sefaria "
      f"({a('https://www.sefaria.org/', 'sefaria.org')}), which records the source and license of each, except "
-     "the Greek of I and II Maccabees, which was taken from Greek Wikisource. In the digital edition the "
-     "titles below and the citations in the notes are links to the texts."),
+     "the Greek of I and II Maccabees, which was taken from Greek Wikisource. The titles below and the "
+     "citations in the notes are set in blue and link to the texts."),
 
     ("h", "The Texts of This Edition"),
     ("e",
